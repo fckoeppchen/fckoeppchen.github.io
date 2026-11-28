@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-28T21:01:55.438Z",
+ "stand": "2026-11-28T22:31:03.908Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -18798,6 +18798,18 @@
     },
     {
      "pl": 4,
+     "id": 44755,
+     "n": "Victoria Rosport I",
+     "sp": 3,
+     "s": 1,
+     "u": 1,
+     "nl": 1,
+     "t": 5,
+     "g": 3,
+     "pkt": 4
+    },
+    {
+     "pl": 5,
      "id": 45396,
      "n": "FC Koeppchen Wormeldange",
      "sp": 3,
@@ -18809,27 +18821,15 @@
      "pkt": 2
     },
     {
-     "pl": 5,
-     "id": 44755,
-     "n": "Victoria Rosport I",
-     "sp": 2,
-     "s": 0,
-     "u": 1,
-     "nl": 1,
-     "t": 1,
-     "g": 2,
-     "pkt": 1
-    },
-    {
      "pl": 6,
      "id": 46192,
      "n": "CS Grevenmacher I",
-     "sp": 2,
+     "sp": 3,
      "s": 0,
      "u": 0,
-     "nl": 2,
-     "t": 0,
-     "g": 5,
+     "nl": 3,
+     "t": 1,
+     "g": 9,
      "pkt": 0
     }
    ],
@@ -21758,9 +21758,9 @@
      "id": 45017,
      "n": "US Hostert"
     },
-    "hs": null,
-    "as": null,
-    "gespielt": false,
+    "hs": 2,
+    "as": 0,
+    "gespielt": true,
     "forfait": false,
     "ort": "Stade Am Pëtz (Weidingen)"
    },
@@ -27216,7 +27216,7 @@
  },
  "wetter": {
   "1002146": {
-   "c": 55,
+   "c": 51,
    "t": 1,
    "r": 70,
    "w": 5
@@ -27237,7 +27237,7 @@
    "c": 3,
    "t": 2,
    "r": 0,
-   "w": 0
+   "w": 5
   },
   "6687085": {
    "c": 3,
