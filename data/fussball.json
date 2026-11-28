@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-28T19:46:50.745Z",
+ "stand": "2026-11-28T20:16:47.313Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -337,13 +337,13 @@
      "pl": 5,
      "id": 44560,
      "n": "Union Titus Pétange",
-     "sp": 13,
+     "sp": 14,
      "s": 6,
-     "u": 4,
+     "u": 5,
      "nl": 3,
-     "t": 32,
-     "g": 28,
-     "pkt": 22
+     "t": 34,
+     "g": 30,
+     "pkt": 23
     },
     {
      "pl": 6,
@@ -373,13 +373,13 @@
      "pl": 8,
      "id": 44991,
      "n": "FC Mondercange",
-     "sp": 13,
+     "sp": 14,
      "s": 5,
-     "u": 3,
+     "u": 4,
      "nl": 5,
-     "t": 22,
-     "g": 24,
-     "pkt": 18
+     "t": 24,
+     "g": 26,
+     "pkt": 19
     },
     {
      "pl": 9,
@@ -18457,26 +18457,26 @@
     },
     {
      "pl": 5,
-     "id": 45399,
-     "n": "FC Koeppchen Wormeldange",
-     "sp": 2,
-     "s": 0,
+     "id": 45928,
+     "n": "ENT Munsbach/Mensdorf/Canach I",
+     "sp": 3,
+     "s": 1,
      "u": 0,
      "nl": 2,
-     "t": 1,
-     "g": 4,
-     "pkt": 0
+     "t": 6,
+     "g": 13,
+     "pkt": 3
     },
     {
      "pl": 6,
-     "id": 45928,
-     "n": "ENT Munsbach/Mensdorf/Canach I",
-     "sp": 2,
+     "id": 45399,
+     "n": "FC Koeppchen Wormeldange",
+     "sp": 3,
      "s": 0,
      "u": 0,
-     "nl": 2,
-     "t": 1,
-     "g": 10,
+     "nl": 3,
+     "t": 4,
+     "g": 9,
      "pkt": 0
     }
    ],
