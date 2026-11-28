@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-28T16:16:55.022Z",
+ "stand": "2026-11-28T16:47:11.234Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -12181,7 +12181,7 @@
      },
      "hs": null,
      "as": null,
-     "gespielt": false,
+     "gespielt": true,
      "forfait": false,
      "ort": "Terrain Munsbach (synth.)"
     },
@@ -12847,7 +12847,7 @@
      },
      "hs": null,
      "as": null,
-     "gespielt": false,
+     "gespielt": true,
      "forfait": false,
      "ort": "Terrain Munsbach (synth.)"
     },
@@ -18972,9 +18972,9 @@
       "id": 46353,
       "n": "ENT Biwer/Berbourg/UMW I"
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 4,
+     "as": 1,
+     "gespielt": true,
      "forfait": false,
      "ort": "Terrain 2 (Junglinster, synth.)"
     },
