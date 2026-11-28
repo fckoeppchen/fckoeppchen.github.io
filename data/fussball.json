@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-28T18:02:25.353Z",
+ "stand": "2026-11-28T18:16:51.121Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -11297,7 +11297,7 @@
      },
      "hs": null,
      "as": null,
-     "gespielt": false,
+     "gespielt": true,
      "forfait": false,
      "ort": "Am Ga (Wormeldange, synth.)"
     },
@@ -11991,7 +11991,7 @@
      },
      "hs": null,
      "as": null,
-     "gespielt": false,
+     "gespielt": true,
      "forfait": false,
      "ort": "Am Ga (Wormeldange, synth.)"
     },
@@ -18411,24 +18411,24 @@
      "pl": 1,
      "id": 46200,
      "n": "US Moutfort-Medingen",
-     "sp": 2,
-     "s": 2,
+     "sp": 3,
+     "s": 3,
      "u": 0,
      "nl": 0,
-     "t": 8,
-     "g": 1,
-     "pkt": 6
+     "t": 10,
+     "g": 2,
+     "pkt": 9
     },
     {
      "pl": 2,
      "id": 45958,
      "n": "Swift Hesperange I",
-     "sp": 2,
+     "sp": 3,
      "s": 2,
      "u": 0,
-     "nl": 0,
-     "t": 8,
-     "g": 2,
+     "nl": 1,
+     "t": 9,
+     "g": 4,
      "pkt": 6
     },
     {
@@ -18619,9 +18619,9 @@
       "id": 46200,
       "n": "US Moutfort-Medingen"
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 1,
+     "as": 2,
+     "gespielt": true,
      "forfait": false,
      "ort": "Terrain synthétique (Hesperange, synth.)"
     },
@@ -18762,50 +18762,50 @@
    "tabelle": [
     {
      "pl": 1,
-     "id": 46353,
-     "n": "ENT Biwer/Berbourg/UMW I",
-     "sp": 2,
+     "id": 44738,
+     "n": "Jeunesse Junglinster I",
+     "sp": 3,
      "s": 2,
-     "u": 0,
+     "u": 1,
      "nl": 0,
-     "t": 4,
-     "g": 1,
-     "pkt": 6
+     "t": 14,
+     "g": 4,
+     "pkt": 7
     },
     {
      "pl": 2,
-     "id": 44738,
-     "n": "Jeunesse Junglinster I",
-     "sp": 2,
-     "s": 1,
-     "u": 1,
-     "nl": 0,
-     "t": 10,
-     "g": 3,
-     "pkt": 4
+     "id": 46353,
+     "n": "ENT Biwer/Berbourg/UMW I",
+     "sp": 3,
+     "s": 2,
+     "u": 0,
+     "nl": 1,
+     "t": 5,
+     "g": 5,
+     "pkt": 6
     },
     {
      "pl": 3,
      "id": 46022,
      "n": "Union Remich/Bous I",
-     "sp": 2,
-     "s": 1,
+     "sp": 3,
+     "s": 2,
      "u": 0,
      "nl": 1,
-     "t": 5,
-     "g": 9,
-     "pkt": 3
+     "t": 9,
+     "g": 12,
+     "pkt": 6
     },
     {
      "pl": 4,
      "id": 45396,
      "n": "FC Koeppchen Wormeldange",
-     "sp": 2,
+     "sp": 3,
      "s": 0,
      "u": 2,
-     "nl": 0,
-     "t": 1,
-     "g": 1,
+     "nl": 1,
+     "t": 4,
+     "g": 5,
      "pkt": 2
     },
     {
@@ -18990,9 +18990,9 @@
       "id": 46022,
       "n": "Union Remich/Bous I"
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 3,
+     "as": 4,
+     "gespielt": true,
      "forfait": false,
      "ort": "Am Ga (Wormeldange, synth.)"
     },
