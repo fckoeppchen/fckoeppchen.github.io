@@ -103,6 +103,18 @@
    },
    "ab": 1795889825371,
    "bis": 1795976225371
+  },
+  {
+   "reiter": [
+    "SCO",
+    "Scolaires U15"
+   ],
+   "id": "spieltag:19905:3",
+   "art": "spieltag",
+   "titel": "SCO · Spieltag",
+   "text": "Spieltag 3 komplett: ENT Munsbach/Mensdorf/Canach I 5:3 Koeppchen · alle Ergebnisse in der App",
+   "ab": 1795891674435,
+   "bis": 1795978074435
   }
  ],
  "live": []

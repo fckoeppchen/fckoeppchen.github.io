@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-28T18:16:51.121Z",
+ "stand": "2026-11-28T18:47:26.957Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -18637,9 +18637,9 @@
       "id": 45399,
       "n": "FC Koeppchen Wormeldange"
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 5,
+     "as": 3,
+     "gespielt": true,
      "forfait": false,
      "ort": "Terrain Munsbach (synth.)"
     },
