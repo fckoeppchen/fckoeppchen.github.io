@@ -132,6 +132,18 @@
    },
    "ab": 1795897022447,
    "bis": 1795983422447
+  },
+  {
+   "reiter": [
+    "MIN 1",
+    "Minimes U13"
+   ],
+   "id": "spieltag:19961:3",
+   "art": "spieltag",
+   "titel": "MIN 1 · Spieltag",
+   "text": "Spieltag 3 komplett: Koeppchen 3:4 Union Remich/Bous I · alle Ergebnisse in der App",
+   "ab": 1795899733634,
+   "bis": 1795986133634
   }
  ],
  "live": []
