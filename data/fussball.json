@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-29T16:46:53.655Z",
+ "stand": "2026-11-29T17:17:00.107Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -2436,9 +2436,9 @@
       "id": 45208,
       "n": "FC Luxembourg City"
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 3,
+     "as": 1,
+     "gespielt": true,
      "forfait": false,
      "ort": "Stade FC The Belval (Belvaux, synth.)"
     },
@@ -2454,9 +2454,9 @@
       "id": 44810,
       "n": "Union Remich/Bous"
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 6,
+     "as": 1,
+     "gespielt": true,
      "forfait": false,
      "ort": "Stade Fernand Weber (Canach)"
     },
