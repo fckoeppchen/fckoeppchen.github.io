@@ -2,23 +2,6 @@
  "ereignisse": [
   {
    "reiter": [
-    "MIN 1",
-    "Minimes U13"
-   ],
-   "id": "tabelle:19961:45396:3:2:4:2026-11-28",
-   "art": "tabelle",
-   "titel": "MIN 1 · Tabelle",
-   "text": "Koeppchen jetzt 4. Platz · 2 Punkte aus 3 Spielen",
-   "basis": {
-    "pl": 4,
-    "pkt": 2,
-    "sp": 2
-   },
-   "ab": 1795889825371,
-   "bis": 1795976225371
-  },
-  {
-   "reiter": [
     "SCO",
     "Scolaires U15"
    ],
