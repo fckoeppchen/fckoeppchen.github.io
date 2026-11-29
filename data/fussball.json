@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-29T17:17:00.107Z",
+ "stand": "2026-11-29T17:46:59.164Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -2472,9 +2472,9 @@
       "id": 44892,
       "n": "FC Lorentzweiler"
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 4,
+     "as": 4,
+     "gespielt": true,
      "forfait": false,
      "ort": "Stade Schintgespesch (Mersch)"
     },
@@ -21812,9 +21812,9 @@
      "id": 44749,
      "n": "Victoria Rosport"
     },
-    "hs": null,
-    "as": null,
-    "gespielt": false,
+    "hs": 6,
+    "as": 0,
+    "gespielt": true,
     "forfait": false,
     "ort": "Stade Jos Haupert (Niederkorn)"
    },
@@ -21848,9 +21848,9 @@
      "id": 44811,
      "n": "Swift Hesperange"
     },
-    "hs": null,
-    "as": null,
-    "gespielt": false,
+    "hs": 2,
+    "as": 1,
+    "gespielt": true,
     "forfait": false,
     "ort": "Stade An de Millewisen (Strassen)"
    },
@@ -21866,9 +21866,9 @@
      "id": 44690,
      "n": "Etzella Ettelbruck"
     },
-    "hs": null,
-    "as": null,
-    "gespielt": false,
+    "hs": 3,
+    "as": 0,
+    "gespielt": true,
     "forfait": false,
     "ort": "Stade John Grün (Mondorf)"
    },
@@ -27222,8 +27222,8 @@
    "w": 5
   },
   "1011093": {
-   "c": 3,
-   "t": 0,
+   "c": 45,
+   "t": 1,
    "r": 0,
    "w": 5
   },
