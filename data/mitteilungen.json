@@ -28,6 +28,17 @@
    },
    "ab": 1795932000000,
    "bis": 1796018400000
+  },
+  {
+   "reiter": [
+    "Woche"
+   ],
+   "id": "woche:2026-11-30",
+   "art": "woche",
+   "titel": "Unsere Woche",
+   "text": "Diese Woche 5 Spiele, davon 4 zu Hause",
+   "ab": 1796029200000,
+   "bis": 1796072400000
   }
  ],
  "live": [
