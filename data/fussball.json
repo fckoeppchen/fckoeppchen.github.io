@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-29T14:16:48.939Z",
+ "stand": "2026-11-29T14:46:45.102Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -13577,7 +13577,7 @@
      },
      "hs": null,
      "as": null,
-     "gespielt": false,
+     "gespielt": true,
      "forfait": false,
      "ort": "Terrain Breil (Echternach, synth.)"
     },
@@ -27216,7 +27216,7 @@
  },
  "wetter": {
   "1002146": {
-   "c": 51,
+   "c": 53,
    "t": 1,
    "r": 30,
    "w": 5
