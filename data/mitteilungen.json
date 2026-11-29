@@ -161,7 +161,37 @@
    },
    "ab": 1795932000000,
    "bis": 1796018400000
+  },
+  {
+   "reiter": [
+    "Seniors 1"
+   ],
+   "id": "heute:1002146",
+   "art": "heute",
+   "titel": "Seniors 1 · Heute Spiel",
+   "text": "16:00 gegen CS Fola Esch-Alzette · 📍 Stade E. Mayrisch (Esch)",
+   "ab": 1795942800000,
+   "bis": 1795964400000
   }
  ],
- "live": []
+ "live": [
+  {
+   "id": 1002146,
+   "reiter": [
+    "Seniors 1 · live"
+   ],
+   "titel": "📡 Seniors 1",
+   "d": "2026-11-29T16:00:00+01:00",
+   "h": "CS Fola Esch-Alzette",
+   "a": "Koeppchen",
+   "wirHeim": false,
+   "gegner": "CS Fola Esch-Alzette",
+   "anstoss": "2026-11-29T16:00:00+01:00",
+   "fupaTeam": "m1",
+   "fupaWir": "fc-koeppchen",
+   "ticker": "lticker:1002146",
+   "halbzeit": "lhalbzeit:1002146",
+   "ende": "ende-live:1002146"
+  }
+ ]
 }
