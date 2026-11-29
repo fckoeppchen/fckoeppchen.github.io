@@ -26,29 +26,6 @@
   },
   {
    "reiter": [
-    "MIN 1",
-    "Minimes U13"
-   ],
-   "art": "trainer",
-   "spiel": 6,
-   "basis": {
-    "reiter": "MIN 1",
-    "art": "Hallenturnier",
-    "datum": "2026-11-29",
-    "zeit": "09:30",
-    "gegner": "FC Longwy",
-    "heim": false,
-    "ort": "Longwy",
-    "abgesagt": false
-   },
-   "ab": 1795887027570,
-   "bis": 1795941000000,
-   "id": "trainer:6:2026-11-28T17:20:27.570Z",
-   "titel": "MIN 1 · Abgesagt",
-   "text": "So., 29.11. um 09:30 · Hallenturnier: FC Longwy · 📍 Longwy fällt aus"
-  },
-  {
-   "reiter": [
     "POU 1",
     "Poussins U11"
    ],
