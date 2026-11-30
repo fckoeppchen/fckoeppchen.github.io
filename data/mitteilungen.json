@@ -19,6 +19,17 @@
   },
   {
    "reiter": [
+    "Seniors 2"
+   ],
+   "id": "heute:1011093",
+   "art": "heute",
+   "titel": "Seniors 2 · Heute Spiel",
+   "text": "20:00 gegen FC Differdange 03 · 📍 Am Ga (Wormeldange, synth.)",
+   "ab": 1796029200000,
+   "bis": 1796065200000
+  },
+  {
+   "reiter": [
     "Woche"
    ],
    "id": "woche:2026-11-30",
@@ -31,22 +42,22 @@
  ],
  "live": [
   {
-   "id": 1002146,
+   "id": 1011093,
    "reiter": [
-    "Seniors 1 · live"
+    "Seniors 2 · live"
    ],
-   "titel": "📡 Seniors 1",
-   "d": "2026-11-29T16:00:00+01:00",
-   "h": "CS Fola Esch-Alzette",
-   "a": "Koeppchen",
-   "wirHeim": false,
-   "gegner": "CS Fola Esch-Alzette",
-   "anstoss": "2026-11-29T16:00:00+01:00",
-   "fupaTeam": "m1",
+   "titel": "📡 Seniors 2",
+   "d": "2026-11-30T20:00:00+01:00",
+   "h": "Koeppchen I",
+   "a": "FC Differdange 03",
+   "wirHeim": true,
+   "gegner": "FC Differdange 03",
+   "anstoss": "2026-11-30T20:00:00+01:00",
+   "fupaTeam": "mr1",
    "fupaWir": "fc-koeppchen",
-   "ticker": "lticker:1002146",
-   "halbzeit": "lhalbzeit:1002146",
-   "ende": "ende-live:1002146"
+   "ticker": "lticker:1011093",
+   "halbzeit": "lhalbzeit:1011093",
+   "ende": "ende-live:1011093"
   }
  ]
 }
