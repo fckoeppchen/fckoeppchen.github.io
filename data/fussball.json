@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-30T21:17:22.384Z",
+ "stand": "2026-11-30T22:31:51.770Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -4813,37 +4813,37 @@
      "pl": 1,
      "id": 45863,
      "n": "Una Strassen I",
-     "sp": 8,
+     "sp": 9,
      "s": 7,
      "u": 0,
-     "nl": 1,
-     "t": 44,
-     "g": 17,
+     "nl": 2,
+     "t": 46,
+     "g": 21,
      "pkt": 21
     },
     {
      "pl": 2,
      "id": 44791,
      "n": "Atert Bissen I",
-     "sp": 8,
-     "s": 5,
+     "sp": 9,
+     "s": 6,
      "u": 2,
      "nl": 1,
-     "t": 34,
-     "g": 17,
-     "pkt": 17
+     "t": 38,
+     "g": 19,
+     "pkt": 20
     },
     {
      "pl": 3,
      "id": 45624,
      "n": "FC Differdange 03",
-     "sp": 7,
+     "sp": 8,
      "s": 4,
-     "u": 1,
+     "u": 2,
      "nl": 2,
-     "t": 27,
-     "g": 13,
-     "pkt": 13
+     "t": 30,
+     "g": 16,
+     "pkt": 14
     },
     {
      "pl": 4,
@@ -4871,87 +4871,87 @@
     },
     {
      "pl": 6,
-     "id": 44750,
-     "n": "Victoria Rosport",
-     "sp": 7,
+     "id": 44553,
+     "n": "Union Titus Pétange I",
+     "sp": 8,
      "s": 3,
      "u": 2,
-     "nl": 2,
-     "t": 13,
-     "g": 15,
+     "nl": 3,
+     "t": 24,
+     "g": 23,
      "pkt": 11
     },
     {
      "pl": 7,
-     "id": 44553,
-     "n": "Union Titus Pétange I",
-     "sp": 7,
+     "id": 45403,
+     "n": "FC Koeppchen Wormeldange I",
+     "sp": 9,
      "s": 3,
-     "u": 1,
-     "nl": 3,
-     "t": 21,
-     "g": 20,
-     "pkt": 10
+     "u": 2,
+     "nl": 4,
+     "t": 30,
+     "g": 30,
+     "pkt": 11
     },
     {
      "pl": 8,
-     "id": 45403,
-     "n": "FC Koeppchen Wormeldange I",
+     "id": 44750,
+     "n": "Victoria Rosport",
      "sp": 8,
      "s": 3,
-     "u": 1,
-     "nl": 4,
-     "t": 27,
-     "g": 27,
-     "pkt": 10
+     "u": 2,
+     "nl": 3,
+     "t": 15,
+     "g": 18,
+     "pkt": 11
     },
     {
      "pl": 9,
-     "id": 44981,
-     "n": "Racing FC Union Luxembourg",
-     "sp": 8,
-     "s": 2,
-     "u": 3,
-     "nl": 3,
-     "t": 21,
-     "g": 26,
-     "pkt": 9
+     "id": 45383,
+     "n": "Résidence Walferdange I",
+     "sp": 9,
+     "s": 3,
+     "u": 2,
+     "nl": 4,
+     "t": 34,
+     "g": 47,
+     "pkt": 11
     },
     {
      "pl": 10,
-     "id": 45383,
-     "n": "Résidence Walferdange I",
-     "sp": 8,
+     "id": 44981,
+     "n": "Racing FC Union Luxembourg",
+     "sp": 9,
      "s": 2,
-     "u": 2,
-     "nl": 4,
-     "t": 31,
-     "g": 45,
-     "pkt": 8
+     "u": 4,
+     "nl": 3,
+     "t": 24,
+     "g": 29,
+     "pkt": 10
     },
     {
      "pl": 11,
      "id": 44588,
      "n": "F91 Dudelange",
-     "sp": 7,
+     "sp": 8,
      "s": 1,
-     "u": 1,
+     "u": 2,
      "nl": 5,
-     "t": 19,
-     "g": 22,
-     "pkt": 4
+     "t": 22,
+     "g": 25,
+     "pkt": 5
     },
     {
      "pl": 12,
      "id": 46224,
      "n": "FC Lorentzweiler",
-     "sp": 7,
+     "sp": 8,
      "s": 1,
-     "u": 0,
+     "u": 1,
      "nl": 6,
-     "t": 11,
-     "g": 32,
-     "pkt": 3
+     "t": 14,
+     "g": 35,
+     "pkt": 4
     }
    ],
    "spiele": [
@@ -5850,9 +5850,9 @@
       "id": 45863,
       "n": "Una Strassen I"
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 4,
+     "as": 2,
+     "gespielt": true,
      "forfait": false,
      "ort": "Stade Klengbousbierg 2 (Bissen, synth.)"
     },
@@ -5868,9 +5868,9 @@
       "id": 44981,
       "n": "Racing FC Union Luxembourg"
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 3,
+     "as": 3,
+     "gespielt": true,
      "forfait": false,
      "ort": "Stade Aloyse Meyer (Dudelange, synth.)"
     },
@@ -5886,9 +5886,9 @@
       "id": 45624,
       "n": "FC Differdange 03"
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 3,
+     "as": 3,
+     "gespielt": true,
      "forfait": false,
      "ort": "Am Ga (Wormeldange, synth.)"
     },
@@ -27217,9 +27217,9 @@
  "wetter": {
   "1011093": {
    "c": 45,
-   "t": 0,
+   "t": 1,
    "r": 0,
-   "w": 0
+   "w": 5
   }
  },
  "wetterOrte": {

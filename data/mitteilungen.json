@@ -59,26 +59,34 @@
    "text": "Spieltag 9 komplett (2 Spiele verlegt): unser Spiel noch offen · alle Ergebnisse in der App",
    "ab": 1796073459570,
    "bis": 1796159859570
+  },
+  {
+   "reiter": [
+    "Seniors 2"
+   ],
+   "id": "ende:1011093",
+   "art": "ende",
+   "titel": "Seniors 2 · Endstand",
+   "text": "Koeppchen I 3:3 FC Differdange 03",
+   "ab": 1796077929133,
+   "bis": 1796142729133
+  },
+  {
+   "reiter": [
+    "Seniors 2"
+   ],
+   "id": "tabelle:18918:45403:9:11:7:2026-12-01",
+   "art": "tabelle",
+   "titel": "Seniors 2 · Tabelle",
+   "text": "Koeppchen I jetzt 7. Platz (vorher 8.) · 11 Punkte aus 9 Spielen",
+   "basis": {
+    "pl": 8,
+    "pkt": 10,
+    "sp": 8
+   },
+   "ab": 1796104800000,
+   "bis": 1796191200000
   }
  ],
- "live": [
-  {
-   "id": 1011093,
-   "reiter": [
-    "Seniors 2 · live"
-   ],
-   "titel": "📡 Seniors 2",
-   "d": "2026-11-30T20:00:00+01:00",
-   "h": "Koeppchen I",
-   "a": "FC Differdange 03",
-   "wirHeim": true,
-   "gegner": "FC Differdange 03",
-   "anstoss": "2026-11-30T20:00:00+01:00",
-   "fupaTeam": "mr1",
-   "fupaWir": "fc-koeppchen",
-   "ticker": "lticker:1011093",
-   "halbzeit": "lhalbzeit:1011093",
-   "ende": "ende-live:1011093"
-  }
- ]
+ "live": []
 }
