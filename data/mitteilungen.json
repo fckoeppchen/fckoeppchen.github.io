@@ -2,28 +2,6 @@
  "ereignisse": [
   {
    "reiter": [
-    "Seniors 2"
-   ],
-   "id": "heute:1011093",
-   "art": "heute",
-   "titel": "Seniors 2 · Heute Spiel",
-   "text": "20:00 gegen FC Differdange 03 · 📍 Am Ga (Wormeldange, synth.)",
-   "ab": 1796029200000,
-   "bis": 1796065200000
-  },
-  {
-   "reiter": [
-    "Woche"
-   ],
-   "id": "woche:2026-11-30",
-   "art": "woche",
-   "titel": "Unsere Woche",
-   "text": "Diese Woche 5 Spiele, davon 4 zu Hause",
-   "ab": 1796029200000,
-   "bis": 1796072400000
-  },
-  {
-   "reiter": [
     "Seniors 1"
    ],
    "id": "ende:1002146",
@@ -59,6 +37,28 @@
    },
    "ab": 1796036528968,
    "bis": 1796122928968
+  },
+  {
+   "reiter": [
+    "BGL"
+   ],
+   "id": "bgl:20262027:14",
+   "art": "spieltag",
+   "titel": "BGL · Spieltag",
+   "text": "Spieltag 14 komplett (1 Spiel verlegt): alle Ergebnisse in der App",
+   "ab": 1796073459570,
+   "bis": 1796159859570
+  },
+  {
+   "reiter": [
+    "Seniors 3"
+   ],
+   "id": "spieltag:18936:9",
+   "art": "spieltag",
+   "titel": "Seniors 3 · Spieltag",
+   "text": "Spieltag 9 komplett (2 Spiele verlegt): unser Spiel noch offen · alle Ergebnisse in der App",
+   "ab": 1796073459570,
+   "bis": 1796159859570
   }
  ],
  "live": [

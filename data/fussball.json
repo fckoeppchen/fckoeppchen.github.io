@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-30T11:01:52.696Z",
+ "stand": "2026-11-30T21:17:22.384Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -5832,9 +5832,9 @@
       "id": 45383,
       "n": "Résidence Walferdange I"
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 2,
+     "as": 3,
+     "gespielt": true,
      "forfait": false,
      "ort": "Terrain Ralingen (synth.)"
     },
@@ -18698,42 +18698,6 @@
      "ort": "Terrain Am Brill (Moutfort, synth.)"
     },
     {
-     "id": 6320053,
-     "d": "2026-12-12T00:00:01+01:00",
-     "tag": 5,
-     "h": {
-      "id": 45958,
-      "n": "Swift Hesperange I"
-     },
-     "a": {
-      "id": 45928,
-      "n": "ENT Munsbach/Mensdorf/Canach I"
-     },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
-     "forfait": false,
-     "ort": "Terrain synthétique (Hesperange, synth.)"
-    },
-    {
-     "id": 6320051,
-     "d": "2026-12-12T00:00:01+01:00",
-     "tag": 5,
-     "h": {
-      "id": 46200,
-      "n": "US Moutfort-Medingen"
-     },
-     "a": {
-      "id": 45746,
-      "n": "Tricolore Gasperich"
-     },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
-     "forfait": false,
-     "ort": "Terrain Am Brill (Moutfort, synth.)"
-    },
-    {
      "id": 6320052,
      "d": "2026-12-12T13:00:00+01:00",
      "tag": 5,
@@ -18750,6 +18714,42 @@
      "gespielt": false,
      "forfait": false,
      "ort": "Stade Municipal (Bettembourg, synth.)"
+    },
+    {
+     "id": 6320051,
+     "d": "2026-12-12T15:00:00+01:00",
+     "tag": 5,
+     "h": {
+      "id": 46200,
+      "n": "US Moutfort-Medingen"
+     },
+     "a": {
+      "id": 45746,
+      "n": "Tricolore Gasperich"
+     },
+     "hs": null,
+     "as": null,
+     "gespielt": false,
+     "forfait": false,
+     "ort": "Terrain Am Brill (Moutfort, synth.)"
+    },
+    {
+     "id": 6320053,
+     "d": "2026-12-12T16:30:00+01:00",
+     "tag": 5,
+     "h": {
+      "id": 45958,
+      "n": "Swift Hesperange I"
+     },
+     "a": {
+      "id": 45928,
+      "n": "ENT Munsbach/Mensdorf/Canach I"
+     },
+     "hs": null,
+     "as": null,
+     "gespielt": false,
+     "forfait": false,
+     "ort": "Terrain synthétique (Hesperange, synth.)"
     }
    ],
    "start": "2026-11-14T15:00:00+01:00"
@@ -19051,8 +19051,26 @@
      "ort": "Terrain um Gréin (Remich, synth.)"
     },
     {
+     "id": 6345051,
+     "d": "2026-12-12T14:00:00+01:00",
+     "tag": 5,
+     "h": {
+      "id": 46353,
+      "n": "ENT Biwer/Berbourg/UMW I"
+     },
+     "a": {
+      "id": 46022,
+      "n": "Union Remich/Bous I"
+     },
+     "hs": null,
+     "as": null,
+     "gespielt": false,
+     "forfait": false,
+     "ort": "Terrain au Parc (Mertert, synth.)"
+    },
+    {
      "id": 6345052,
-     "d": "2026-12-12T00:00:01+01:00",
+     "d": "2026-12-12T15:00:00+01:00",
      "tag": 5,
      "h": {
       "id": 45396,
@@ -19070,7 +19088,7 @@
     },
     {
      "id": 6345053,
-     "d": "2026-12-12T01:30:00+01:00",
+     "d": "2026-12-12T16:00:00+01:00",
      "tag": 5,
      "h": {
       "id": 44738,
@@ -19085,24 +19103,6 @@
      "gespielt": false,
      "forfait": false,
      "ort": "Terrain 2 (Junglinster, synth.)"
-    },
-    {
-     "id": 6345051,
-     "d": "2026-12-12T14:00:00+01:00",
-     "tag": 5,
-     "h": {
-      "id": 46353,
-      "n": "ENT Biwer/Berbourg/UMW I"
-     },
-     "a": {
-      "id": 46022,
-      "n": "Union Remich/Bous I"
-     },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
-     "forfait": false,
-     "ort": "Terrain au Parc (Mertert, synth.)"
     }
    ],
    "start": "2026-11-14T16:00:00+01:00"
@@ -21783,24 +21783,6 @@
     "ort": "Stade de la Frontière (Esch)"
    },
    {
-    "id": 1001146,
-    "d": "2026-11-29T16:00:00+01:00",
-    "tag": 14,
-    "h": {
-     "id": 44790,
-     "n": "Atert Bissen"
-    },
-    "a": {
-     "id": 44988,
-     "n": "FC Differdange 03"
-    },
-    "hs": null,
-    "as": null,
-    "gespielt": false,
-    "forfait": false,
-    "ort": "Stade Klengbousbierg (Bissen)"
-   },
-   {
     "id": 1001147,
     "d": "2026-11-29T16:00:00+01:00",
     "tag": 14,
@@ -22033,6 +22015,24 @@
     "gespielt": false,
     "forfait": false,
     "ort": "Party-Rent-Arena (Rosport)"
+   },
+   {
+    "id": 1001146,
+    "d": "2026-12-09T20:00:00+01:00",
+    "tag": 14,
+    "h": {
+     "id": 44790,
+     "n": "Atert Bissen"
+    },
+    "a": {
+     "id": 44988,
+     "n": "FC Differdange 03"
+    },
+    "hs": null,
+    "as": null,
+    "gespielt": false,
+    "forfait": false,
+    "ort": "Stade Klengbousbierg (Bissen)"
    },
    {
     "id": 1001162,
@@ -27217,9 +27217,9 @@
  "wetter": {
   "1011093": {
    "c": 45,
-   "t": 1,
+   "t": 0,
    "r": 0,
-   "w": 5
+   "w": 0
   }
  },
  "wetterOrte": {
