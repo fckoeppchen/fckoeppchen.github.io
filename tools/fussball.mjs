@@ -581,6 +581,8 @@ export const coachMitGegner = art => art === "Freundschaftsspiel" || art === "Na
 // Steht dasselbe Spiel inzwischen auch bei der FLF (vom Nutzer, 28.10.2026: Nachholspiel PUP 1 gegen UMW, von der FLF noch nicht
 // neu angesetzt)? Gleiche Mannschaft, gleicher Tag, und der Gegner passt (ein Wort gleich oder die Anfangsbuchstaben: „UMW“ =
 // „Union Mertert-Wasserbillig“) — beim Nachholspiel reicht der Tag. Dann zeigt die App nur das FLF-Spiel.
+// LALUX-Turniere nie (vom Nutzer, 1.12.2026): ein Trainer-Turnier am selben Tag ist ein anderes Turnier (der Verein teilt die Mannschaft auf),
+// und „Cup“ kommt in beiden Namen vor.
 const LEER = new Set(["fc", "us", "as", "cs", "sc", "un", "ent", "union", "jeunesse", "racing", "sporting", "koeppchen", "wormeldange", "i", "ii", "iii"]);
 const woerter = n => String(n).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").split(/[^a-z0-9]+/).filter(w => w && !/^\d+$/.test(w));
 export function gegnerPasst(coach, flf) {
@@ -595,8 +597,8 @@ export function coachDazu(D, liste) {
   for (const s of liste || []) {
     // Je Mannschaft eine Kopie mit derselben id: jeder Reiter zeigt sie, Woche/Kalender/Mitteilungen nehmen sie einmal.
     const alle = coachTeile(s.reiter).map(r => D.teams.find(t => t.reiter === r)).filter(Boolean);
-    const ts = alle.filter(t => !eigeneSpiele(D, t).some(sp => !sp.coach && tagLuxD(sp.d) === s.datum
-      && (s.art === "Nachholspiel" || (s.art === "Hallenturnier" && sp.lalux) || gegnerPasst(s.gegner, (D.teams.some(o => o.id === sp.h.id || (o.ids || []).includes(sp.h.id)) ? sp.a : sp.h).n))));
+    const ts = alle.filter(t => !eigeneSpiele(D, t).some(sp => !sp.coach && !sp.lalux && tagLuxD(sp.d) === s.datum
+      && (s.art === "Nachholspiel" || gegnerPasst(s.gegner, (D.teams.some(o => o.id === sp.h.id || (o.ids || []).includes(sp.h.id)) ? sp.a : sp.h).n))));
     if (ts.length < alle.length) D.coachDoppelt.push(s.id);
     const mehrere = ts.length > 1 ? coachName(s.reiter) : null;
     for (const t of ts) {

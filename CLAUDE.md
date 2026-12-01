@@ -588,7 +588,8 @@ eigenen Newschannel verteilen, die alte Adresse war zu lang. Neu: GitHub-**Organ
   „PUP“ (`lalux.mannschaften`, wie bei Coach „MIN 1+2“), Gegner „LALUX Indoor Cup · Gruppe K“, Schild „LALUX Indoor“ (`pillArt`, `artText`),
   darunter „1. Runde · mit …“ (`coachZusatz`). Kalender (Gruppen-Kalender einmal) „⚽ Koeppchen MIN · LALUX Indoor in Rosport“, 3 Stunden,
   Gruppe und Gegner in der Beschreibung. Mitteilung „MIN · Morgen Spiel“ („14:00 · LALUX Indoor Cup in Rosport (1. Runde, Gruppe K)“),
-  kein „Neues Spiel“. Trainer-Eintrag „Hallenturnier“ am selben Tag → nur das der FLF (wie `coachDoppelt`). Koeppi, Morgen-/Heute-Kasten,
+  kein „Neues Spiel“. Trainer-Turnier am selben Tag bleibt neben dem LALUX-Turnier stehen (vom Nutzer, 1.12.2026: der Verein teilt
+  die Mannschaft auf; vorher „nur das der FLF“, und `gegnerPasst` hielt „Christmas Youth Cup“/„LALUX Indoor Cup“ wegen „Cup“ für gleich) — LALUX ist aus `coachDoppelt` ganz raus. Koeppi, Morgen-/Heute-Kasten,
   Woche, „Letztes Spiel“ ohne Sonderweg. Tests (548) mit Gegenproben; Browser mit gestellter Uhr (MIN 1, POU Vortag, PUP Spieltag, Woche, danach).
 - **Leiste der Spieltage in „Unsere Woche“** (vom Nutzer, 22.11.2026, Fassung 22.11. neu a; Muster A/B/C gezeigt, gewählt B + Knopf „Woche“ links):
   unter dem Kasten „Unsere Woche“ eine wischbare Leiste (`wocheLeiste`, `.kstrip`, `.kc`): ganz links „🗓️ Woche · alle Spiele“ (Standard, Ansicht wie

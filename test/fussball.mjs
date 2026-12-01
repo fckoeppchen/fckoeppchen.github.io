@@ -1335,9 +1335,11 @@ gleich(M.nachSpieltag(D.klassen[19189].spiele).map(([t, s]) => [t, s.length]), [
      "LALUX: kein „Neues Spiel“");
   laluxDazu(D1, [{ kat: "U13", ...g[0] }]);
   ok(eigeneSpiele(D1, D1.teams[0]).length === 1, "LALUX: zweimal eingehängt bleibt ein Spiel");
-  // Hat ein Trainer dasselbe Hallenturnier über Coach eingetragen, zeigt die App nur das der FLF.
-  coachDazu(D1, [{ id: 5, reiter: "MIN 1", art: "Hallenturnier", datum: "2026-12-13", zeit: "14:00", gegner: "Halle Consdorf", heim: false, ort: "Consdorf", abgesagt: false }]);
-  ok(D1.coachDoppelt.includes(5) && !eigeneSpiele(D1, D1.teams[0]).some(s => s.coach), "LALUX: gleiches Hallenturnier vom Trainer → nur das der FLF");
+  // Trainer-Turnier am selben Tag wie LALUX (vom Nutzer, 1.12.2026: der Verein teilt die Mannschaft auf) → beide stehen da,
+  // auch wenn beide „Cup“ heißen.
+  coachDazu(D1, [{ id: 5, reiter: "MIN 1+MIN 2", art: "Hallenturnier", datum: "2026-12-13", zeit: "09:00", gegner: "Koeppchen Christmas Youth Cup", heim: true, ort: "Am Ga (Wormeldange, synth.)", abgesagt: false }]);
+  ok(!D1.coachDoppelt.includes(5) && eigeneSpiele(D1, D1.teams[0]).some(s => s.coach) && eigeneSpiele(D1, D1.teams[0]).some(s => s.lalux),
+     "LALUX: Trainer-Turnier am selben Tag bleibt neben dem LALUX-Turnier stehen");
 }
 // Coach, Stufe 1 (vom Nutzer, 27.10.2026): Trainer-Spiele vom Worker → Klassen wie BAM.
 {
