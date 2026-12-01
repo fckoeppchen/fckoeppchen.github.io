@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-30T22:31:51.770Z",
+ "stand": "2026-12-01T06:01:57.170Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -5904,9 +5904,9 @@
       "id": 44553,
       "n": "Union Titus Pétange I"
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 3,
+     "as": 3,
+     "gespielt": true,
      "forfait": false,
      "ort": "Terrain 2 (Lorentzweiler, synth.)"
     },
@@ -24931,7 +24931,6 @@
   "pokal": 487,
   "spiele": {
    "13611": 15800,
-   "1002112": 13932,
    "1002127": 13940,
    "1002137": 13944,
    "1002146": 13955
@@ -27214,14 +27213,7 @@
   "Terrain 2 (Lintgen, synth.)": "Rue de la Gare, L-7448 Lintgen",
   "Terrain Op Birkelt (Larochette, synth.)": "Plateau Birkelt, L-7620 Larochette"
  },
- "wetter": {
-  "1011093": {
-   "c": 45,
-   "t": 1,
-   "r": 0,
-   "w": 5
-  }
- },
+ "wetter": {},
  "wetterOrte": {
   "LU-5499 Dreiborn": [
    49.617,

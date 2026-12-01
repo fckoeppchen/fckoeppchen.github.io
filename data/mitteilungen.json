@@ -4,17 +4,6 @@
    "reiter": [
     "Seniors 1"
    ],
-   "id": "ende:1002146",
-   "art": "ende",
-   "titel": "Seniors 1 · Endstand",
-   "text": "CS Fola Esch-Alzette 2:1 Koeppchen",
-   "ab": 1796036528968,
-   "bis": 1796101328968
-  },
-  {
-   "reiter": [
-    "Seniors 1"
-   ],
    "id": "spieltag:18888:14",
    "art": "spieltag",
    "titel": "Seniors 1 · Spieltag",
@@ -86,6 +75,17 @@
    },
    "ab": 1796104800000,
    "bis": 1796191200000
+  },
+  {
+   "reiter": [
+    "Seniors 2"
+   ],
+   "id": "spieltag:18918:9",
+   "art": "spieltag",
+   "titel": "Seniors 2 · Spieltag",
+   "text": "Spieltag 9 komplett: Koeppchen I 3:3 FC Differdange 03 · alle Ergebnisse in der App",
+   "ab": 1796104947247,
+   "bis": 1796191347247
   }
  ],
  "live": []
