@@ -114,6 +114,34 @@
    "id": "trainer:8:2026-12-01T06:57:42.285Z",
    "titel": "POU 1+2 · Neues Spiel",
    "text": "Sa., 12.12. um 14:00 · Hallenturnier: Koeppchen Christmas Youth Cup · 📍 Am Ga (Wormeldange, synth.)"
+  },
+  {
+   "reiter": [
+    "MIN 1",
+    "MIN 2",
+    "Minimes U13"
+   ],
+   "art": "trainer",
+   "spiel": 9,
+   "ab": 1796108969253,
+   "bis": 1796281769253,
+   "id": "trainer:9:2026-12-01T06:59:29.253Z",
+   "titel": "MIN 1+2 · Neues Spiel",
+   "text": "So., 13.12. um 14:30 · Hallenturnier: Koeppchen Christmas Youth Cup · 📍 Am Ga (Wormeldange, synth.)"
+  },
+  {
+   "reiter": [
+    "PUP 1",
+    "PUP 2",
+    "Pupilles U9"
+   ],
+   "art": "trainer",
+   "spiel": 10,
+   "ab": 1796109034427,
+   "bis": 1796281834427,
+   "id": "trainer:10:2026-12-01T07:00:34.427Z",
+   "titel": "PUP 1+2 · Neues Spiel",
+   "text": "So., 13.12. um 09:00 · Hallenturnier: Koeppchen Christmas Youth Cup · 📍 Am Ga (Wormeldange, synth.)"
   }
  ],
  "live": []

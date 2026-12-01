@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-01T06:58:55.614Z",
+ "stand": "2026-12-01T07:01:16.500Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -94,7 +94,8 @@
    "kurz": "MIN",
    "klassen": [
     19233,
-    "lalux-45397"
+    "lalux-45397",
+    "coach-45397"
    ],
    "reiter": "MIN 2",
    "datei": "u13-2.ics",
@@ -19894,6 +19895,31 @@
       "gegner": "FC Longwy"
      },
      "abgesagt": true
+    },
+    {
+     "id": 8000000009,
+     "d": "2026-12-13T14:30:00+01:00",
+     "tag": null,
+     "h": {
+      "id": 45396,
+      "n": "FC Koeppchen Wormeldange MIN 1+2"
+     },
+     "a": {
+      "id": 0,
+      "n": "Hallenturnier: Koeppchen Christmas Youth Cup"
+     },
+     "hs": null,
+     "as": null,
+     "gespielt": false,
+     "forfait": false,
+     "ort": "Am Ga (Wormeldange, synth.)",
+     "coach": {
+      "art": "Hallenturnier",
+      "gegner": "Koeppchen Christmas Youth Cup",
+      "ende": "18:15",
+      "bem": "Koeppchen Christmas Youth Cup",
+      "mannschaften": "MIN 1+2"
+     }
     }
    ],
    "start": "2026-11-29"
@@ -20002,6 +20028,41 @@
     }
    ],
    "start": "2026-12-12"
+  },
+  "coach-45397": {
+   "id": "coach-45397",
+   "n": "Vom Trainer eingetragen",
+   "typ": "FM",
+   "ergebnisse": false,
+   "tabelle": null,
+   "spiele": [
+    {
+     "id": 8000000009,
+     "d": "2026-12-13T14:30:00+01:00",
+     "tag": null,
+     "h": {
+      "id": 45397,
+      "n": "FC Koeppchen Wormeldange MIN 1+2"
+     },
+     "a": {
+      "id": 0,
+      "n": "Hallenturnier: Koeppchen Christmas Youth Cup"
+     },
+     "hs": null,
+     "as": null,
+     "gespielt": false,
+     "forfait": false,
+     "ort": "Am Ga (Wormeldange, synth.)",
+     "coach": {
+      "art": "Hallenturnier",
+      "gegner": "Koeppchen Christmas Youth Cup",
+      "ende": "18:15",
+      "bem": "Koeppchen Christmas Youth Cup",
+      "mannschaften": "MIN 1+2"
+     }
+    }
+   ],
+   "start": "2026-12-13"
   }
  },
  "bgl": {
@@ -25081,9 +25142,39 @@
    "bem": "Koeppchen Christmas Youth Cup",
    "abgesagt": false,
    "geaendert": "2026-12-01T06:57:42.285Z"
+  },
+  {
+   "id": 10,
+   "reiter": "PUP 1+PUP 2",
+   "art": "Hallenturnier",
+   "datum": "2026-12-13",
+   "zeit": "09:00",
+   "ende": "14:00",
+   "gegner": "Koeppchen Christmas Youth Cup",
+   "heim": true,
+   "ort": "Am Ga (Wormeldange, synth.)",
+   "bem": "Koeppchen Christmas Youth Cup",
+   "abgesagt": false,
+   "geaendert": "2026-12-01T07:00:34.427Z"
+  },
+  {
+   "id": 9,
+   "reiter": "MIN 1+MIN 2",
+   "art": "Hallenturnier",
+   "datum": "2026-12-13",
+   "zeit": "14:30",
+   "ende": "18:15",
+   "gegner": "Koeppchen Christmas Youth Cup",
+   "heim": true,
+   "ort": "Am Ga (Wormeldange, synth.)",
+   "bem": "Koeppchen Christmas Youth Cup",
+   "abgesagt": false,
+   "geaendert": "2026-12-01T06:59:29.253Z"
   }
  ],
- "coachDoppelt": [],
+ "coachDoppelt": [
+  10
+ ],
  "rtl": {
   "saison": 30,
   "wettbewerbe": [
