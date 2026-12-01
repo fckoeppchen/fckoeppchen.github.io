@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-01T07:17:06.666Z",
+ "stand": "2026-12-01T22:31:54.669Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -8363,24 +8363,6 @@
      "ort": "Terrain 2 (Mensdorf, synth.)"
     },
     {
-     "id": 1015094,
-     "d": "2026-11-27T00:00:01+01:00",
-     "tag": 9,
-     "h": {
-      "id": 44743,
-      "n": "Jeunesse Biwer"
-     },
-     "a": {
-      "id": 45404,
-      "n": "FC Koeppchen Wormeldange II"
-     },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
-     "forfait": false,
-     "ort": "Terrain 2 (Biwer)"
-    },
-    {
      "id": 1015092,
      "d": "2026-11-27T20:00:00+01:00",
      "tag": 9,
@@ -8415,24 +8397,6 @@
      "gespielt": true,
      "forfait": false,
      "ort": "Terrain 2 (Lintgen, synth.)"
-    },
-    {
-     "id": 1015091,
-     "d": "2026-11-27T20:00:00+01:00",
-     "tag": 9,
-     "h": {
-      "id": 46587,
-      "n": "Olympia Christnach-Waldbillig I"
-     },
-     "a": {
-      "id": 45708,
-      "n": "Alisontia Steinsel"
-     },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
-     "forfait": false,
-     "ort": "Terrain Am Lahr (Christnach)"
     },
     {
      "id": 1015096,
@@ -8579,6 +8543,42 @@
      "gespielt": false,
      "forfait": false,
      "ort": "Terrain 2 (Mensdorf, synth.)"
+    },
+    {
+     "id": 1015094,
+     "d": "2026-12-11T20:00:00+01:00",
+     "tag": 9,
+     "h": {
+      "id": 44743,
+      "n": "Jeunesse Biwer"
+     },
+     "a": {
+      "id": 45404,
+      "n": "FC Koeppchen Wormeldange II"
+     },
+     "hs": null,
+     "as": null,
+     "gespielt": false,
+     "forfait": false,
+     "ort": "Terrain 2 (Biwer)"
+    },
+    {
+     "id": 1015091,
+     "d": "2026-12-11T20:00:00+01:00",
+     "tag": 9,
+     "h": {
+      "id": 46587,
+      "n": "Olympia Christnach-Waldbillig I"
+     },
+     "a": {
+      "id": 45708,
+      "n": "Alisontia Steinsel"
+     },
+     "hs": null,
+     "as": null,
+     "gespielt": false,
+     "forfait": false,
+     "ort": "Terrain Am Lahr (Christnach)"
     },
     {
      "id": 1015113,
@@ -18703,24 +18703,6 @@
      "ort": "Terrain Am Brill (Moutfort, synth.)"
     },
     {
-     "id": 6320052,
-     "d": "2026-12-12T13:00:00+01:00",
-     "tag": 5,
-     "h": {
-      "id": 46329,
-      "n": "SC Bettembourg II"
-     },
-     "a": {
-      "id": 45399,
-      "n": "FC Koeppchen Wormeldange"
-     },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
-     "forfait": false,
-     "ort": "Stade Municipal (Bettembourg, synth.)"
-    },
-    {
      "id": 6320051,
      "d": "2026-12-12T15:00:00+01:00",
      "tag": 5,
@@ -18755,6 +18737,24 @@
      "gespielt": false,
      "forfait": false,
      "ort": "Terrain synthétique (Hesperange, synth.)"
+    },
+    {
+     "id": 6320052,
+     "d": "2026-12-12T18:00:00+01:00",
+     "tag": 5,
+     "h": {
+      "id": 46329,
+      "n": "SC Bettembourg II"
+     },
+     "a": {
+      "id": 45399,
+      "n": "FC Koeppchen Wormeldange"
+     },
+     "hs": null,
+     "as": null,
+     "gespielt": false,
+     "forfait": false,
+     "ort": "Stade Municipal (Bettembourg, synth.)"
     }
    ],
    "start": "2026-11-14T15:00:00+01:00"

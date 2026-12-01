@@ -2,39 +2,6 @@
  "ereignisse": [
   {
    "reiter": [
-    "BGL"
-   ],
-   "id": "bgl:20262027:14",
-   "art": "spieltag",
-   "titel": "BGL · Spieltag",
-   "text": "Spieltag 14 komplett (1 Spiel verlegt): alle Ergebnisse in der App",
-   "ab": 1796073459570,
-   "bis": 1796159859570
-  },
-  {
-   "reiter": [
-    "Seniors 3"
-   ],
-   "id": "spieltag:18936:9",
-   "art": "spieltag",
-   "titel": "Seniors 3 · Spieltag",
-   "text": "Spieltag 9 komplett (2 Spiele verlegt): unser Spiel noch offen · alle Ergebnisse in der App",
-   "ab": 1796073459570,
-   "bis": 1796159859570
-  },
-  {
-   "reiter": [
-    "Seniors 2"
-   ],
-   "id": "ende:1011093",
-   "art": "ende",
-   "titel": "Seniors 2 · Endstand",
-   "text": "Koeppchen I 3:3 FC Differdange 03",
-   "ab": 1796077929133,
-   "bis": 1796142729133
-  },
-  {
-   "reiter": [
     "Seniors 2"
    ],
    "id": "tabelle:18918:45403:9:11:7:2026-12-01",
