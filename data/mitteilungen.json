@@ -86,6 +86,34 @@
    "text": "Spieltag 9 komplett: Koeppchen I 3:3 FC Differdange 03 · alle Ergebnisse in der App",
    "ab": 1796104947247,
    "bis": 1796191347247
+  },
+  {
+   "reiter": [
+    "BAM 1",
+    "BAM 2",
+    "Bambinis U7"
+   ],
+   "art": "trainer",
+   "spiel": 7,
+   "ab": 1796108819356,
+   "bis": 1796281619356,
+   "id": "trainer:7:2026-12-01T06:56:59.356Z",
+   "titel": "BAM 1+2 · Neues Spiel",
+   "text": "Sa., 12.12. um 09:00 · Hallenturnier: Koeppchen Christmas Youth Cup · 📍 Am Ga (Wormeldange, synth.)"
+  },
+  {
+   "reiter": [
+    "POU 1",
+    "POU 2",
+    "Poussins U11"
+   ],
+   "art": "trainer",
+   "spiel": 8,
+   "ab": 1796108862285,
+   "bis": 1796281662285,
+   "id": "trainer:8:2026-12-01T06:57:42.285Z",
+   "titel": "POU 1+2 · Neues Spiel",
+   "text": "Sa., 12.12. um 14:00 · Hallenturnier: Koeppchen Christmas Youth Cup · 📍 Am Ga (Wormeldange, synth.)"
   }
  ],
  "live": []

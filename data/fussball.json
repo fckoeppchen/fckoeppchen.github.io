@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-01T06:01:57.170Z",
+ "stand": "2026-12-01T06:58:55.614Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -140,7 +140,8 @@
    "kurz": "POU",
    "klassen": [
     19369,
-    "lalux-45394"
+    "lalux-45394",
+    "coach-45394"
    ],
    "reiter": "POU 2",
    "datei": "u11-2.ics",
@@ -206,7 +207,8 @@
    "alter": "U7 Bambinis",
    "kurz": "BAM",
    "klassen": [
-    "bam-6"
+    "bam-6",
+    "coach-9000701"
    ],
    "reiter": "BAM 1",
    "datei": "u7-1.ics",
@@ -226,7 +228,8 @@
    "alter": "U7 Bambinis",
    "kurz": "BAM",
    "klassen": [
-    "bam-6"
+    "bam-6",
+    "coach-9000702"
    ],
    "reiter": "BAM 2",
    "datei": "u7-2.ics",
@@ -19833,6 +19836,31 @@
       "art": "Freundschaftsspiel",
       "gegner": "URB"
      }
+    },
+    {
+     "id": 8000000008,
+     "d": "2026-12-12T14:00:00+01:00",
+     "tag": null,
+     "h": {
+      "id": 45395,
+      "n": "FC Koeppchen Wormeldange POU 1+2"
+     },
+     "a": {
+      "id": 0,
+      "n": "Hallenturnier: Koeppchen Christmas Youth Cup"
+     },
+     "hs": null,
+     "as": null,
+     "gespielt": false,
+     "forfait": false,
+     "ort": "Am Ga (Wormeldange, synth.)",
+     "coach": {
+      "art": "Hallenturnier",
+      "gegner": "Koeppchen Christmas Youth Cup",
+      "ende": "19:00",
+      "bem": "Koeppchen Christmas Youth Cup",
+      "mannschaften": "POU 1+2"
+     }
     }
    ],
    "start": "2026-11-08"
@@ -19869,6 +19897,111 @@
     }
    ],
    "start": "2026-11-29"
+  },
+  "coach-9000701": {
+   "id": "coach-9000701",
+   "n": "Vom Trainer eingetragen",
+   "typ": "FM",
+   "ergebnisse": false,
+   "tabelle": null,
+   "spiele": [
+    {
+     "id": 8000000007,
+     "d": "2026-12-12T09:00:00+01:00",
+     "tag": null,
+     "h": {
+      "id": 9000701,
+      "n": "FC Koeppchen Wormeldange BAM 1+2"
+     },
+     "a": {
+      "id": 0,
+      "n": "Hallenturnier: Koeppchen Christmas Youth Cup"
+     },
+     "hs": null,
+     "as": null,
+     "gespielt": false,
+     "forfait": false,
+     "ort": "Am Ga (Wormeldange, synth.)",
+     "coach": {
+      "art": "Hallenturnier",
+      "gegner": "Koeppchen Christmas Youth Cup",
+      "ende": "13:30",
+      "bem": "Koeppchen Christmas Youth Cup",
+      "mannschaften": "BAM 1+2"
+     }
+    }
+   ],
+   "start": "2026-12-12"
+  },
+  "coach-9000702": {
+   "id": "coach-9000702",
+   "n": "Vom Trainer eingetragen",
+   "typ": "FM",
+   "ergebnisse": false,
+   "tabelle": null,
+   "spiele": [
+    {
+     "id": 8000000007,
+     "d": "2026-12-12T09:00:00+01:00",
+     "tag": null,
+     "h": {
+      "id": 9000702,
+      "n": "FC Koeppchen Wormeldange BAM 1+2"
+     },
+     "a": {
+      "id": 0,
+      "n": "Hallenturnier: Koeppchen Christmas Youth Cup"
+     },
+     "hs": null,
+     "as": null,
+     "gespielt": false,
+     "forfait": false,
+     "ort": "Am Ga (Wormeldange, synth.)",
+     "coach": {
+      "art": "Hallenturnier",
+      "gegner": "Koeppchen Christmas Youth Cup",
+      "ende": "13:30",
+      "bem": "Koeppchen Christmas Youth Cup",
+      "mannschaften": "BAM 1+2"
+     }
+    }
+   ],
+   "start": "2026-12-12"
+  },
+  "coach-45394": {
+   "id": "coach-45394",
+   "n": "Vom Trainer eingetragen",
+   "typ": "FM",
+   "ergebnisse": false,
+   "tabelle": null,
+   "spiele": [
+    {
+     "id": 8000000008,
+     "d": "2026-12-12T14:00:00+01:00",
+     "tag": null,
+     "h": {
+      "id": 45394,
+      "n": "FC Koeppchen Wormeldange POU 1+2"
+     },
+     "a": {
+      "id": 0,
+      "n": "Hallenturnier: Koeppchen Christmas Youth Cup"
+     },
+     "hs": null,
+     "as": null,
+     "gespielt": false,
+     "forfait": false,
+     "ort": "Am Ga (Wormeldange, synth.)",
+     "coach": {
+      "art": "Hallenturnier",
+      "gegner": "Koeppchen Christmas Youth Cup",
+      "ende": "19:00",
+      "bem": "Koeppchen Christmas Youth Cup",
+      "mannschaften": "POU 1+2"
+     }
+    }
+   ],
+   "start": "2026-12-12"
   }
  },
  "bgl": {
@@ -24920,6 +25053,34 @@
    "bem": null,
    "abgesagt": true,
    "geaendert": "2026-11-28T17:20:27.570Z"
+  },
+  {
+   "id": 7,
+   "reiter": "BAM 1+BAM 2",
+   "art": "Hallenturnier",
+   "datum": "2026-12-12",
+   "zeit": "09:00",
+   "ende": "13:30",
+   "gegner": "Koeppchen Christmas Youth Cup",
+   "heim": true,
+   "ort": "Am Ga (Wormeldange, synth.)",
+   "bem": "Koeppchen Christmas Youth Cup",
+   "abgesagt": false,
+   "geaendert": "2026-12-01T06:56:59.356Z"
+  },
+  {
+   "id": 8,
+   "reiter": "POU 1+POU 2",
+   "art": "Hallenturnier",
+   "datum": "2026-12-12",
+   "zeit": "14:00",
+   "ende": "19:00",
+   "gegner": "Koeppchen Christmas Youth Cup",
+   "heim": true,
+   "ort": "Am Ga (Wormeldange, synth.)",
+   "bem": "Koeppchen Christmas Youth Cup",
+   "abgesagt": false,
+   "geaendert": "2026-12-01T06:57:42.285Z"
   }
  ],
  "coachDoppelt": [],
