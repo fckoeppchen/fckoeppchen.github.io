@@ -2,33 +2,6 @@
  "ereignisse": [
   {
    "reiter": [
-    "Seniors 1"
-   ],
-   "id": "spieltag:18888:14",
-   "art": "spieltag",
-   "titel": "Seniors 1 · Spieltag",
-   "text": "Spieltag 14 komplett: CS Fola Esch-Alzette 2:1 Koeppchen · alle Ergebnisse in der App",
-   "ab": 1796036528968,
-   "bis": 1796122928968
-  },
-  {
-   "reiter": [
-    "Seniors 1"
-   ],
-   "id": "tabelle:18888:44831:14:11:14:2026-11-30",
-   "art": "tabelle",
-   "titel": "Seniors 1 · Tabelle",
-   "text": "Koeppchen jetzt 14. Platz · 11 Punkte aus 14 Spielen",
-   "basis": {
-    "pl": 14,
-    "pkt": 11,
-    "sp": 13
-   },
-   "ab": 1796036528968,
-   "bis": 1796122928968
-  },
-  {
-   "reiter": [
     "BGL"
    ],
    "id": "bgl:20262027:14",
