@@ -4,22 +4,6 @@
    "reiter": [
     "Seniors 2"
    ],
-   "id": "tabelle:18918:45403:9:11:7:2026-12-01",
-   "art": "tabelle",
-   "titel": "Seniors 2 · Tabelle",
-   "text": "Koeppchen I jetzt 7. Platz (vorher 8.) · 11 Punkte aus 9 Spielen",
-   "basis": {
-    "pl": 8,
-    "pkt": 10,
-    "sp": 8
-   },
-   "ab": 1796104800000,
-   "bis": 1796191200000
-  },
-  {
-   "reiter": [
-    "Seniors 2"
-   ],
    "id": "spieltag:18918:9",
    "art": "spieltag",
    "titel": "Seniors 2 · Spieltag",
