@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-02T15:41:10.578Z",
+ "stand": "2026-12-02T17:50:47.272Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -19506,7 +19506,7 @@
        "US Moutfort-Medingen",
        "Daring Echternach II"
       ],
-      "zeitSicher": true
+      "zeitSicher": false
      }
     },
     {
@@ -19532,7 +19532,7 @@
        "ENT Biwer/Berbourg II",
        "FC Munsbach"
       ],
-      "zeitSicher": true
+      "zeitSicher": false
      }
     }
    ],
