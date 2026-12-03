@@ -127,7 +127,13 @@ export const KEINE_ERG = ["U7", "U9", "U11"];
 // (sportComplexes), jeder Platz (sportFields) gehört zu einer Anlage. Gespeichert wird je Platzname (= sp.ort) nur für Plätze
 // unserer Spiele. Mehrdeutige Namen bekommen keine Adresse (lieber keine als eine falsche). Die FLF schreibt in Großbuchstaben.
 const KLEIN = new Set(["de", "du", "des", "la", "le", "les", "et", "sur", "um", "am", "an", "der", "den", "dem", "op", "a", "bei", "beim", "zum", "zur", "von", "an", "en", "aux", "au"]);
+// Schreibfehler in den FLF-Daten, die Google Maps nicht findet (vom Nutzer, 3.12.2026: Berbourg „Schullstrooss“, richtig wie in
+// Biwer „Schoulstrooss“). Wird nach dem Lesbarmachen ersetzt, ganzes Wort.
+const STRASSE_FEHLER = { Schullstrooss: "Schoulstrooss" };
 export function strasse(s) {
+  return strasseLesbar(s).replace(/[A-Za-zÀ-ÿ]+/g, w => STRASSE_FEHLER[w] || w);
+}
+function strasseLesbar(s) {
   return (s || "").trim().toLowerCase().replace(/\s+/g, " ")
     .replace(/[a-zà-ÿ]+/g, (w, i, ganz) => {
       const vor = ganz[i - 1];

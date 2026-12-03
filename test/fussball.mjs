@@ -1646,6 +1646,8 @@ gleich(M.nachSpieltag(D.klassen[19189].spiele).map(([t, s]) => [t, s.length]), [
   ok(strasse("RUE JOS. MOSCARDO") === "Rue Jos. Moscardo" && strasse("RUE DE L'ECOLE") === "Rue de l'Ecole" && strasse("NEIE WEE") === "Neie Wee"
     && strasse("RUE JEAN-PIERRE BAUSCH") === "Rue Jean-Pierre Bausch" && strasse("D'GENNERWISS") === "D'Gennerwiss" && strasse("RUE DE LA GARE") === "Rue de la Gare",
     "Adresse: Großbuchstaben der FLF lesbar");
+  ok(strasse("SCHULLSTROOSS") === "Schoulstrooss" && strasse("RUE SCHULLSTROOSSER") === "Rue Schullstroosser",
+    "Adresse: bekannter FLF-Schreibfehler berichtigt (nur ganzes Wort)");
   const felder = [{ id: 1, name: "Stade Jos Philippart (Rodange)", sportComplex: { id: 10 } }, { id: 2, name: "Terrain 2", sportComplex: { id: 11 } },
     { id: 3, name: "Terrain 2", sportComplex: { id: 12 } }, { id: 4, name: "Am Ga (Wormeldange, synth.)", sportComplex: { id: 13 } }];
   const anlagen = [{ id: 10, houseNumber: "9", street: "RUE JOS. MOSCARDO", cityId: 1 }, { id: 11, houseNumber: "", street: "A" }, { id: 12, houseNumber: "", street: "B" },
