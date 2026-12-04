@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-04T07:24:49.095Z",
+ "stand": "2026-12-04T09:07:32.876Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -13618,7 +13618,7 @@
      },
      "hs": null,
      "as": null,
-     "gespielt": false,
+     "gespielt": true,
      "forfait": false,
      "ort": "Terrain Maartbësch (Berdorf)"
     }
@@ -19946,6 +19946,30 @@
       "bem": "Koeppchen Christmas Youth Cup",
       "mannschaften": "MIN 1+2"
      }
+    },
+    {
+     "id": 8000000011,
+     "d": "2027-01-24T14:00:00+01:00",
+     "tag": null,
+     "h": {
+      "id": 0,
+      "n": "Hallenturnier: Aspelt"
+     },
+     "a": {
+      "id": 45396,
+      "n": "FC Koeppchen Wormeldange MIN 1+2"
+     },
+     "hs": null,
+     "as": null,
+     "gespielt": false,
+     "forfait": false,
+     "ort": "Aspelt",
+     "coach": {
+      "art": "Hallenturnier",
+      "gegner": "Aspelt",
+      "ende": "18:00",
+      "mannschaften": "MIN 1+2"
+     }
     }
    ],
    "start": "2026-11-29"
@@ -20119,6 +20143,30 @@
       "gegner": "Koeppchen Christmas Youth Cup",
       "ende": "18:15",
       "bem": "Koeppchen Christmas Youth Cup",
+      "mannschaften": "MIN 1+2"
+     }
+    },
+    {
+     "id": 8000000011,
+     "d": "2027-01-24T14:00:00+01:00",
+     "tag": null,
+     "h": {
+      "id": 0,
+      "n": "Hallenturnier: Aspelt"
+     },
+     "a": {
+      "id": 45397,
+      "n": "FC Koeppchen Wormeldange MIN 1+2"
+     },
+     "hs": null,
+     "as": null,
+     "gespielt": false,
+     "forfait": false,
+     "ort": "Aspelt",
+     "coach": {
+      "art": "Hallenturnier",
+      "gegner": "Aspelt",
+      "ende": "18:00",
       "mannschaften": "MIN 1+2"
      }
     }
@@ -25231,6 +25279,20 @@
    "bem": "Koeppchen Christmas Youth Cup",
    "abgesagt": false,
    "geaendert": "2026-12-01T06:59:29.253Z"
+  },
+  {
+   "id": 11,
+   "reiter": "MIN 1+MIN 2",
+   "art": "Hallenturnier",
+   "datum": "2027-01-24",
+   "zeit": "14:00",
+   "ende": "18:00",
+   "gegner": "Aspelt",
+   "heim": false,
+   "ort": "Aspelt",
+   "bem": null,
+   "abgesagt": false,
+   "geaendert": "2026-12-04T09:05:42.463Z"
   }
  ],
  "coachDoppelt": [],

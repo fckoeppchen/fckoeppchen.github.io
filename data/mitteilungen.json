@@ -2,6 +2,20 @@
  "ereignisse": [
   {
    "reiter": [
+    "MIN 1",
+    "MIN 2",
+    "Minimes U13"
+   ],
+   "art": "trainer",
+   "spiel": 11,
+   "ab": 1796375742463,
+   "bis": 1796548542463,
+   "id": "trainer:11:2026-12-04T09:05:42.463Z",
+   "titel": "MIN 1+2 · Neues Spiel",
+   "text": "So., 24.1. um 14:00 · Hallenturnier: Aspelt · 📍 Aspelt"
+  },
+  {
+   "reiter": [
     "SCO",
     "Scolaires U15"
    ],

@@ -64,4 +64,13 @@ LOCATION:Rosport
 DESCRIPTION:LALUX Indoor Cup\, 1. Runde\, Gruppe K\nMit Victoria Rosport\, 
  US Sandweiler\, Swift Hesperange\, FC Les Aiglons Dalheim\, Avenir Beggen
 END:VEVENT
+BEGIN:VEVENT
+UID:flf-8000000011@fc-koeppchen
+DTSTAMP:20260701T000000Z
+DTSTART:20270124T130000Z
+DTEND:20270124T170000Z
+SUMMARY:⚽ Hallenturnier: Aspelt – Koeppchen MIN 1+2
+LOCATION:Aspelt
+DESCRIPTION:Vom Trainer eingetragen\nbis ca. 18:00
+END:VEVENT
 END:VCALENDAR
