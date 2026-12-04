@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-04T11:02:04.364Z",
+ "stand": "2026-12-04T21:16:54.445Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -8447,9 +8447,9 @@
       "id": 45006,
       "n": "US Moutfort-Medingen"
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 0,
+     "as": 3,
+     "gespielt": true,
      "forfait": false,
      "ort": "Stade Henri Bausch (Steinsel, synth.)"
     },
@@ -8567,18 +8567,18 @@
      "d": "2026-12-11T20:00:00+01:00",
      "tag": 9,
      "h": {
-      "id": 46587,
-      "n": "Olympia Christnach-Waldbillig I"
-     },
-     "a": {
       "id": 45708,
       "n": "Alisontia Steinsel"
+     },
+     "a": {
+      "id": 46587,
+      "n": "Olympia Christnach-Waldbillig I"
      },
      "hs": null,
      "as": null,
      "gespielt": false,
      "forfait": false,
-     "ort": "Terrain Am Lahr (Christnach)"
+     "ort": "Stade Henri Bausch (Steinsel, synth.)"
     },
     {
      "id": 1015113,
@@ -9453,24 +9453,6 @@
      "ort": "Terrain Op Birkelt (Larochette, synth.)"
     },
     {
-     "id": 1015191,
-     "d": "2027-04-23T20:00:00+02:00",
-     "tag": 19,
-     "h": {
-      "id": 45708,
-      "n": "Alisontia Steinsel"
-     },
-     "a": {
-      "id": 46587,
-      "n": "Olympia Christnach-Waldbillig I"
-     },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
-     "forfait": false,
-     "ort": "Stade Henri Bausch (Steinsel, synth.)"
-    },
-    {
      "id": 1015193,
      "d": "2027-04-23T20:00:00+02:00",
      "tag": 19,
@@ -9505,6 +9487,24 @@
      "gespielt": false,
      "forfait": false,
      "ort": "Terrain 2 (Grevenmacher, synth.)"
+    },
+    {
+     "id": 1015191,
+     "d": "2027-04-23T20:00:00+02:00",
+     "tag": 19,
+     "h": {
+      "id": 46587,
+      "n": "Olympia Christnach-Waldbillig I"
+     },
+     "a": {
+      "id": 45708,
+      "n": "Alisontia Steinsel"
+     },
+     "hs": null,
+     "as": null,
+     "gespielt": false,
+     "forfait": false,
+     "ort": "Terrain Am Lahr (Christnach)"
     },
     {
      "id": 1015196,
@@ -19056,6 +19056,24 @@
      "ort": "Terrain um Gréin (Remich, synth.)"
     },
     {
+     "id": 6345053,
+     "d": "2026-12-10T18:00:00+01:00",
+     "tag": 5,
+     "h": {
+      "id": 44738,
+      "n": "Jeunesse Junglinster I"
+     },
+     "a": {
+      "id": 44755,
+      "n": "Victoria Rosport I"
+     },
+     "hs": null,
+     "as": null,
+     "gespielt": false,
+     "forfait": false,
+     "ort": "Terrain 2 (Junglinster, synth.)"
+    },
+    {
      "id": 6345051,
      "d": "2026-12-12T14:00:00+01:00",
      "tag": 5,
@@ -19090,24 +19108,6 @@
      "gespielt": false,
      "forfait": false,
      "ort": "Am Ga (Wormeldange, synth.)"
-    },
-    {
-     "id": 6345053,
-     "d": "2026-12-12T16:00:00+01:00",
-     "tag": 5,
-     "h": {
-      "id": 44738,
-      "n": "Jeunesse Junglinster I"
-     },
-     "a": {
-      "id": 44755,
-      "n": "Victoria Rosport I"
-     },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
-     "forfait": false,
-     "ort": "Terrain 2 (Junglinster, synth.)"
     }
    ],
    "start": "2026-11-14T16:00:00+01:00"
