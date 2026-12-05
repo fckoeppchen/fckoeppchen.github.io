@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-05T16:46:54.558Z",
+ "stand": "2026-12-05T17:46:53.509Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -18696,9 +18696,9 @@
       "id": 46329,
       "n": "SC Bettembourg II"
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 5,
+     "as": 1,
+     "gespielt": true,
      "forfait": false,
      "ort": "Terrain Am Brill (Moutfort, synth.)"
     },

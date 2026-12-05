@@ -46,6 +46,18 @@
    },
    "ab": 1796487433299,
    "bis": 1796573833299
+  },
+  {
+   "reiter": [
+    "SCO",
+    "Scolaires U15"
+   ],
+   "id": "spieltag:19905:4",
+   "art": "spieltag",
+   "titel": "SCO · Spieltag",
+   "text": "Spieltag 4 komplett: Koeppchen 0:2 Swift Hesperange I · alle Ergebnisse in der App",
+   "ab": 1796492832381,
+   "bis": 1796579232381
   }
  ],
  "live": []
