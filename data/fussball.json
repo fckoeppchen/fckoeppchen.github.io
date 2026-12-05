@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-05T15:16:51.661Z",
+ "stand": "2026-12-05T15:41:38.422Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -18660,9 +18660,9 @@
       "id": 45928,
       "n": "ENT Munsbach/Mensdorf/Canach I"
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 1,
+     "as": 3,
+     "gespielt": true,
      "forfait": false,
      "ort": "Stade Emile Bintner (Luxembourg, synth.)"
     },
