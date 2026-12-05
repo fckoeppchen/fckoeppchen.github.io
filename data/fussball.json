@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-05T20:16:48.686Z",
+ "stand": "2026-12-05T20:47:01.517Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -8520,9 +8520,9 @@
       "id": 44743,
       "n": "Jeunesse Biwer"
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 0,
+     "as": 1,
+     "gespielt": true,
      "forfait": false,
      "ort": "Terrain Munsbach (synth.)"
     },
@@ -27589,7 +27589,7 @@
  },
  "wetter": {
   "1002154": {
-   "c": 2,
+   "c": 3,
    "t": 3,
    "r": 0,
    "w": 10
