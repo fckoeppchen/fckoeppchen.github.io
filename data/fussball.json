@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-06T18:16:54.340Z",
+ "stand": "2026-12-06T19:17:16.258Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -2639,9 +2639,9 @@
       "id": 45113,
       "n": "CS Fola Esch-Alzette"
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 0,
+     "as": 0,
+     "gespielt": true,
      "forfait": false,
      "ort": "Stade Municipal (Bettembourg, synth.)"
     },
