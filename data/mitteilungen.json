@@ -2,23 +2,6 @@
  "ereignisse": [
   {
    "reiter": [
-    "SCO",
-    "Scolaires U15"
-   ],
-   "id": "tabelle:19905:45399:4:0:6:2026-12-05",
-   "art": "tabelle",
-   "titel": "SCO · Tabelle",
-   "text": "Koeppchen jetzt 6. Platz · 0 Punkte aus 4 Spielen",
-   "basis": {
-    "pl": 6,
-    "pkt": 0,
-    "sp": 3
-   },
-   "ab": 1796494643132,
-   "bis": 1796581043132
-  },
-  {
-   "reiter": [
     "MIN 1",
     "Minimes U13"
    ],
