@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-06T20:16:56.014Z",
+ "stand": "2026-12-06T20:46:51.853Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -2585,9 +2585,9 @@
       "id": 44892,
       "n": "FC Lorentzweiler"
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 2,
+     "as": 1,
+     "gespielt": true,
      "forfait": false,
      "ort": "Am Ga (Wormeldange, synth.)"
     },
@@ -2603,9 +2603,9 @@
       "id": 45041,
       "n": "FC Rodange 91"
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 1,
+     "as": 2,
+     "gespielt": true,
      "forfait": false,
      "ort": "Luxembourg-Cents"
     },
