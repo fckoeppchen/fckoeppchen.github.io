@@ -44,6 +44,17 @@
    "text": "Spieltag 15 komplett: Koeppchen 2:1 FC Lorentzweiler · alle Ergebnisse in der App",
    "ab": 1796590026597,
    "bis": 1796676426597
+  },
+  {
+   "reiter": [
+    "Woche"
+   ],
+   "id": "woche:2026-12-07",
+   "art": "woche",
+   "titel": "Unsere Woche",
+   "text": "Diese Woche 10 Spiele, davon 5 zu Hause",
+   "ab": 1796634000000,
+   "bis": 1796677200000
   }
  ],
  "live": []
