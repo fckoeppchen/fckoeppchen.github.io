@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-06T17:17:23.313Z",
+ "stand": "2026-12-06T17:46:50.994Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -2549,9 +2549,9 @@
       "id": 44560,
       "n": "Union Titus Pétange"
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 6,
+     "as": 0,
+     "gespielt": true,
      "forfait": false,
      "ort": "Stade Avenir Beggen (Luxembourg)"
     },
@@ -2567,9 +2567,9 @@
       "id": 44799,
       "n": "FC The Belval Belvaux"
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 3,
+     "as": 2,
+     "gespielt": true,
      "forfait": false,
      "ort": "Streetwheels Arena (Berbourg)"
     },
@@ -2621,9 +2621,9 @@
       "id": 45070,
       "n": "FC Mamer 32"
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 0,
+     "as": 0,
+     "gespielt": true,
      "forfait": false,
      "ort": "Terrain 1 (Mondercange)"
     },
@@ -22187,9 +22187,9 @@
      "id": 44598,
      "n": "Résidence Walferdange"
     },
-    "hs": null,
-    "as": null,
-    "gespielt": false,
+    "hs": 3,
+    "as": 1,
+    "gespielt": true,
     "forfait": false,
     "ort": "Stade de la Frontière (Esch)"
    },
@@ -22205,9 +22205,9 @@
      "id": 44823,
      "n": "US Rumelange"
     },
-    "hs": null,
-    "as": null,
-    "gespielt": false,
+    "hs": 2,
+    "as": 1,
+    "gespielt": true,
     "forfait": false,
     "ort": "Stade du Centre Sportif Deich (Ettelbruck)"
    },
@@ -22223,9 +22223,9 @@
      "id": 44975,
      "n": "Progrès Niederkorn"
     },
-    "hs": null,
-    "as": null,
-    "gespielt": false,
+    "hs": 1,
+    "as": 0,
+    "gespielt": true,
     "forfait": false,
     "ort": "Stade Jos Nosbaum (Dudelange)"
    },
@@ -22277,9 +22277,9 @@
      "id": 44884,
      "n": "FC Wiltz 71"
     },
-    "hs": null,
-    "as": null,
-    "gespielt": false,
+    "hs": 7,
+    "as": 0,
+    "gespielt": true,
     "forfait": false,
     "ort": "Dribbel (Bascharage)"
    },
@@ -22295,9 +22295,9 @@
      "id": 44980,
      "n": "Racing FC Union Luxembourg"
     },
-    "hs": null,
-    "as": null,
-    "gespielt": false,
+    "hs": 3,
+    "as": 6,
+    "gespielt": true,
     "forfait": false,
     "ort": "Stade Jos Becker (Hostert, synth.)"
    },
@@ -27592,7 +27592,7 @@
    "c": 3,
    "t": 1,
    "r": 0,
-   "w": 10
+   "w": 5
   },
   "1011104": {
    "c": 0,
