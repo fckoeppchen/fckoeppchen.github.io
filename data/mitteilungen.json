@@ -47,6 +47,22 @@
   },
   {
    "reiter": [
+    "Seniors 1"
+   ],
+   "id": "tabelle:18888:44831:15:14:13:2026-12-07",
+   "art": "tabelle",
+   "titel": "Seniors 1 · Tabelle",
+   "text": "Koeppchen jetzt 13. Platz (vorher 14.) · 14 Punkte aus 15 Spielen",
+   "basis": {
+    "pl": 14,
+    "pkt": 11,
+    "sp": 14
+   },
+   "ab": 1796623200000,
+   "bis": 1796709600000
+  },
+  {
+   "reiter": [
     "Woche"
    ],
    "id": "woche:2026-12-07",
