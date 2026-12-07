@@ -2,51 +2,6 @@
  "ereignisse": [
   {
    "reiter": [
-    "MIN 1",
-    "Minimes U13"
-   ],
-   "id": "spieltag:19961:4",
-   "art": "spieltag",
-   "titel": "MIN 1 · Spieltag",
-   "text": "Spieltag 4 komplett: ENT Biwer/Berbourg/UMW I 4:3 Koeppchen · alle Ergebnisse in der App",
-   "ab": 1796575636060,
-   "bis": 1796662036060
-  },
-  {
-   "reiter": [
-    "BGL"
-   ],
-   "id": "bgl:20262027:15",
-   "art": "spieltag",
-   "titel": "BGL · Spieltag",
-   "text": "Spieltag 15 komplett: alle Ergebnisse in der App",
-   "ab": 1796581029042,
-   "bis": 1796667429042
-  },
-  {
-   "reiter": [
-    "Seniors 1"
-   ],
-   "id": "ende:1002154",
-   "art": "ende",
-   "titel": "Seniors 1 · Endstand",
-   "text": "Koeppchen 2:1 FC Lorentzweiler",
-   "ab": 1796590026597,
-   "bis": 1796654826597
-  },
-  {
-   "reiter": [
-    "Seniors 1"
-   ],
-   "id": "spieltag:18888:15",
-   "art": "spieltag",
-   "titel": "Seniors 1 · Spieltag",
-   "text": "Spieltag 15 komplett: Koeppchen 2:1 FC Lorentzweiler · alle Ergebnisse in der App",
-   "ab": 1796590026597,
-   "bis": 1796676426597
-  },
-  {
-   "reiter": [
     "Seniors 1"
    ],
    "id": "tabelle:18888:44831:15:14:13:2026-12-07",
@@ -60,28 +15,6 @@
    },
    "ab": 1796623200000,
    "bis": 1796709600000
-  },
-  {
-   "reiter": [
-    "Seniors 2"
-   ],
-   "id": "heute:1011104",
-   "art": "heute",
-   "titel": "Seniors 2 · Heute Spiel",
-   "text": "20:00 gegen Racing FC Union Luxembourg · 📍 Terrain Hollerich (synth.)",
-   "ab": 1796634000000,
-   "bis": 1796670000000
-  },
-  {
-   "reiter": [
-    "Woche"
-   ],
-   "id": "woche:2026-12-07",
-   "art": "woche",
-   "titel": "Unsere Woche",
-   "text": "Diese Woche 10 Spiele, davon 5 zu Hause",
-   "ab": 1796634000000,
-   "bis": 1796677200000
   }
  ],
  "live": [

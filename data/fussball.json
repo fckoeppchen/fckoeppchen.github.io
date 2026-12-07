@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-07T11:02:07.943Z",
+ "stand": "2026-12-07T21:18:00.510Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -5981,9 +5981,9 @@
       "id": 44791,
       "n": "Atert Bissen I"
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 5,
+     "as": 4,
+     "gespielt": true,
      "forfait": false,
      "ort": "Terrain Jos Bloes (Bascharage, synth.)"
     },
@@ -6017,9 +6017,9 @@
       "id": 45482,
       "n": "US Rumelange"
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 3,
+     "as": 3,
+     "gespielt": true,
      "forfait": false,
      "ort": "Terrain 2 (Pétange, synth.)"
     },
@@ -27589,8 +27589,8 @@
  },
  "wetter": {
   "1011104": {
-   "c": 2,
-   "t": -1,
+   "c": 0,
+   "t": -3,
    "r": 0,
    "w": 5
   }
