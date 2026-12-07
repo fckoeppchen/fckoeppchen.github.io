@@ -15,6 +15,22 @@
    },
    "ab": 1796623200000,
    "bis": 1796709600000
+  },
+  {
+   "reiter": [
+    "Seniors 2"
+   ],
+   "id": "tabelle:18918:45403:9:11:8:2026-12-08",
+   "art": "tabelle",
+   "titel": "Seniors 2 · Tabelle",
+   "text": "Koeppchen I jetzt 8. Platz (vorher 7.) · 11 Punkte aus 9 Spielen",
+   "basis": {
+    "pl": 7,
+    "pkt": 11,
+    "sp": 9
+   },
+   "ab": 1796709600000,
+   "bis": 1796796000000
   }
  ],
  "live": [
