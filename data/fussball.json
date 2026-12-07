@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-06T22:32:00.002Z",
+ "stand": "2026-12-07T03:48:02.394Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -27588,12 +27588,6 @@
   "Terrain Op Birkelt (Larochette, synth.)": "Plateau Birkelt, L-7620 Larochette"
  },
  "wetter": {
-  "1002154": {
-   "c": 3,
-   "t": 1,
-   "r": 0,
-   "w": 5
-  },
   "1011104": {
    "c": 0,
    "t": -1,

@@ -63,6 +63,17 @@
   },
   {
    "reiter": [
+    "Seniors 2"
+   ],
+   "id": "heute:1011104",
+   "art": "heute",
+   "titel": "Seniors 2 · Heute Spiel",
+   "text": "20:00 gegen Racing FC Union Luxembourg · 📍 Terrain Hollerich (synth.)",
+   "ab": 1796634000000,
+   "bis": 1796670000000
+  },
+  {
+   "reiter": [
     "Woche"
    ],
    "id": "woche:2026-12-07",
@@ -73,5 +84,24 @@
    "bis": 1796677200000
   }
  ],
- "live": []
+ "live": [
+  {
+   "id": 1011104,
+   "reiter": [
+    "Seniors 2 · live"
+   ],
+   "titel": "📡 Seniors 2",
+   "d": "2026-12-07T20:00:00+01:00",
+   "h": "Racing FC Union Luxembourg",
+   "a": "Koeppchen I",
+   "wirHeim": false,
+   "gegner": "Racing FC Union Luxembourg",
+   "anstoss": "2026-12-07T20:00:00+01:00",
+   "fupaTeam": "mr1",
+   "fupaWir": "fc-koeppchen",
+   "ticker": "lticker:1011104",
+   "halbzeit": "lhalbzeit:1011104",
+   "ende": "ende-live:1011104"
+  }
+ ]
 }
