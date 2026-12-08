@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-08T11:02:23.026Z",
+ "stand": "2026-12-08T22:32:06.720Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -7398,13 +7398,13 @@
      "pl": 5,
      "id": 44609,
      "n": "Syra Mensdorf",
-     "sp": 8,
-     "s": 5,
+     "sp": 9,
+     "s": 6,
      "u": 0,
      "nl": 3,
-     "t": 27,
+     "t": 33,
      "g": 16,
-     "pkt": 15
+     "pkt": 18
     },
     {
      "pl": 6,
@@ -7446,12 +7446,12 @@
      "pl": 9,
      "id": 45335,
      "n": "Blo-Wäiss Medernach",
-     "sp": 9,
+     "sp": 10,
      "s": 2,
      "u": 2,
-     "nl": 5,
+     "nl": 6,
      "t": 28,
-     "g": 32,
+     "g": 38,
      "pkt": 8
     },
     {
@@ -8538,9 +8538,9 @@
       "id": 45335,
       "n": "Blo-Wäiss Medernach"
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 6,
+     "as": 0,
+     "gespielt": true,
      "forfait": false,
      "ort": "Terrain 2 (Mensdorf, synth.)"
     },
