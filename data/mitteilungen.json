@@ -2,22 +2,6 @@
  "ereignisse": [
   {
    "reiter": [
-    "Seniors 1"
-   ],
-   "id": "tabelle:18888:44831:15:14:13:2026-12-07",
-   "art": "tabelle",
-   "titel": "Seniors 1 · Tabelle",
-   "text": "Koeppchen jetzt 13. Platz (vorher 14.) · 14 Punkte aus 15 Spielen",
-   "basis": {
-    "pl": 14,
-    "pkt": 11,
-    "sp": 14
-   },
-   "ab": 1796623200000,
-   "bis": 1796709600000
-  },
-  {
-   "reiter": [
     "Seniors 2"
    ],
    "id": "tabelle:18918:45403:9:11:8:2026-12-08",
@@ -31,26 +15,45 @@
    },
    "ab": 1796709600000,
    "bis": 1796796000000
+  },
+  {
+   "reiter": [
+    "Seniors 2"
+   ],
+   "id": "ende:1011104",
+   "art": "ende",
+   "titel": "Seniors 2 · Endstand",
+   "text": "Racing FC Union Luxembourg 8:1 Koeppchen I",
+   "ab": 1796709751193,
+   "bis": 1796774551193
+  },
+  {
+   "reiter": [
+    "Seniors 2"
+   ],
+   "id": "spieltag:18918:10",
+   "art": "spieltag",
+   "titel": "Seniors 2 · Spieltag",
+   "text": "Spieltag 10 komplett: Racing FC Union Luxembourg 8:1 Koeppchen I · alle Ergebnisse in der App",
+   "ab": 1796709751193,
+   "bis": 1796796151193
+  },
+  {
+   "reiter": [
+    "Seniors 2"
+   ],
+   "id": "tabelle:18918:45403:10:11:10:2026-12-08",
+   "art": "tabelle",
+   "titel": "Seniors 2 · Tabelle",
+   "text": "Koeppchen I jetzt 10. Platz (vorher 8.) · 11 Punkte aus 10 Spielen",
+   "basis": {
+    "pl": 8,
+    "pkt": 11,
+    "sp": 9
+   },
+   "ab": 1796709751193,
+   "bis": 1796796151193
   }
  ],
- "live": [
-  {
-   "id": 1011104,
-   "reiter": [
-    "Seniors 2 · live"
-   ],
-   "titel": "📡 Seniors 2",
-   "d": "2026-12-07T20:00:00+01:00",
-   "h": "Racing FC Union Luxembourg",
-   "a": "Koeppchen I",
-   "wirHeim": false,
-   "gegner": "Racing FC Union Luxembourg",
-   "anstoss": "2026-12-07T20:00:00+01:00",
-   "fupaTeam": "mr1",
-   "fupaWir": "fc-koeppchen",
-   "ticker": "lticker:1011104",
-   "halbzeit": "lhalbzeit:1011104",
-   "ende": "ende-live:1011104"
-  }
- ]
+ "live": []
 }
