@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-08T06:01:52.643Z",
+ "stand": "2026-12-08T11:02:23.026Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -6042,6 +6042,24 @@
      "ort": "Terrain 2 (Lorentzweiler, synth.)"
     },
     {
+     "id": 1011112,
+     "d": "2027-02-19T20:00:00+01:00",
+     "tag": 11,
+     "h": {
+      "id": 46224,
+      "n": "FC Lorentzweiler"
+     },
+     "a": {
+      "id": 45624,
+      "n": "FC Differdange 03"
+     },
+     "hs": null,
+     "as": null,
+     "gespielt": false,
+     "forfait": false,
+     "ort": "Terrain 2 (Lorentzweiler, synth.)"
+    },
+    {
      "id": 1011113,
      "d": "2027-02-22T19:30:00+01:00",
      "tag": 11,
@@ -6112,24 +6130,6 @@
      "gespielt": false,
      "forfait": false,
      "ort": "Am Ga (Wormeldange, synth.)"
-    },
-    {
-     "id": 1011112,
-     "d": "2027-02-22T20:00:00+01:00",
-     "tag": 11,
-     "h": {
-      "id": 46224,
-      "n": "FC Lorentzweiler"
-     },
-     "a": {
-      "id": 45624,
-      "n": "FC Differdange 03"
-     },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
-     "forfait": false,
-     "ort": "Terrain 2 (Lorentzweiler, synth.)"
     },
     {
      "id": 1011111,
@@ -6258,6 +6258,24 @@
      "ort": "Terrain 2 (Strassen, synth.)"
     },
     {
+     "id": 1011133,
+     "d": "2027-03-05T20:00:00+01:00",
+     "tag": 13,
+     "h": {
+      "id": 46224,
+      "n": "FC Lorentzweiler"
+     },
+     "a": {
+      "id": 45230,
+      "n": "U.N. Käerjeng 97 I"
+     },
+     "hs": null,
+     "as": null,
+     "gespielt": false,
+     "forfait": false,
+     "ort": "Terrain 2 (Lorentzweiler, synth.)"
+    },
+    {
      "id": 1011135,
      "d": "2027-03-08T19:30:00+01:00",
      "tag": 13,
@@ -6310,24 +6328,6 @@
      "gespielt": false,
      "forfait": false,
      "ort": "Am Ga (Wormeldange, synth.)"
-    },
-    {
-     "id": 1011133,
-     "d": "2027-03-08T20:00:00+01:00",
-     "tag": 13,
-     "h": {
-      "id": 46224,
-      "n": "FC Lorentzweiler"
-     },
-     "a": {
-      "id": 45230,
-      "n": "U.N. Käerjeng 97 I"
-     },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
-     "forfait": false,
-     "ort": "Terrain 2 (Lorentzweiler, synth.)"
     },
     {
      "id": 1011136,
@@ -6474,6 +6474,24 @@
      "ort": "Terrain 2 (Strassen, synth.)"
     },
     {
+     "id": 1011152,
+     "d": "2027-03-19T20:00:00+01:00",
+     "tag": 15,
+     "h": {
+      "id": 46224,
+      "n": "FC Lorentzweiler"
+     },
+     "a": {
+      "id": 44791,
+      "n": "Atert Bissen I"
+     },
+     "hs": null,
+     "as": null,
+     "gespielt": false,
+     "forfait": false,
+     "ort": "Terrain 2 (Lorentzweiler, synth.)"
+    },
+    {
      "id": 1011151,
      "d": "2027-03-22T19:30:00+01:00",
      "tag": 15,
@@ -6508,24 +6526,6 @@
      "gespielt": false,
      "forfait": false,
      "ort": "Stade Thillenberg 1 (Differdange)"
-    },
-    {
-     "id": 1011152,
-     "d": "2027-03-22T20:00:00+01:00",
-     "tag": 15,
-     "h": {
-      "id": 46224,
-      "n": "FC Lorentzweiler"
-     },
-     "a": {
-      "id": 44791,
-      "n": "Atert Bissen I"
-     },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
-     "forfait": false,
-     "ort": "Terrain 2 (Lorentzweiler, synth.)"
     },
     {
      "id": 1011155,
@@ -6690,6 +6690,24 @@
      "ort": "Terrain 2 (Strassen, synth.)"
     },
     {
+     "id": 1011175,
+     "d": "2027-04-09T20:00:00+02:00",
+     "tag": 17,
+     "h": {
+      "id": 46224,
+      "n": "FC Lorentzweiler"
+     },
+     "a": {
+      "id": 45403,
+      "n": "FC Koeppchen Wormeldange I"
+     },
+     "hs": null,
+     "as": null,
+     "gespielt": false,
+     "forfait": false,
+     "ort": "Terrain 2 (Lorentzweiler, synth.)"
+    },
+    {
      "id": 1011173,
      "d": "2027-04-12T20:00:00+02:00",
      "tag": 17,
@@ -6706,24 +6724,6 @@
      "gespielt": false,
      "forfait": false,
      "ort": "Stade Thillenberg 1 (Differdange)"
-    },
-    {
-     "id": 1011175,
-     "d": "2027-04-12T20:00:00+02:00",
-     "tag": 17,
-     "h": {
-      "id": 46224,
-      "n": "FC Lorentzweiler"
-     },
-     "a": {
-      "id": 45403,
-      "n": "FC Koeppchen Wormeldange I"
-     },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
-     "forfait": false,
-     "ort": "Terrain 2 (Lorentzweiler, synth.)"
     },
     {
      "id": 1011176,
@@ -7014,6 +7014,24 @@
      "ort": "Terrain 2 (Pétange, synth.)"
     },
     {
+     "id": 1011206,
+     "d": "2027-04-30T20:00:00+02:00",
+     "tag": 20,
+     "h": {
+      "id": 46224,
+      "n": "FC Lorentzweiler"
+     },
+     "a": {
+      "id": 45383,
+      "n": "Résidence Walferdange I"
+     },
+     "hs": null,
+     "as": null,
+     "gespielt": false,
+     "forfait": false,
+     "ort": "Terrain 2 (Lorentzweiler, synth.)"
+    },
+    {
      "id": 1011201,
      "d": "2027-04-30T20:00:00+02:00",
      "tag": 20,
@@ -7102,24 +7120,6 @@
      "gespielt": false,
      "forfait": false,
      "ort": "Am Ga (Wormeldange, synth.)"
-    },
-    {
-     "id": 1011206,
-     "d": "2027-05-03T20:00:00+02:00",
-     "tag": 20,
-     "h": {
-      "id": 46224,
-      "n": "FC Lorentzweiler"
-     },
-     "a": {
-      "id": 45383,
-      "n": "Résidence Walferdange I"
-     },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
-     "forfait": false,
-     "ort": "Terrain 2 (Lorentzweiler, synth.)"
     },
     {
      "id": 1011215,
@@ -7230,6 +7230,24 @@
      "ort": "Terrain 2 (Pétange, synth.)"
     },
     {
+     "id": 1011225,
+     "d": "2027-05-14T20:00:00+02:00",
+     "tag": 22,
+     "h": {
+      "id": 46224,
+      "n": "FC Lorentzweiler"
+     },
+     "a": {
+      "id": 44981,
+      "n": "Racing FC Union Luxembourg"
+     },
+     "hs": null,
+     "as": null,
+     "gespielt": false,
+     "forfait": false,
+     "ort": "Terrain 2 (Lorentzweiler, synth.)"
+    },
+    {
      "id": 1011226,
      "d": "2027-05-17T19:30:00+02:00",
      "tag": 22,
@@ -7300,24 +7318,6 @@
      "gespielt": false,
      "forfait": false,
      "ort": "Am Ga (Wormeldange, synth.)"
-    },
-    {
-     "id": 1011225,
-     "d": "2027-05-17T20:00:00+02:00",
-     "tag": 22,
-     "h": {
-      "id": 46224,
-      "n": "FC Lorentzweiler"
-     },
-     "a": {
-      "id": 44981,
-      "n": "Racing FC Union Luxembourg"
-     },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
-     "forfait": false,
-     "ort": "Terrain 2 (Lorentzweiler, synth.)"
     },
     {
      "id": 1011224,
