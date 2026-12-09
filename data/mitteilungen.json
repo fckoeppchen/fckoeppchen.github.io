@@ -2,49 +2,6 @@
  "ereignisse": [
   {
    "reiter": [
-    "Seniors 2"
-   ],
-   "id": "tabelle:18918:45403:9:11:8:2026-12-08",
-   "art": "tabelle",
-   "titel": "Seniors 2 · Tabelle",
-   "text": "Koeppchen I jetzt 8. Platz (vorher 7.) · 11 Punkte aus 9 Spielen",
-   "basis": {
-    "pl": 7,
-    "pkt": 11,
-    "sp": 9
-   },
-   "ab": 1796709600000,
-   "bis": 1796796000000
-  },
-  {
-   "reiter": [
-    "Seniors 2"
-   ],
-   "id": "spieltag:18918:10",
-   "art": "spieltag",
-   "titel": "Seniors 2 · Spieltag",
-   "text": "Spieltag 10 komplett: Racing FC Union Luxembourg 8:1 Koeppchen I · alle Ergebnisse in der App",
-   "ab": 1796709751193,
-   "bis": 1796796151193
-  },
-  {
-   "reiter": [
-    "Seniors 2"
-   ],
-   "id": "tabelle:18918:45403:10:11:10:2026-12-08",
-   "art": "tabelle",
-   "titel": "Seniors 2 · Tabelle",
-   "text": "Koeppchen I jetzt 10. Platz (vorher 8.) · 11 Punkte aus 10 Spielen",
-   "basis": {
-    "pl": 8,
-    "pkt": 11,
-    "sp": 9
-   },
-   "ab": 1796709751193,
-   "bis": 1796796151193
-  },
-  {
-   "reiter": [
     "Seniors 3"
    ],
    "id": "spieltag:18936:10",
