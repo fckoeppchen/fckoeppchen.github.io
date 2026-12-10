@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-10T10:48:30.147Z",
+ "stand": "2026-12-10T20:56:22.027Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -18769,13 +18769,13 @@
      "pl": 1,
      "id": 44738,
      "n": "Jeunesse Junglinster I",
-     "sp": 4,
-     "s": 3,
+     "sp": 5,
+     "s": 4,
      "u": 1,
      "nl": 0,
-     "t": 26,
+     "t": 31,
      "g": 5,
-     "pkt": 10
+     "pkt": 13
     },
     {
      "pl": 2,
@@ -18805,12 +18805,12 @@
      "pl": 4,
      "id": 44755,
      "n": "Victoria Rosport I",
-     "sp": 4,
+     "sp": 5,
      "s": 1,
      "u": 2,
-     "nl": 1,
+     "nl": 2,
      "t": 6,
-     "g": 4,
+     "g": 9,
      "pkt": 5
     },
     {
@@ -19067,9 +19067,9 @@
       "id": 44755,
       "n": "Victoria Rosport I"
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 5,
+     "as": 0,
+     "gespielt": true,
      "forfait": false,
      "ort": "Terrain 2 (Junglinster, synth.)"
     },
@@ -27588,10 +27588,10 @@
  },
  "wetter": {
   "1015094": {
-   "c": 53,
+   "c": 3,
    "t": 8,
-   "r": 80,
-   "w": 5
+   "r": 90,
+   "w": 10
   }
  },
  "wetterOrte": {

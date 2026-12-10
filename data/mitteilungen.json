@@ -1,17 +1,5 @@
 {
- "ereignisse": [
-  {
-   "reiter": [
-    "Seniors 3"
-   ],
-   "id": "heute:1015094",
-   "art": "heute",
-   "titel": "Seniors 3 · Heute Spiel",
-   "text": "20:00 gegen Jeunesse Biwer · 📍 Terrain 2 (Biwer)",
-   "ab": 1796893200000,
-   "bis": 1796929200000
-  }
- ],
+ "ereignisse": [],
  "live": [
   {
    "id": 1015094,
