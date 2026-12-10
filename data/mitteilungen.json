@@ -4,13 +4,32 @@
    "reiter": [
     "Seniors 3"
    ],
-   "id": "spieltag:18936:10",
-   "art": "spieltag",
-   "titel": "Seniors 3 · Spieltag",
-   "text": "Spieltag 10 komplett: Koeppchen II 3:0 AS Rupensia Lusitanos Larochette · alle Ergebnisse in der App",
-   "ab": 1796769142432,
-   "bis": 1796855542432
+   "id": "heute:1015094",
+   "art": "heute",
+   "titel": "Seniors 3 · Heute Spiel",
+   "text": "20:00 gegen Jeunesse Biwer · 📍 Terrain 2 (Biwer)",
+   "ab": 1796893200000,
+   "bis": 1796929200000
   }
  ],
- "live": []
+ "live": [
+  {
+   "id": 1015094,
+   "reiter": [
+    "Seniors 3 · live"
+   ],
+   "titel": "📡 Seniors 3",
+   "d": "2026-12-10T20:00:00+01:00",
+   "h": "Jeunesse Biwer",
+   "a": "Koeppchen II",
+   "wirHeim": false,
+   "gegner": "Jeunesse Biwer",
+   "anstoss": "2026-12-10T20:00:00+01:00",
+   "fupaTeam": "mr2",
+   "fupaWir": "fc-koeppchen",
+   "ticker": "lticker:1015094",
+   "halbzeit": "lhalbzeit:1015094",
+   "ende": "ende-live:1015094"
+  }
+ ]
 }

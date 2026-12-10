@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-09T22:31:54.490Z",
+ "stand": "2026-12-10T06:01:52.791Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -22331,9 +22331,9 @@
      "id": 44988,
      "n": "FC Differdange 03"
     },
-    "hs": null,
-    "as": null,
-    "gespielt": false,
+    "hs": 2,
+    "as": 3,
+    "gespielt": true,
     "forfait": false,
     "ort": "Stade Klengbousbierg (Bissen)"
    },
@@ -24515,13 +24515,13 @@
     "pl": 2,
     "id": 44988,
     "n": "FC Differdange 03",
-    "sp": 14,
+    "sp": 15,
     "s": 12,
-    "u": 1,
+    "u": 2,
     "nl": 1,
     "t": 41,
     "g": 13,
-    "pkt": 37
+    "pkt": 38
    },
    {
     "pl": 3,
@@ -24539,13 +24539,13 @@
     "pl": 4,
     "id": 44790,
     "n": "Atert Bissen",
-    "sp": 14,
+    "sp": 15,
     "s": 10,
-    "u": 1,
+    "u": 2,
     "nl": 3,
     "t": 39,
     "g": 18,
-    "pkt": 31
+    "pkt": 32
    },
    {
     "pl": 5,
@@ -27588,10 +27588,10 @@
  },
  "wetter": {
   "1015094": {
-   "c": 51,
+   "c": 53,
    "t": 8,
-   "r": 70,
-   "w": 10
+   "r": 80,
+   "w": 15
   }
  },
  "wetterOrte": {
