@@ -599,6 +599,18 @@ eigenen Newschannel verteilen, die alte Adresse war zu lang. Neu: GitHub-**Organ
   nur Links auf www.meinturnierplan.de. Keine fremden Daten in der App, Datenschutz-Hinweis nennt den Knopf. Host in der Umgebung freigegeben.
   Turniere anderer Vereine (andere Suchbegriffe, Link im Coach-Formular) und Variante C (nur unsere Spiele lesen) noch nicht gebaut.
   Tests (551) mit Gegenproben; Browser mit gestellter Uhr (Nächstes PUP/POU, Morgen BAM, Heute POU, läuft MIN, Seniors ohne Knopf).
+  **Turnier-Bildschirm (Fassung 11.12. neu b, vom Nutzer; Muster vorher gezeigt):** der Knopf öffnet jetzt einen eigenen Bildschirm in der App (`#tplanv`,
+  `position:fixed` über allem, von `render()` nie angefasst, `TP`, `tpOeffnen`/`tpBauen`/`tpLaden`/`tpSchliessen`, Zurück-Taste über `history.pushState`)
+  mit den offiziellen Widgets `displayTable.php`/`displayMatches.php?id=…&gr=<Gruppe>`. Pfeile ‹ › je Gruppe, dazu „Alle Spiele & Finale“ (Spiele ohne `gr`,
+  dort stehen Spiel um Platz 3 und Finale), Zahl der Gruppen `g` und Finalrunde `f` liest der Abruf von der Turnierseite (`aufbauAus`: `data-group`,
+  `data-cp-final-match-row`). **Handy hochkant:** nur Hinweis „Bitte Handy quer drehen“ (+ Ausrichtungssperre, Link zur Turnierseite) — hochkant fehlt den
+  Spielen die Ergebnis-Spalte; **quer (< 900 px):** Umschalter Tabelle/Spiele (nebeneinander war zu eng, TD/Pkt abgeschnitten); **ab 900 px** beides
+  untereinander. Ausgeblendet wird mit Höhe 0, nicht `display:none` (Widget behält die Breite). **Höhe** meldet das Widget per postMessage
+  (`iframeSizeMtpTable`/`…Matches`) als max(Inhalt, eigene Höhe) — darum exakt übernehmen (ein Zuschlag schaukelte sich auf 600 px hoch), neue Frames klein
+  anfangen, beim Drehen neu laden. **Auffrischen:** das Widget kann es nicht selbst — jede Minute, beim Zurückkommen und mit „↻ Aktualisieren“ wird ein zweites
+  iframe unsichtbar geladen und dann getauscht (kein Blinken), „Stand HH:MM“. Selbst-Neuladen der App (`neueFassung`) wartet, solange der Bildschirm offen ist.
+  Datenschutz-Hinweis: Handy lädt direkt von meinturnierplan.de. Browser-Test mit echtem Widget (hochkant, quer, Umschalten, Gruppe B, Finale, Aktualisieren,
+  1280 px, ‹ und Zurück-Taste, keine Fehler).
 - **Leiste der Spieltage in „Unsere Woche“** (vom Nutzer, 22.11.2026, Fassung 22.11. neu a; Muster A/B/C gezeigt, gewählt B + Knopf „Woche“ links):
   unter dem Kasten „Unsere Woche“ eine wischbare Leiste (`wocheLeiste`, `.kstrip`, `.kc`): ganz links „🗓️ Woche · alle Spiele“ (Standard, Ansicht wie
   bisher), dann jeder Tag der nächsten 21 Tage (`LEISTE_TAGE`) mit Spielen oder Events („Sa 28.11. · 6 Spiele“, „Fr 4.12. · 1 Event“, heute „Heute“).

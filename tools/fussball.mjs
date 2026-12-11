@@ -679,7 +679,7 @@ async function main() {
     const tp = await import("./turnierplan.mjs");
     try { neu.turniere = await tp.turniereHolen(); console.log("Turnierpläne:", neu.turniere.length); }
     catch (e) { console.error("Turnierpläne:", e.message); neu.turniere = alt.turniere || []; }
-    neu.turnierplan = tp.turnierplanZu(neu, neu.turniere, eigeneSpiele);
+    neu.turnierplan = await tp.aufbauHolen(tp.turnierplanZu(neu, neu.turniere, eigeneSpiele), alt.turnierplan || {});
   }
   // RTL Live Arena (tools/rtl.mjs): RTL-Nummern der Spiele der Seniors 1 für den Link „Live-Video · RTL“. Fehler → alter Stand.
   neu.rtl = alt.rtl || null;

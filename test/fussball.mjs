@@ -1778,6 +1778,11 @@ gleich(adressenAus([{ id: 1, name: "P", sportComplex: { id: 2 } }, { id: 4, name
   const z = TP.turnierplanZu(D, tl, eigeneSpiele);
   ok(Object.keys(z).length === 1 && z[8e9 + 1]?.url === "https://www.meinturnierplan.de/showit.php?id=aaa111",
     "Turnierplan: nur Trainer-Turnier gleicher Altersklasse am selben Tag (nicht FLF-Spiel, anderer Tag, abgesagt, andere Altersklasse) — ist " + JSON.stringify(z));
+  const a1 = TP.aufbauAus('<div data-group="0"></div><div data-group="1"></div><div data-group="0"></div><tr data-cp-final-match-row>');
+  ok(a1.g === 2 && a1.f === true, "Turnierplan: zwei Gruppen und Finalrunde erkannt — ist " + JSON.stringify(a1));
+  const a2 = TP.aufbauAus("<div>ohne Gruppen</div>");
+  ok(a2.g === 0 && a2.f === false, "Turnierplan: ohne Gruppen/Finale — ist " + JSON.stringify(a2));
+  ok(TP.idAus("https://www.meinturnierplan.de/showit.php?id=ab12cd") === "ab12cd", "Turnierplan: Id aus der Adresse");
 }
 console.log(fehler ? `${fehler} von ${n} Prüfungen fehlgeschlagen` : `alle ${n} Prüfungen grün`);
 process.exit(fehler ? 1 : 0);

@@ -1,6 +1,7 @@
-// Turnierpläne von meinturnierplan.de (vom Nutzer, 11.12.2026, Variante A): der Verein plant eigene Turniere (Koeppchen Christmas
-// Indoor Cup) dort, mit Spielplan und Live-Ergebnissen. Die App zeigt nur einen Knopf „🏆 Spielplan & Ergebnisse live“ in den Kästen
-// Nächstes Spiel / Morgen / Heute, der die Turnierseite öffnet — keine fremden Daten in der App.
+// Turnierpläne von meinturnierplan.de (vom Nutzer, 11.12.2026): der Verein plant eigene Turniere (Koeppchen Christmas
+// Indoor Cup) dort, mit Spielplan und Live-Ergebnissen. Die App zeigt einen Knopf „🏆 Spielplan & Ergebnisse live“ in den Kästen
+// Nächstes Spiel / Morgen / Heute; er öffnet einen eigenen Bildschirm mit den offiziellen Widgets (Tabelle/Spiele je Gruppe).
+// Der Abruf liefert dafür nur Id, Titel, Zahl der Gruppen und ob es eine Finalrunde gibt — die Ergebnisse lädt das Handy selbst.
 // Gefunden über die öffentliche Suche nach „koeppchen“; zugeordnet über Altersklasse (Wort im Titel) und Tag zu einem Trainer-Turnier
 // (Coach-Eintrag) derselben Altersklasse am selben Tag. Ohne passenden Eintrag kein Knopf.
 export const SUCHE = "https://www.meinturnierplan.de/suche/koeppchen";
@@ -32,6 +33,30 @@ export function turnierplanZu(D, turniere, eigeneSpiele) {
     if (tu) aus[sp.id] = { url: BASIS + tu.id, t: tu.t };
   }
   return aus;
+}
+
+// Turnierseite → {g: Zahl der Gruppen (0 = keine Gruppen), f: Finalrunde ja/nein}.
+export function aufbauAus(html) {
+  const g = new Set([...String(html).matchAll(/data-group="(\d+)"/g)].map(m => m[1])).size;
+  return { g, f: /data-cp-final-match-row/.test(html) };
+}
+export const idAus = url => (String(url).match(/[?&]id=([a-z0-9]+)/i) || [])[1];
+
+// Ergänzt jeden Eintrag von turnierplan um g/f (Fehler → alter Wert, sonst ohne).
+export async function aufbauHolen(plan, alt = {}) {
+  const fertig = {};
+  for (const v of Object.values(plan)) {
+    const id = idAus(v.url);
+    if (id && !(id in fertig)) {
+      try { const r = await fetch(BASIS + id); fertig[id] = r.ok ? aufbauAus(await r.text()) : null; }
+      catch { fertig[id] = null; }
+    }
+  }
+  for (const [k, v] of Object.entries(plan)) {
+    const a = fertig[idAus(v.url)] || (alt[k] && alt[k].url === v.url && "g" in alt[k] ? { g: alt[k].g, f: alt[k].f } : null);
+    if (a) Object.assign(v, a);
+  }
+  return plan;
 }
 
 export async function turniereHolen() {

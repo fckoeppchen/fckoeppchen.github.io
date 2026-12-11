@@ -141,6 +141,38 @@
   /* Farben wie die Spiellisten (vom Nutzer, 20.11.2026): grün, grau, schwarz */
   .form .fb.s{background:var(--accent)}.form .fb.u{background:#e4e7e5;color:#111}.form .fb.n{background:#111}
   .tplanz{text-align:center;margin:10px 0 2px}
+  button.tplan{border:0;cursor:pointer;font-family:inherit}
+  /* Turnier-Bildschirm (meinturnierplan-Widgets), über allem, bei Takten nicht neu gebaut */
+  #tplanv{position:fixed;inset:0;z-index:80;background:var(--bg);overflow-y:auto;-webkit-overflow-scrolling:touch;padding-bottom:30px}
+  body.tpoffen{overflow:hidden}
+  .tpkopf{position:sticky;top:0;z-index:2;background:#111;color:#fff;border-bottom:5px solid var(--accent)}
+  .tpkopf .tpin{max-width:1000px;margin:0 auto;display:flex;align-items:center;gap:12px;padding:8px 14px}
+  .tpzu{background:none;border:0;color:#fff;font-size:30px;font-weight:800;line-height:1;padding:0 6px 4px 0;cursor:pointer}
+  .tpkopf b{font-size:16px;display:block}.tpkopf small{display:block;color:#b9bfbc;font-size:12px}
+  .tpbody{max-width:1000px;margin:0 auto;padding:0 10px}
+  .tpleiste{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin:8px 0}
+  .tpgw{display:flex;align-items:center;gap:10px}
+  .tppf{width:36px;height:36px;border-radius:50%;border:0;background:var(--accentT);color:#fff;font-size:22px;font-weight:800;cursor:pointer;line-height:1}
+  .tppf:disabled{opacity:.25}
+  .tpgn{font-family:'Bebas Neue',Impact,sans-serif;font-size:24px;letter-spacing:1px;min-width:120px;text-align:center;line-height:1.1}
+  .tppk{display:flex;gap:5px;justify-content:center;margin-top:3px}.tppk i{width:7px;height:7px;border-radius:50%;background:#c9cfcc}.tppk i.a{background:var(--accentT)}
+  .tpkn{display:flex;gap:6px}
+  .tpkn button{padding:6px 14px;border-radius:999px;border:2px solid var(--accentT);background:#fff;color:var(--accentT);font-weight:700;font-size:14px;font-family:inherit;cursor:pointer}
+  .tpkn button.a{background:var(--accentT);color:#fff}
+  .tprahmen{position:relative;background:#fff;border:2px solid var(--accent);border-radius:14px;overflow:hidden;margin:0 0 12px}
+  .tprahmen .chead{background:#e6f6f2;padding:8px 12px;font-weight:700}
+  .tprahmen iframe{width:100%;border:0;display:block;height:120px}
+  .tprahmen iframe.lade{position:absolute;left:0;visibility:hidden}
+  .tpstand{font-size:12px;color:var(--muted);text-align:right;padding:0 4px 8px}
+  .tpdreh{display:none;margin:30px 10px;text-align:center;background:#fff;border:2px solid var(--accent);border-radius:14px;padding:24px 16px}
+  .tpdreh .ic{font-size:56px;display:inline-block;transform:rotate(90deg)}
+  .tpdreh b{display:block;font-size:21px;margin:10px 0 6px}
+  .tpweb{font-size:13px;margin-top:14px}
+  /* Handy quer: Tabelle ODER Spiele; Handy hochkant: nur der Hinweis; Computer/Tablet: beides untereinander */
+  @media (min-width:900px){ .tpkn button.ts{display:none} }
+  /* Ausblenden ohne display:none: das Widget behält seine Breite und meldet beim Drehen/Umschalten die richtige Höhe */
+  @media (max-width:899px){ #tplanv[data-zeige=tabelle] .tpsp, #tplanv[data-zeige=spiele] .tptab{height:0;overflow:hidden;border:0;margin:0;visibility:hidden} }
+  @media (max-width:899px) and (orientation:portrait){ .tpinhalt{height:0;overflow:hidden;visibility:hidden} .tpdreh{display:block} }
   .tplan{display:inline-block;padding:9px 16px;border-radius:999px;background:var(--accentT);color:#fff!important;font-weight:700;font-size:15px;text-decoration:none}
   .tplanq{font-size:12px;color:var(--muted);margin-top:3px}
   .wegk{display:inline-block;margin:6px 0 0 22px;padding:6px 12px;border-radius:999px;background:var(--accentT);color:#fff;font-weight:700;font-size:13.5px;text-decoration:none}
@@ -985,7 +1017,7 @@ function aktuellerSpieltag(k, now = Date.now()) {
 
 // Bei jeder Änderung hochzählen: steht unten in der App. Am iPhone läuft nach einem Push oft noch
 // die alte Datei aus dem Zwischenspeicher (wie beim Vokabeltrainer) — erst Fassung prüfen lassen.
-const FASSUNG = "11.12.2026 neu a";
+const FASSUNG = "11.12.2026 neu b";
 const KEY = "fussball_v1";
 // ---- Neue Ansicht: Auswahl oben, Leiste unten (vom Nutzer, 19.11.2026; Bauplan in IDEEN.md) ----
 // Bis zum Start bei allen nur für Geräte mit eigenem Code („pro“) oder Tester-Code („test“); „Alte Ansicht“ unter „Mehr“ schaltet zurück.
@@ -1769,7 +1801,7 @@ function fuss() {
       Die App zählt anonym, wie oft sie geöffnet und welche Reiter angesehen werden — ohne Namen, Telefonnummern oder Standorte.
       Wer Mitteilungen einschaltet, für den wird nur die Push-Adresse des Handys und die Auswahl der Mannschaften gespeichert; Abmelden löscht beides.
       Was die App sich merkt (gewählter Reiter, letzter Stand), bleibt auf dem Handy. Keine Werbung, kein Tracking.
-      Spielpläne und Ergebnisse kommen von der FLF und von FuPa.${!FUPA_API ? ` Den Liveticker der Seniors lädt die App erst, wenn man „Liveticker anzeigen“ tippt, direkt von FuPa (fupa.net); FuPa sieht dabei die Internet-Adresse des Handys.${fupaOk() ? ` <button class="kal" data-fupa="nein" style="margin:4px 0">FuPa-Liveticker nicht mehr laden</button>` : ""}` : ""} Die Events kommen von der Vereins-Homepage fckoeppchen.lu. Das Wetter kommt von Open-Meteo (open-meteo.com). Der Knopf „Live-Video · RTL“ öffnet die Seite von RTL. Der Knopf „Weg zum Platz“ öffnet Google Maps mit der Adresse des Platzes. Der Knopf „Spielplan & Ergebnisse live“ bei Turnieren öffnet die Turnierseite auf meinturnierplan.de. Das Video im Reiter der Jugendkommission wird von YouTube geladen.
+      Spielpläne und Ergebnisse kommen von der FLF und von FuPa.${!FUPA_API ? ` Den Liveticker der Seniors lädt die App erst, wenn man „Liveticker anzeigen“ tippt, direkt von FuPa (fupa.net); FuPa sieht dabei die Internet-Adresse des Handys.${fupaOk() ? ` <button class="kal" data-fupa="nein" style="margin:4px 0">FuPa-Liveticker nicht mehr laden</button>` : ""}` : ""} Die Events kommen von der Vereins-Homepage fckoeppchen.lu. Das Wetter kommt von Open-Meteo (open-meteo.com). Der Knopf „Live-Video · RTL“ öffnet die Seite von RTL. Der Knopf „Weg zum Platz“ öffnet Google Maps mit der Adresse des Platzes. Der Knopf „Spielplan & Ergebnisse live“ bei Turnieren zeigt Tabelle und Spiele von meinturnierplan.de; dafür lädt das Handy sie direkt von dort (meinturnierplan.de sieht dabei die Internet-Adresse des Handys). Das Video im Reiter der Jugendkommission wird von YouTube geladen.
       Fragen: <a href="mailto:koeppchenapp@hotmail.com">koeppchenapp@hotmail.com</a>
     </details>
     ${!NEUE_ANSICHT && !neuAn() && (() => { try { return localStorage.getItem(ALT_ANSICHT) === "1"; } catch (e) { return false; } })() ? `<button class="kal" data-neuzurueck="1" style="margin-top:8px">Neue Ansicht testen</button>` : ""}
@@ -1859,8 +1891,94 @@ const rtlId = sp => sp && !sp.coach && D.rtl?.spiele?.[sp.id];
 const rtlKnopf = (sp, text) => rtlId(sp) ? `<div class="rtlzeile"><a class="rtlbtn" href="https://play.rtl.lu/live-arena/${encodeURIComponent(rtlId(sp))}" target="_blank" rel="noopener">${text}</a></div>` : "";
 // Turnierplan von meinturnierplan.de (vom Nutzer, 11.12.2026, Variante A): nur ein Knopf auf die Turnierseite, in den Kästen
 // Nächstes Spiel / Morgen / Heute (auch „Spiel läuft“). Welches Trainer-Turnier welchen Plan hat, weiß der Abruf (D.turnierplan, tools/turnierplan.mjs).
+const tpId = tp => tp && /^https:\/\/www\.meinturnierplan\.de\//.test(tp.url) && (tp.url.match(/[?&]id=([a-z0-9]+)/i) || [])[1];
 const turnierKnopf = sp => { const tp = sp && !sp.abgesagt && D?.turnierplan?.[sp.id];
-  return tp && /^https:\/\/www\.meinturnierplan\.de\//.test(tp.url) ? `<div class="tplanz"><a class="tplan" href="${esc(tp.url)}" target="_blank" rel="noopener">🏆 Spielplan &amp; Ergebnisse live ›</a><div class="tplanq">auf meinturnierplan.de</div></div>` : ""; };
+  return tpId(tp) ? `<div class="tplanz"><button class="tplan" data-tplan="${esc(sp.id)}">🏆 Spielplan &amp; Ergebnisse live ›</button><div class="tplanq">von meinturnierplan.de</div></div>` : ""; };
+
+// Turnier-Bildschirm (vom Nutzer, 11.12.2026, Variante B/D): offizielle Widgets von meinturnierplan.de (displayTable/displayMatches)
+// je Gruppe (gr=1,2,…), Pfeile ‹ › für die Gruppen und eine Seite „Alle Spiele & Finale“ (ohne gr). Handy hochkant: Hinweis „quer
+// drehen“ (die Spiele passen hochkant nicht), quer: Umschalter Tabelle/Spiele, ab 900 px beides untereinander. Jede Minute und beim
+// Zurückkommen neu geladen (das Widget frischt sich nicht selbst auf), dazu „↻ Aktualisieren“; neu geladen wird unsichtbar im
+// Hintergrund und erst dann getauscht (kein Blinken). Höhe meldet das Widget selbst per postMessage. Eigenes Element über allem
+// (#tplanv), wird von render() nie angefasst.
+let TP = null, TP_TAKT = null;
+const tpUhr = () => new Date().toLocaleTimeString("de-DE", { timeZone: "Europe/Luxembourg", hour: "2-digit", minute: "2-digit" });
+const tpSeiten = tp => { const g = +tp.g || 0;
+  if (g < 2) return [{ name: "", gr: 0, tab: true }];
+  const s = Array.from({ length: g }, (_, i) => ({ name: "Gruppe " + String.fromCharCode(65 + i), gr: i + 1, tab: true }));
+  if (tp.f) s.push({ name: "Alle Spiele & Finale", gr: 0, tab: false });
+  return s; };
+const tpSrc = (art, gr) => `https://www.meinturnierplan.de/display${art}.php?id=${TP.id}${gr ? "&gr=" + gr : ""}&t=${Date.now()}`;
+function tpOeffnen(spId) {
+  const tp = D?.turnierplan?.[spId], id = tpId(tp); if (!id) return;
+  let sp = null; for (const k of Object.values(D.klassen || {})) for (const x of k.spiele || []) if (String(x.id) === String(spId)) sp = x;
+  TP = { id, t: tp.t, url: tp.url, seiten: tpSeiten(tp), seite: 0, zeige: "tabelle",
+    tag: sp ? new Date(sp.d).toLocaleDateString("de-DE", { timeZone: "Europe/Luxembourg", weekday: "long", day: "numeric", month: "numeric" }) : "" };
+  let el = document.getElementById("tplanv");
+  if (!el) { el = document.createElement("div"); el.id = "tplanv"; document.body.appendChild(el); }
+  document.body.classList.add("tpoffen");
+  try { history.pushState({ tplan: 1 }, ""); } catch (e) {}
+  tpBauen(); clearInterval(TP_TAKT); TP_TAKT = setInterval(() => { if (!document.hidden) tpLaden(); }, 60e3);
+}
+function tpSchliessen(ausVerlauf) {
+  if (!TP) return; TP = null; clearInterval(TP_TAKT);
+  document.getElementById("tplanv")?.remove(); document.body.classList.remove("tpoffen");
+  if (!ausVerlauf && history.state?.tplan) try { history.back(); } catch (e) {}
+}
+function tpBauen() {
+  const el = document.getElementById("tplanv"); if (!el || !TP) return;
+  const s = TP.seiten[TP.seite], n = TP.seiten.length;
+  el.dataset.zeige = s.tab ? TP.zeige : "spiele";
+  el.innerHTML = `<div class="tpkopf"><div class="tpin"><button class="tpzu" data-tp="zu" aria-label="Zurück">‹</button>
+    <div><b>🏆 ${esc(TP.t)}</b><small>${esc(TP.tag ? TP.tag + " · " : "")}Spielplan &amp; Ergebnisse live</small></div></div></div>
+    <div class="tpbody"><div class="tpdreh"><span class="ic">📱</span><b>Bitte Handy quer drehen</b>
+      <div class="klein">Quer passen Tabelle und Spiele mit allen Ergebnissen aufs Handy.${n > 1 ? " Mit ‹ › wechselst du zwischen den Gruppen und der Finalrunde." : ""}</div>
+      <div class="klein" style="margin-top:10px">Dreht sich nichts? Im Kontrollzentrum die Ausrichtungssperre 🔒 ausschalten.</div>
+      <div class="tpweb"><a href="${esc(TP.url)}" target="_blank" rel="noopener">Turnier auf meinturnierplan.de öffnen ›</a></div></div>
+    <div class="tpinhalt"><div class="tpleiste">
+      ${n > 1 ? `<div class="tpgw"><button class="tppf" data-tp="zurueck" ${TP.seite ? "" : "disabled"} aria-label="Vorige Gruppe">‹</button>
+        <div><div class="tpgn">${esc(s.name)}</div><div class="tppk">${TP.seiten.map((_, i) => `<i class="${i === TP.seite ? "a" : ""}"></i>`).join("")}</div></div>
+        <button class="tppf" data-tp="vor" ${TP.seite < n - 1 ? "" : "disabled"} aria-label="Nächste Gruppe">›</button></div>` : "<div></div>"}
+      <div class="tpkn">${s.tab ? `<button class="ts ${TP.zeige === "tabelle" ? "a" : ""}" data-tp="tabelle">Tabelle</button><button class="ts ${TP.zeige === "spiele" ? "a" : ""}" data-tp="spiele">Spiele</button>` : ""}
+        <button data-tp="neu">↻ Aktualisieren</button></div></div>
+      ${s.tab ? `<div class="tprahmen tptab"><div class="chead">Tabelle</div><iframe title="Tabelle" data-art="Table" src="${tpSrc("Table", s.gr)}"></iframe></div>` : ""}
+      <div class="tprahmen tpsp"><div class="chead">Spiele</div><iframe title="Spiele" data-art="Matches" src="${tpSrc("Matches", s.gr)}"></iframe></div>
+      <div class="tpstand" id="tpstand">Stand ${tpUhr()} · Daten: meinturnierplan.de</div></div></div>`;
+}
+// Neuer Stand: je Kasten ein zweites iframe unsichtbar laden und nach dem Laden tauschen.
+function tpLaden() {
+  const el = document.getElementById("tplanv"); if (!el || !TP) return;
+  const s = TP.seiten[TP.seite];
+  for (const alt of el.querySelectorAll(".tprahmen iframe:not(.lade)")) {
+    const box = alt.parentNode; box.querySelector("iframe.lade")?.remove();
+    const neu = document.createElement("iframe"); neu.className = "lade"; neu.title = alt.title; neu.dataset.art = alt.dataset.art;
+    // klein anfangen: das Widget meldet max(Inhalt, eigene Höhe) und könnte sonst nie schrumpfen
+    neu.onload = () => { if (!neu.isConnected) return; neu.classList.remove("lade"); alt.remove();
+      const st = document.getElementById("tpstand"); if (st) st.textContent = `Stand ${tpUhr()} · Daten: meinturnierplan.de`; };
+    neu.src = tpSrc(alt.dataset.art, s.gr); box.appendChild(neu);
+  }
+}
+window.addEventListener("message", e => {
+  if (!TP || e.origin !== "https://www.meinturnierplan.de" || !/^iframeSizeMtp/.test(e.data?.type || "")) return;
+  for (const f of document.querySelectorAll("#tplanv iframe")) if (f.contentWindow === e.source && e.data.height > 0) f.style.height = Math.min(4000, e.data.height) + "px";   // ohne Zuschlag: das Widget misst auch die eigene Höhe mit, jeder Zuschlag schaukelt sich auf
+});
+window.addEventListener("popstate", () => { if (TP) tpSchliessen(true); });
+let TP_DREH = null;   // gedreht/Fenster anders breit → neu laden, damit die Höhe wieder stimmt
+window.addEventListener("resize", () => { if (!TP) return; clearTimeout(TP_DREH); TP_DREH = setTimeout(tpLaden, 500); });
+document.addEventListener("visibilitychange", () => { if (TP && !document.hidden) tpLaden(); });
+document.addEventListener("click", e => {
+  const k = e.target.closest("[data-tplan]"); if (k) { tpOeffnen(k.dataset.tplan); return; }
+  const b = e.target.closest("#tplanv [data-tp]"); if (!b || !TP) return;
+  const w = b.dataset.tp;
+  if (w === "zu") return tpSchliessen();
+  if (w === "neu") return tpLaden();
+  if (w === "vor" && TP.seite < TP.seiten.length - 1) TP.seite++;
+  else if (w === "zurueck" && TP.seite > 0) TP.seite--;
+  else if (w === "tabelle" || w === "spiele") { TP.zeige = w; const el = document.getElementById("tplanv"); el.dataset.zeige = w;
+    for (const x of el.querySelectorAll(".tpkn .ts")) x.classList.toggle("a", x.dataset.tp === w); return; }
+  else return;
+  tpBauen(); document.getElementById("tplanv").scrollTop = 0;
+});
 // „FuPa“ im Hinweistext schon vor dem Ticker als Link (vom Nutzer, 23.10.2026): zum Spiel bei FuPa, wenn der
 // Slug bekannt ist, sonst zur Vereinsseite.
 const fupaLink = (html, url) => url ? html.replace("FuPa", `<a href="${esc(url)}" target="_blank" rel="noopener">FuPa</a>`) : html;
@@ -2217,7 +2335,7 @@ function fassungWert(f) {
   return ((+m[3] * 100 + +m[2]) * 100 + +m[1]) * 1e6 + b;
 }
 async function neueFassung() {
-  if (MITT_OFFEN || COACH_OFFEN || !/^https?:/.test(location.protocol)) return;
+  if (MITT_OFFEN || COACH_OFFEN || TP || !/^https?:/.test(location.protocol)) return;
   UPDATE_GEPRUEFT = Date.now();
   const url = location.origin + location.pathname;
   try {
@@ -2234,7 +2352,7 @@ async function neueFassung() {
     let versucht = {}; try { versucht = JSON.parse(localStorage.getItem(KEY + "_neuGeladen") || "{}"); } catch (e) {}
     if (versucht.fassung === neu && Date.now() - versucht.zeit < 10 * 60e3) return;
     try { localStorage.setItem(KEY + "_neuGeladen", JSON.stringify({ fassung: neu, zeit: Date.now() })); } catch (e) {}
-    if (document.hidden || MITT_OFFEN || COACH_OFFEN) return;
+    if (document.hidden || MITT_OFFEN || COACH_OFFEN || TP) return;
     location.reload();
   } catch (e) {}
 }
