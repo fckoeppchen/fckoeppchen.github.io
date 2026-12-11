@@ -140,6 +140,9 @@
   .form .fb{display:inline-block;width:20px;height:20px;line-height:20px;text-align:center;border-radius:4px;color:#fff;font-size:12px;font-weight:700;margin-left:3px}
   /* Farben wie die Spiellisten (vom Nutzer, 20.11.2026): grün, grau, schwarz */
   .form .fb.s{background:var(--accent)}.form .fb.u{background:#e4e7e5;color:#111}.form .fb.n{background:#111}
+  .tplanz{text-align:center;margin:10px 0 2px}
+  .tplan{display:inline-block;padding:9px 16px;border-radius:999px;background:var(--accentT);color:#fff!important;font-weight:700;font-size:15px;text-decoration:none}
+  .tplanq{font-size:12px;color:var(--muted);margin-top:3px}
   .wegk{display:inline-block;margin:6px 0 0 22px;padding:6px 12px;border-radius:999px;background:var(--accentT);color:#fff;font-weight:700;font-size:13.5px;text-decoration:none}
   .heute .wetter{text-align:center;font-size:14px;margin:2px 0 6px}
   .adresse{font-size:13px;color:var(--muted);margin:1px 0 0 22px}
@@ -982,7 +985,7 @@ function aktuellerSpieltag(k, now = Date.now()) {
 
 // Bei jeder Änderung hochzählen: steht unten in der App. Am iPhone läuft nach einem Push oft noch
 // die alte Datei aus dem Zwischenspeicher (wie beim Vokabeltrainer) — erst Fassung prüfen lassen.
-const FASSUNG = "23.11.2026 neu a";
+const FASSUNG = "11.12.2026 neu a";
 const KEY = "fussball_v1";
 // ---- Neue Ansicht: Auswahl oben, Leiste unten (vom Nutzer, 19.11.2026; Bauplan in IDEEN.md) ----
 // Bis zum Start bei allen nur für Geräte mit eigenem Code („pro“) oder Tester-Code („test“); „Alte Ansicht“ unter „Mehr“ schaltet zurück.
@@ -1766,7 +1769,7 @@ function fuss() {
       Die App zählt anonym, wie oft sie geöffnet und welche Reiter angesehen werden — ohne Namen, Telefonnummern oder Standorte.
       Wer Mitteilungen einschaltet, für den wird nur die Push-Adresse des Handys und die Auswahl der Mannschaften gespeichert; Abmelden löscht beides.
       Was die App sich merkt (gewählter Reiter, letzter Stand), bleibt auf dem Handy. Keine Werbung, kein Tracking.
-      Spielpläne und Ergebnisse kommen von der FLF und von FuPa.${!FUPA_API ? ` Den Liveticker der Seniors lädt die App erst, wenn man „Liveticker anzeigen“ tippt, direkt von FuPa (fupa.net); FuPa sieht dabei die Internet-Adresse des Handys.${fupaOk() ? ` <button class="kal" data-fupa="nein" style="margin:4px 0">FuPa-Liveticker nicht mehr laden</button>` : ""}` : ""} Die Events kommen von der Vereins-Homepage fckoeppchen.lu. Das Wetter kommt von Open-Meteo (open-meteo.com). Der Knopf „Live-Video · RTL“ öffnet die Seite von RTL. Der Knopf „Weg zum Platz“ öffnet Google Maps mit der Adresse des Platzes. Das Video im Reiter der Jugendkommission wird von YouTube geladen.
+      Spielpläne und Ergebnisse kommen von der FLF und von FuPa.${!FUPA_API ? ` Den Liveticker der Seniors lädt die App erst, wenn man „Liveticker anzeigen“ tippt, direkt von FuPa (fupa.net); FuPa sieht dabei die Internet-Adresse des Handys.${fupaOk() ? ` <button class="kal" data-fupa="nein" style="margin:4px 0">FuPa-Liveticker nicht mehr laden</button>` : ""}` : ""} Die Events kommen von der Vereins-Homepage fckoeppchen.lu. Das Wetter kommt von Open-Meteo (open-meteo.com). Der Knopf „Live-Video · RTL“ öffnet die Seite von RTL. Der Knopf „Weg zum Platz“ öffnet Google Maps mit der Adresse des Platzes. Der Knopf „Spielplan & Ergebnisse live“ bei Turnieren öffnet die Turnierseite auf meinturnierplan.de. Das Video im Reiter der Jugendkommission wird von YouTube geladen.
       Fragen: <a href="mailto:koeppchenapp@hotmail.com">koeppchenapp@hotmail.com</a>
     </details>
     ${!NEUE_ANSICHT && !neuAn() && (() => { try { return localStorage.getItem(ALT_ANSICHT) === "1"; } catch (e) { return false; } })() ? `<button class="kal" data-neuzurueck="1" style="margin-top:8px">Neue Ansicht testen</button>` : ""}
@@ -1846,7 +1849,7 @@ function heuteHtml(heute, ids, { live, widget, link, pill, ohneLive, koeppi, mot
     <div class="sc offen">–</div><div class="t${ids.has(sp.a.id) ? " wir" : ""}">${logos && beideLogos(sp) ? logoImg(sp.a.id, "lgg") : ""}${umbruch(anzeige(sp.a.n))}</div></div>
     ${sp.ort ? `<div class="wo">📍 ${esc(sp.ort)}${adresseZeile(sp, ids)}</div>` : ""}${coachZusatz(sp) ? `<div class="wo">${esc(coachZusatz(sp))}</div>` : ""}
     ${form ? formHtml(sp, ids) + (neuAn() ? vergleichHtml(sp, ids) : "") : ""}
-    ${unten ? `<div class="zusatz">${fupaLink(esc(unten), (live || link) && fupaUrl)}</div>` : ""}${rtlKnopf(sp, heute.begonnen ? "🔴 Live-Video · RTL" : "📺 Live-Video ab Anpfiff · RTL")}${kz}${motto && !koeppi ? MOTTO : ""}
+    ${unten ? `<div class="zusatz">${fupaLink(esc(unten), (live || link) && fupaUrl)}</div>` : ""}${rtlKnopf(sp, heute.begonnen ? "🔴 Live-Video · RTL" : "📺 Live-Video ab Anpfiff · RTL")}${turnierKnopf(sp)}${kz}${motto && !koeppi ? MOTTO : ""}
     </div></section>`;
 }
 // RTL Live Arena (vom Nutzer, 31.10.2026): Seniors 1 werden bei RTL live gezeigt und bleiben als ganzes Spiel abrufbar. Nur ein Link auf die
@@ -1854,6 +1857,10 @@ function heuteHtml(heute, ids, { live, widget, link, pill, ohneLive, koeppi, mot
 // Rot wie RTL, damit man ihn sofort erkennt. Nummern holt der Abruf (tools/rtl.mjs) nach D.rtl.spiele.
 const rtlId = sp => sp && !sp.coach && D.rtl?.spiele?.[sp.id];
 const rtlKnopf = (sp, text) => rtlId(sp) ? `<div class="rtlzeile"><a class="rtlbtn" href="https://play.rtl.lu/live-arena/${encodeURIComponent(rtlId(sp))}" target="_blank" rel="noopener">${text}</a></div>` : "";
+// Turnierplan von meinturnierplan.de (vom Nutzer, 11.12.2026, Variante A): nur ein Knopf auf die Turnierseite, in den Kästen
+// Nächstes Spiel / Morgen / Heute (auch „Spiel läuft“). Welches Trainer-Turnier welchen Plan hat, weiß der Abruf (D.turnierplan, tools/turnierplan.mjs).
+const turnierKnopf = sp => { const tp = sp && !sp.abgesagt && D?.turnierplan?.[sp.id];
+  return tp && /^https:\/\/www\.meinturnierplan\.de\//.test(tp.url) ? `<div class="tplanz"><a class="tplan" href="${esc(tp.url)}" target="_blank" rel="noopener">🏆 Spielplan &amp; Ergebnisse live ›</a><div class="tplanq">auf meinturnierplan.de</div></div>` : ""; };
 // „FuPa“ im Hinweistext schon vor dem Ticker als Link (vom Nutzer, 23.10.2026): zum Spiel bei FuPa, wenn der
 // Slug bekannt ist, sonst zur Vereinsseite.
 const fupaLink = (html, url) => url ? html.replace("FuPa", `<a href="${esc(url)}" target="_blank" rel="noopener">FuPa</a>`) : html;
@@ -1892,7 +1899,7 @@ function naechstesHtml(n, ids, pill) {
     <div class="cd">${n.zaehler ? `<div class="cdz">noch ${n.tage} Tage</div>` : ""}<div class="cdd">${wannText}</div></div>
     <div class="m" style="border:0"><div class="t h${ids.has(sp.h.id) ? " wir" : ""}">${beideLogos(sp) ? logoImg(sp.h.id, "lgg") : ""}${umbruch(anzeige(sp.h.n))}</div>
     <div class="sc offen">–</div><div class="t${ids.has(sp.a.id) ? " wir" : ""}">${beideLogos(sp) ? logoImg(sp.a.id, "lgg") : ""}${umbruch(anzeige(sp.a.n))}</div></div>
-    ${sp.ort ? `<div class="wo">📍 ${esc(sp.ort)}${adresseZeile(sp, ids)}</div>` : ""}${coachZusatz(sp) ? `<div class="wo">${esc(coachZusatz(sp))}</div>` : ""}
+    ${sp.ort ? `<div class="wo">📍 ${esc(sp.ort)}${adresseZeile(sp, ids)}</div>` : ""}${coachZusatz(sp) ? `<div class="wo">${esc(coachZusatz(sp))}</div>` : ""}${turnierKnopf(sp)}
     </div></section>`;
 }
 function morgenHtml(m, ids, pill, koeppi = true, form = false, motto = true, logos = true) {
@@ -1905,7 +1912,7 @@ function morgenHtml(m, ids, pill, koeppi = true, form = false, motto = true, log
     <div class="sc offen">–</div><div class="t${ids.has(sp.a.id) ? " wir" : ""}">${logos && beideLogos(sp) ? logoImg(sp.a.id, "lgg") : ""}${umbruch(anzeige(sp.a.n))}</div></div>
     ${sp.ort ? `<div class="wo">📍 ${esc(sp.ort)}${adresseZeile(sp, ids)}</div>` : ""}${coachZusatz(sp) ? `<div class="wo">${esc(coachZusatz(sp))}</div>` : ""}
     ${form ? formHtml(sp, ids) + (neuAn() ? vergleichHtml(sp, ids) : "") : ""}
-    ${koeppi ? koeppiZeile("trinkflasche", "Trinkflasche nicht vergessen! 😉", "", true) : motto ? MOTTO : ""}
+    ${turnierKnopf(sp)}${koeppi ? koeppiZeile("trinkflasche", "Trinkflasche nicht vergessen! 😉", "", true) : motto ? MOTTO : ""}
     </div></section>`;
 }
 

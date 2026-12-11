@@ -674,6 +674,13 @@ async function main() {
   try { const r = await fetch(COACH_URL); if (!r.ok) throw new Error("HTTP " + r.status); neu.coach = (await r.json()).spiele; }
   catch (e) { console.error("Coach:", e.message); neu.coach = alt.coach || []; }
   coachDazu(neu, neu.coach);
+  // Turnierpläne von meinturnierplan.de (tools/turnierplan.mjs, vom Nutzer 11.12.2026): Link je Trainer-Turnier. Fehler → alte Liste.
+  {
+    const tp = await import("./turnierplan.mjs");
+    try { neu.turniere = await tp.turniereHolen(); console.log("Turnierpläne:", neu.turniere.length); }
+    catch (e) { console.error("Turnierpläne:", e.message); neu.turniere = alt.turniere || []; }
+    neu.turnierplan = tp.turnierplanZu(neu, neu.turniere, eigeneSpiele);
+  }
   // RTL Live Arena (tools/rtl.mjs): RTL-Nummern der Spiele der Seniors 1 für den Link „Live-Video · RTL“. Fehler → alter Stand.
   neu.rtl = alt.rtl || null;
   const rtl = await import("./rtl.mjs");

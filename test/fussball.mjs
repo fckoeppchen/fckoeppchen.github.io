@@ -1759,5 +1759,25 @@ gleich(adressenAus([{ id: 1, name: "P", sportComplex: { id: 2 } }, { id: 4, name
   const vj = M.vorjahrPunkte(hist, W.n, 2, "20262027");
   ok(vj && vj.p === 3 && vj.saison === 20252026 && M.vorjahrPunkte(hist, W.n, 5, "20262027") === null, "Vorjahr: Punkte nach n Ligaspielen, zu wenig Spiele → nichts — ist " + JSON.stringify(vj));
 }
+// Turnierpläne von meinturnierplan.de (vom Nutzer, 11.12.2026): Suche lesen, Trainer-Turnier über Altersklasse und Tag zuordnen.
+{
+  const TP = await import("../tools/turnierplan.mjs");
+  const li = (id, t, d1, d2) => `<li class="result-item page-1 " data-tournament-id="1"><h4><a class="result-item-link" href="/showit.php?id=${id}">
+ ${t} </a></h4><div class="result-item-dates"><svg></svg> ${d1} - ${d2} </div></li>`;
+  const html = `<ul>${li("aaa111", "Koeppchen Cup 2026 - Minimes", "13.12.2026", "13.12.2026")}${li("bbb222", "Koeppchen Cup &amp; Co - Bambinis", "12.12.2026", "12.12.2026")}${li("ccc333", "Hallenturnier ohne Klasse", "12.12.2026", "12.12.2026")}</ul>`;
+  const tl = TP.turniereAus(html);
+  ok(tl.length === 2 && tl[0].id === "aaa111" && tl[0].kat === "U13" && tl[0].von === "2026-12-13" && tl[1].kat === "U7" && tl[1].t === "Koeppchen Cup & Co - Bambinis",
+    "Turnierplan: Suche gelesen, ohne Altersklasse weg — ist " + JSON.stringify(tl));
+  const k = (id, spiele) => ({ id, n: "x", typ: "FM", spiele });
+  const sp = (id, d, extra = {}) => ({ id, d, h: { id: 1, n: "FC Koeppchen" }, a: { id: 9, n: "Turnier" }, ...extra });
+  const D = { teams: [{ id: 1, ids: [1], kat: "U13", klassen: ["c1", "f1"], mit: [] }, { id: 2, ids: [2], kat: "U11", klassen: ["c2"], mit: [] }],
+    klassen: { c1: k("c1", [sp(8e9 + 1, "2026-12-13T14:30:00+01:00", { coach: { art: "Hallenturnier" } }), sp(8e9 + 2, "2026-12-14T10:00:00+01:00", { coach: { art: "Turnier" } }),
+                            sp(8e9 + 3, "2026-12-13T09:00:00+01:00", { coach: { art: "Turnier" }, abgesagt: true })]),
+               f1: k("f1", [sp(55, "2026-12-13T10:00:00+01:00")]),
+               c2: k("c2", [{ ...sp(8e9 + 4, "2026-12-13T14:30:00+01:00", { coach: { art: "Turnier" } }), h: { id: 2, n: "FC Koeppchen" } }]) } };
+  const z = TP.turnierplanZu(D, tl, eigeneSpiele);
+  ok(Object.keys(z).length === 1 && z[8e9 + 1]?.url === "https://www.meinturnierplan.de/showit.php?id=aaa111",
+    "Turnierplan: nur Trainer-Turnier gleicher Altersklasse am selben Tag (nicht FLF-Spiel, anderer Tag, abgesagt, andere Altersklasse) — ist " + JSON.stringify(z));
+}
 console.log(fehler ? `${fehler} von ${n} Prüfungen fehlgeschlagen` : `alle ${n} Prüfungen grün`);
 process.exit(fehler ? 1 : 0);

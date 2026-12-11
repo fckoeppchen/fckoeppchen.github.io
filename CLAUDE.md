@@ -591,6 +591,14 @@ eigenen Newschannel verteilen, die alte Adresse war zu lang. Neu: GitHub-**Organ
   kein „Neues Spiel“. Trainer-Turnier am selben Tag bleibt neben dem LALUX-Turnier stehen (vom Nutzer, 1.12.2026: der Verein teilt
   die Mannschaft auf; vorher „nur das der FLF“, und `gegnerPasst` hielt „Christmas Youth Cup“/„LALUX Indoor Cup“ wegen „Cup“ für gleich) — LALUX ist aus `coachDoppelt` ganz raus. Koeppi, Morgen-/Heute-Kasten,
   Woche, „Letztes Spiel“ ohne Sonderweg. Tests (548) mit Gegenproben; Browser mit gestellter Uhr (MIN 1, POU Vortag, PUP Spieltag, Woche, danach).
+- **Turnierplan-Knopf (meinturnierplan.de)** (vom Nutzer, 11.12.2026, Fassung 11.12. neu a; Muster A/B/C gezeigt, gewählt A — B, die eingebettete Ansicht, „blöd in der Ansicht“, auch als eigener Bildschirm verworfen):
+  der Verein plant eigene Turniere (Koeppchen Christmas Indoor Cup) auf meinturnierplan.de. `tools/turnierplan.mjs`: bei jedem Abruf die öffentliche Suche
+  `/suche/koeppchen` (`turniereAus`: Titel, Tag(e), Altersklasse aus dem Wort im Titel Bambini/Pupille/Poussin/Minime/Scolaire), `turnierplanZu` ordnet
+  jedes **Trainer-Spiel** (Coach, nicht abgesagt) unserer Mannschaften über Altersklasse + Tag zu → `D.turnierplan[Spiel-Id] = {url, t}`; Fehler → alte Liste
+  (`D.turniere`). App: `turnierKnopf` „🏆 Spielplan & Ergebnisse live ›“ (+ „auf meinturnierplan.de“) in Nächstes Spiel, Morgen, Heute und „Spiel läuft“;
+  nur Links auf www.meinturnierplan.de. Keine fremden Daten in der App, Datenschutz-Hinweis nennt den Knopf. Host in der Umgebung freigegeben.
+  Turniere anderer Vereine (andere Suchbegriffe, Link im Coach-Formular) und Variante C (nur unsere Spiele lesen) noch nicht gebaut.
+  Tests (551) mit Gegenproben; Browser mit gestellter Uhr (Nächstes PUP/POU, Morgen BAM, Heute POU, läuft MIN, Seniors ohne Knopf).
 - **Leiste der Spieltage in „Unsere Woche“** (vom Nutzer, 22.11.2026, Fassung 22.11. neu a; Muster A/B/C gezeigt, gewählt B + Knopf „Woche“ links):
   unter dem Kasten „Unsere Woche“ eine wischbare Leiste (`wocheLeiste`, `.kstrip`, `.kc`): ganz links „🗓️ Woche · alle Spiele“ (Standard, Ansicht wie
   bisher), dann jeder Tag der nächsten 21 Tage (`LEISTE_TAGE`) mit Spielen oder Events („Sa 28.11. · 6 Spiele“, „Fr 4.12. · 1 Event“, heute „Heute“).
