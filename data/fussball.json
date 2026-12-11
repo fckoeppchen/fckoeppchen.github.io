@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-11T11:47:24.160Z",
+ "stand": "2026-12-11T21:16:54.925Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -25336,8 +25336,8 @@
   "8000000008": {
    "url": "https://www.meinturnierplan.de/showit.php?id=1tba1my2ms",
    "t": "Koeppchen Christmas Indoor Cup 2026 - Poussins",
-   "g": 2,
-   "f": true
+   "g": 0,
+   "f": false
   },
   "8000000010": {
    "url": "https://www.meinturnierplan.de/showit.php?id=7dj2jxmt68",
@@ -27650,8 +27650,8 @@
    "w": 10
   },
   "6345052": {
-   "c": 2,
-   "t": 4,
+   "c": 3,
+   "t": 3,
    "r": 0,
    "w": 10
   }
