@@ -2,6 +2,102 @@
  "ereignisse": [
   {
    "reiter": [
+    "BAM 1",
+    "BAM 2",
+    "Bambinis U7"
+   ],
+   "art": "trainer",
+   "spiel": 7,
+   "basis": {
+    "reiter": "BAM 1+BAM 2",
+    "art": "Hallenturnier",
+    "datum": "2026-12-12",
+    "zeit": "09:00",
+    "gegner": "Koeppchen Christmas Youth Cup",
+    "heim": true,
+    "ort": "Am Ga (Wormeldange, synth.)",
+    "abgesagt": false
+   },
+   "ab": 1796973745586,
+   "bis": 1797062400000,
+   "id": "trainer:7:2026-12-11T07:12:25.586Z",
+   "titel": "BAM 1+2 · Geändert",
+   "text": "Jetzt Sa., 12.12. um 09:00 · Hallenturnier: Koeppchen Christmas Youth Cup · 📍 Hall sportif Billek, Dreiborn (vorher 📍 Am Ga (Wormeldange, synth.))"
+  },
+  {
+   "reiter": [
+    "POU 1",
+    "POU 2",
+    "Poussins U11"
+   ],
+   "art": "trainer",
+   "spiel": 8,
+   "basis": {
+    "reiter": "POU 1+POU 2",
+    "art": "Hallenturnier",
+    "datum": "2026-12-12",
+    "zeit": "14:00",
+    "gegner": "Koeppchen Christmas Youth Cup",
+    "heim": true,
+    "ort": "Am Ga (Wormeldange, synth.)",
+    "abgesagt": false
+   },
+   "ab": 1796973756360,
+   "bis": 1797080400000,
+   "id": "trainer:8:2026-12-11T07:12:36.360Z",
+   "titel": "POU 1+2 · Geändert",
+   "text": "Jetzt Sa., 12.12. um 14:00 · Hallenturnier: Koeppchen Christmas Youth Cup · 📍 Hall sportif Billek, Dreiborn (vorher 📍 Am Ga (Wormeldange, synth.))"
+  },
+  {
+   "reiter": [
+    "PUP 1",
+    "PUP 2",
+    "Pupilles U9"
+   ],
+   "art": "trainer",
+   "spiel": 10,
+   "basis": {
+    "reiter": "PUP 1+PUP 2",
+    "art": "Hallenturnier",
+    "datum": "2026-12-13",
+    "zeit": "09:00",
+    "gegner": "Koeppchen Christmas Youth Cup",
+    "heim": true,
+    "ort": "Am Ga (Wormeldange, synth.)",
+    "abgesagt": false
+   },
+   "ab": 1796973762850,
+   "bis": 1797146562850,
+   "id": "trainer:10:2026-12-11T07:12:42.850Z",
+   "titel": "PUP 1+2 · Geändert",
+   "text": "Jetzt So., 13.12. um 09:00 · Hallenturnier: Koeppchen Christmas Youth Cup · 📍 Hall sportif Billek, Dreiborn (vorher 📍 Am Ga (Wormeldange, synth.))"
+  },
+  {
+   "reiter": [
+    "MIN 1",
+    "MIN 2",
+    "Minimes U13"
+   ],
+   "art": "trainer",
+   "spiel": 9,
+   "basis": {
+    "reiter": "MIN 1+MIN 2",
+    "art": "Hallenturnier",
+    "datum": "2026-12-13",
+    "zeit": "14:30",
+    "gegner": "Koeppchen Christmas Youth Cup",
+    "heim": true,
+    "ort": "Am Ga (Wormeldange, synth.)",
+    "abgesagt": false
+   },
+   "ab": 1796973769675,
+   "bis": 1797146569675,
+   "id": "trainer:9:2026-12-11T07:12:49.675Z",
+   "titel": "MIN 1+2 · Geändert",
+   "text": "Jetzt So., 13.12. um 14:30 · Hallenturnier: Koeppchen Christmas Youth Cup · 📍 Hall sportif Billek, Dreiborn (vorher 📍 Am Ga (Wormeldange, synth.))"
+  },
+  {
+   "reiter": [
     "SCO",
     "Scolaires U15"
    ],
@@ -33,7 +129,7 @@
    "id": "heute:8000000007",
    "art": "heute",
    "titel": "BAM 1+2 · Morgen Spiel",
-   "text": "09:00 · Hallenturnier: Koeppchen Christmas Youth Cup · 📍 Am Ga (Wormeldange, synth.)",
+   "text": "09:00 · Hallenturnier: Koeppchen Christmas Youth Cup · 📍 Hall sportif Billek, Dreiborn",
    "ab": 1797012000000,
    "bis": 1797062400000
   },
@@ -46,7 +142,7 @@
    "id": "heute:8000000008",
    "art": "heute",
    "titel": "POU 1+2 · Morgen Spiel",
-   "text": "14:00 · Hallenturnier: Koeppchen Christmas Youth Cup · 📍 Am Ga (Wormeldange, synth.)",
+   "text": "14:00 · Hallenturnier: Koeppchen Christmas Youth Cup · 📍 Hall sportif Billek, Dreiborn",
    "ab": 1797012000000,
    "bis": 1797080400000
   }

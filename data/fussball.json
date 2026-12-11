@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-11T06:01:52.151Z",
+ "stand": "2026-12-11T07:14:06.977Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -19823,7 +19823,7 @@
      "as": null,
      "gespielt": false,
      "forfait": false,
-     "ort": "Am Ga (Wormeldange, synth.)",
+     "ort": "Hall sportif Billek, Dreiborn",
      "coach": {
       "art": "Hallenturnier",
       "gegner": "Koeppchen Christmas Youth Cup",
@@ -19880,7 +19880,7 @@
      "as": null,
      "gespielt": false,
      "forfait": false,
-     "ort": "Am Ga (Wormeldange, synth.)",
+     "ort": "Hall sportif Billek, Dreiborn",
      "coach": {
       "art": "Hallenturnier",
       "gegner": "Koeppchen Christmas Youth Cup",
@@ -19938,7 +19938,7 @@
      "as": null,
      "gespielt": false,
      "forfait": false,
-     "ort": "Am Ga (Wormeldange, synth.)",
+     "ort": "Hall sportif Billek, Dreiborn",
      "coach": {
       "art": "Hallenturnier",
       "gegner": "Koeppchen Christmas Youth Cup",
@@ -19997,7 +19997,7 @@
      "as": null,
      "gespielt": false,
      "forfait": false,
-     "ort": "Am Ga (Wormeldange, synth.)",
+     "ort": "Hall sportif Billek, Dreiborn",
      "coach": {
       "art": "Hallenturnier",
       "gegner": "Koeppchen Christmas Youth Cup",
@@ -20032,7 +20032,7 @@
      "as": null,
      "gespielt": false,
      "forfait": false,
-     "ort": "Am Ga (Wormeldange, synth.)",
+     "ort": "Hall sportif Billek, Dreiborn",
      "coach": {
       "art": "Hallenturnier",
       "gegner": "Koeppchen Christmas Youth Cup",
@@ -20067,7 +20067,7 @@
      "as": null,
      "gespielt": false,
      "forfait": false,
-     "ort": "Am Ga (Wormeldange, synth.)",
+     "ort": "Hall sportif Billek, Dreiborn",
      "coach": {
       "art": "Hallenturnier",
       "gegner": "Koeppchen Christmas Youth Cup",
@@ -20102,7 +20102,7 @@
      "as": null,
      "gespielt": false,
      "forfait": false,
-     "ort": "Am Ga (Wormeldange, synth.)",
+     "ort": "Hall sportif Billek, Dreiborn",
      "coach": {
       "art": "Hallenturnier",
       "gegner": "Koeppchen Christmas Youth Cup",
@@ -20137,7 +20137,7 @@
      "as": null,
      "gespielt": false,
      "forfait": false,
-     "ort": "Am Ga (Wormeldange, synth.)",
+     "ort": "Hall sportif Billek, Dreiborn",
      "coach": {
       "art": "Hallenturnier",
       "gegner": "Koeppchen Christmas Youth Cup",
@@ -25233,10 +25233,10 @@
    "ende": "13:30",
    "gegner": "Koeppchen Christmas Youth Cup",
    "heim": true,
-   "ort": "Am Ga (Wormeldange, synth.)",
+   "ort": "Hall sportif Billek, Dreiborn",
    "bem": "Koeppchen Christmas Youth Cup",
    "abgesagt": false,
-   "geaendert": "2026-12-01T06:56:59.356Z"
+   "geaendert": "2026-12-11T07:12:25.586Z"
   },
   {
    "id": 8,
@@ -25247,10 +25247,10 @@
    "ende": "19:00",
    "gegner": "Koeppchen Christmas Youth Cup",
    "heim": true,
-   "ort": "Am Ga (Wormeldange, synth.)",
+   "ort": "Hall sportif Billek, Dreiborn",
    "bem": "Koeppchen Christmas Youth Cup",
    "abgesagt": false,
-   "geaendert": "2026-12-01T06:57:42.285Z"
+   "geaendert": "2026-12-11T07:12:36.360Z"
   },
   {
    "id": 10,
@@ -25261,10 +25261,10 @@
    "ende": "14:00",
    "gegner": "Koeppchen Christmas Youth Cup",
    "heim": true,
-   "ort": "Am Ga (Wormeldange, synth.)",
+   "ort": "Hall sportif Billek, Dreiborn",
    "bem": "Koeppchen Christmas Youth Cup",
    "abgesagt": false,
-   "geaendert": "2026-12-01T07:00:34.427Z"
+   "geaendert": "2026-12-11T07:12:42.850Z"
   },
   {
    "id": 9,
@@ -25275,10 +25275,10 @@
    "ende": "18:15",
    "gegner": "Koeppchen Christmas Youth Cup",
    "heim": true,
-   "ort": "Am Ga (Wormeldange, synth.)",
+   "ort": "Hall sportif Billek, Dreiborn",
    "bem": "Koeppchen Christmas Youth Cup",
    "abgesagt": false,
-   "geaendert": "2026-12-01T06:59:29.253Z"
+   "geaendert": "2026-12-11T07:12:49.675Z"
   },
   {
    "id": 11,
@@ -27588,28 +27588,16 @@
  },
  "wetter": {
   "6320052": {
-   "c": 1,
-   "t": 0,
+   "c": 3,
+   "t": 2,
    "r": 0,
-   "w": 5
+   "w": 15
   },
   "6345052": {
    "c": 0,
    "t": 5,
    "r": 0,
    "w": 15
-  },
-  "8000000008": {
-   "c": 1,
-   "t": 5,
-   "r": 0,
-   "w": 10
-  },
-  "8000000007": {
-   "c": 3,
-   "t": 1,
-   "r": 0,
-   "w": 10
   }
  },
  "wetterOrte": {
