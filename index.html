@@ -142,6 +142,7 @@
   .form .fb.s{background:var(--accent)}.form .fb.u{background:#e4e7e5;color:#111}.form .fb.n{background:#111}
   .tplanz{text-align:center;margin:10px 0 2px}
   button.tplan{border:0;cursor:pointer;font-family:inherit}
+  .tplank{margin-top:6px;padding:4px 11px;border-radius:999px;border:0;background:var(--accentT);color:#fff;font-weight:700;font-size:12.5px;font-family:inherit;cursor:pointer}
   /* Turnier-Bildschirm (meinturnierplan-Widgets), über allem, bei Takten nicht neu gebaut */
   #tplanv{position:fixed;inset:0;z-index:80;background:var(--bg);overflow-y:auto;-webkit-overflow-scrolling:touch;padding-bottom:30px}
   body.tpoffen{overflow:hidden}
@@ -1017,7 +1018,7 @@ function aktuellerSpieltag(k, now = Date.now()) {
 
 // Bei jeder Änderung hochzählen: steht unten in der App. Am iPhone läuft nach einem Push oft noch
 // die alte Datei aus dem Zwischenspeicher (wie beim Vokabeltrainer) — erst Fassung prüfen lassen.
-const FASSUNG = "11.12.2026 neu b";
+const FASSUNG = "11.12.2026 neu c";
 const KEY = "fussball_v1";
 // ---- Neue Ansicht: Auswahl oben, Leiste unten (vom Nutzer, 19.11.2026; Bauplan in IDEEN.md) ----
 // Bis zum Start bei allen nur für Geräte mit eigenem Code („pro“) oder Tester-Code („test“); „Alte Ansicht“ unter „Mehr“ schaltet zurück.
@@ -1492,8 +1493,8 @@ function renderInnen() {
     const pokal = art(sp) ? `<span class="pill">${art(sp)}</span>` : "";
     if (i === 0) {
       h += `<div class="next"><div class="when">${coachZeichen(sp)}${esc(wann(sp))} <span class="muted" style="font-family:Barlow;font-size:14px;letter-spacing:0">${bisDahin(sp.d, now)}</span></div>
-        ${spielZeile(sp, ids, `${sp.ort ? "📍 " + esc(sp.ort) : ""}${pokal}<br>${esc(coachZusatz(sp) || sp.klasse)}`)}</div>`;
-    } else h += spielZeile(sp, ids, `${coachZeichen(sp)}${esc(wann(sp))}${sp.ort ? " · 📍 " + esc(sp.ort) : ""}${pokal}${coachZusatz(sp) ? "<br>" + esc(coachZusatz(sp)) : ""}`);
+        ${spielZeile(sp, ids, `${sp.ort ? "📍 " + esc(sp.ort) : ""}${pokal}<br>${esc(coachZusatz(sp) || sp.klasse)}${turnierKlein(sp)}`)}</div>`;
+    } else h += spielZeile(sp, ids, `${coachZeichen(sp)}${esc(wann(sp))}${sp.ort ? " · 📍 " + esc(sp.ort) : ""}${pokal}${coachZusatz(sp) ? "<br>" + esc(coachZusatz(sp)) : ""}${turnierKlein(sp)}`);
   });
   if (v.kommend.length > ZEIG)
     h += `<div class="muted" style="text-align:center;font-size:12.5px;margin-top:8px">+ ${v.kommend.length - ZEIG} weitere unter „Alle Spiele der Klasse“</div>`;
@@ -1892,6 +1893,10 @@ const rtlKnopf = (sp, text) => rtlId(sp) ? `<div class="rtlzeile"><a class="rtlb
 // Turnierplan von meinturnierplan.de (vom Nutzer, 11.12.2026, Variante A): nur ein Knopf auf die Turnierseite, in den Kästen
 // Nächstes Spiel / Morgen / Heute (auch „Spiel läuft“). Welches Trainer-Turnier welchen Plan hat, weiß der Abruf (D.turnierplan, tools/turnierplan.mjs).
 const tpId = tp => tp && /^https:\/\/www\.meinturnierplan\.de\//.test(tp.url) && (tp.url.match(/[?&]id=([a-z0-9]+)/i) || [])[1];
+// Kleiner Knopf in der Liste „Nächste Spiele“ (vom Nutzer, 11.12.2026: MIN hatte vor dem Turnier noch ein Ligaspiel,
+// der große Knopf kommt erst im Morgen-Kasten) — öffnet denselben Turnier-Bildschirm.
+const turnierKlein = sp => { const tp = sp && !sp.abgesagt && D?.turnierplan?.[sp.id];
+  return tpId(tp) ? `<br><button class="tplank" data-tplan="${esc(sp.id)}">🏆 Spielplan &amp; Ergebnisse ›</button>` : ""; };
 const turnierKnopf = sp => { const tp = sp && !sp.abgesagt && D?.turnierplan?.[sp.id];
   return tpId(tp) ? `<div class="tplanz"><button class="tplan" data-tplan="${esc(sp.id)}">🏆 Spielplan &amp; Ergebnisse live ›</button><div class="tplanq">von meinturnierplan.de</div></div>` : ""; };
 

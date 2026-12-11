@@ -611,6 +611,10 @@ eigenen Newschannel verteilen, die alte Adresse war zu lang. Neu: GitHub-**Organ
   iframe unsichtbar geladen und dann getauscht (kein Blinken), „Stand HH:MM“. Selbst-Neuladen der App (`neueFassung`) wartet, solange der Bildschirm offen ist.
   Datenschutz-Hinweis: Handy lädt direkt von meinturnierplan.de. Browser-Test mit echtem Widget (hochkant, quer, Umschalten, Gruppe B, Finale, Aktualisieren,
   1280 px, ‹ und Zurück-Taste, keine Fehler).
+  **Kleiner Knopf in „Nächste Spiele“** (vom Nutzer, Fassung 11.12. neu c, `turnierKlein`, `.tplank`): „🏆 Spielplan & Ergebnisse ›“ unter der Zeile jedes kommenden
+  Turniers mit Plan — MIN hatte vor dem Turnier noch ein Ligaspiel, der große Knopf kam erst im Morgen-Kasten. Öffnet denselben Bildschirm.
+  **Nicht gebaut** (vom Nutzer: „lass mal, ist ja nur 1× im Jahr“): Turnier ohne Trainer-Eintrag automatisch als Spiel anlegen. Die Suche auf
+  meinturnierplan findet nur Name/Ort, **nicht teilnehmende Mannschaften** (am 11.12. geprüft) — fremde Turniere gingen nur über einen Link im Coach-Formular.
 - **Leiste der Spieltage in „Unsere Woche“** (vom Nutzer, 22.11.2026, Fassung 22.11. neu a; Muster A/B/C gezeigt, gewählt B + Knopf „Woche“ links):
   unter dem Kasten „Unsere Woche“ eine wischbare Leiste (`wocheLeiste`, `.kstrip`, `.kc`): ganz links „🗓️ Woche · alle Spiele“ (Standard, Ansicht wie
   bisher), dann jeder Tag der nächsten 21 Tage (`LEISTE_TAGE`) mit Spielen oder Events („Sa 28.11. · 6 Spiele“, „Fr 4.12. · 1 Event“, heute „Heute“).
