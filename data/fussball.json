@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-11T07:21:28.129Z",
+ "stand": "2026-12-11T08:44:46.650Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -25329,19 +25329,27 @@
  "turnierplan": {
   "8000000009": {
    "url": "https://www.meinturnierplan.de/showit.php?id=ypqdkyfrrb",
-   "t": "Koeppchen Christmas Indoor Cup 2026 - Minimes"
+   "t": "Koeppchen Christmas Indoor Cup 2026 - Minimes",
+   "g": 2,
+   "f": true
   },
   "8000000008": {
    "url": "https://www.meinturnierplan.de/showit.php?id=1tba1my2ms",
-   "t": "Koeppchen Christmas Indoor Cup 2026 - Poussins"
+   "t": "Koeppchen Christmas Indoor Cup 2026 - Poussins",
+   "g": 2,
+   "f": true
   },
   "8000000010": {
    "url": "https://www.meinturnierplan.de/showit.php?id=7dj2jxmt68",
-   "t": "Koeppchen Christmas Indoor Cup 2026 - Pupilles"
+   "t": "Koeppchen Christmas Indoor Cup 2026 - Pupilles",
+   "g": 2,
+   "f": true
   },
   "8000000007": {
    "url": "https://www.meinturnierplan.de/showit.php?id=labdmc5u89",
-   "t": "Koeppchen Christmas Indoor Cup 2026 - Bambinis"
+   "t": "Koeppchen Christmas Indoor Cup 2026 - Bambinis",
+   "g": 0,
+   "f": false
   }
  },
  "rtl": {
@@ -27636,16 +27644,16 @@
  },
  "wetter": {
   "6320052": {
-   "c": 3,
-   "t": 2,
+   "c": 1,
+   "t": 0,
    "r": 0,
-   "w": 15
+   "w": 10
   },
   "6345052": {
    "c": 0,
-   "t": 5,
+   "t": 4,
    "r": 0,
-   "w": 15
+   "w": 10
   }
  },
  "wetterOrte": {
