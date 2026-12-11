@@ -1,23 +1,55 @@
 {
- "ereignisse": [],
- "live": [
+ "ereignisse": [
   {
-   "id": 1015094,
    "reiter": [
-    "Seniors 3 · live"
+    "SCO",
+    "Scolaires U15"
    ],
-   "titel": "📡 Seniors 3",
-   "d": "2026-12-10T20:00:00+01:00",
-   "h": "Jeunesse Biwer",
-   "a": "Koeppchen II",
-   "wirHeim": false,
-   "gegner": "Jeunesse Biwer",
-   "anstoss": "2026-12-10T20:00:00+01:00",
-   "fupaTeam": "mr2",
-   "fupaWir": "fc-koeppchen",
-   "ticker": "lticker:1015094",
-   "halbzeit": "lhalbzeit:1015094",
-   "ende": "ende-live:1015094"
+   "id": "heute:6320052",
+   "art": "heute",
+   "titel": "SCO · Morgen Spiel",
+   "text": "18:00 gegen SC Bettembourg II · 📍 Stade Municipal (Bettembourg, synth.)",
+   "ab": 1797012000000,
+   "bis": 1797094800000
+  },
+  {
+   "reiter": [
+    "MIN 1",
+    "Minimes U13"
+   ],
+   "id": "heute:6345052",
+   "art": "heute",
+   "titel": "MIN 1 · Morgen Spiel",
+   "text": "15:00 gegen CS Grevenmacher I · 📍 Am Ga (Wormeldange, synth.)",
+   "ab": 1797012000000,
+   "bis": 1797084000000
+  },
+  {
+   "reiter": [
+    "BAM 1",
+    "BAM 2",
+    "Bambinis U7"
+   ],
+   "id": "heute:8000000007",
+   "art": "heute",
+   "titel": "BAM 1+2 · Morgen Spiel",
+   "text": "09:00 · Hallenturnier: Koeppchen Christmas Youth Cup · 📍 Am Ga (Wormeldange, synth.)",
+   "ab": 1797012000000,
+   "bis": 1797062400000
+  },
+  {
+   "reiter": [
+    "POU 1",
+    "POU 2",
+    "Poussins U11"
+   ],
+   "id": "heute:8000000008",
+   "art": "heute",
+   "titel": "POU 1+2 · Morgen Spiel",
+   "text": "14:00 · Hallenturnier: Koeppchen Christmas Youth Cup · 📍 Am Ga (Wormeldange, synth.)",
+   "ab": 1797012000000,
+   "bis": 1797080400000
   }
- ]
+ ],
+ "live": []
 }
