@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-11T21:16:54.925Z",
+ "stand": "2026-12-11T22:31:51.092Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -7360,6 +7360,18 @@
     },
     {
      "pl": 2,
+     "id": 46587,
+     "n": "Olympia Christnach-Waldbillig I",
+     "sp": 10,
+     "s": 8,
+     "u": 0,
+     "nl": 2,
+     "t": 27,
+     "g": 18,
+     "pkt": 24
+    },
+    {
+     "pl": 3,
      "id": 45006,
      "n": "US Moutfort-Medingen",
      "sp": 10,
@@ -7371,7 +7383,7 @@
      "pkt": 23
     },
     {
-     "pl": 3,
+     "pl": 4,
      "id": 44743,
      "n": "Jeunesse Biwer",
      "sp": 9,
@@ -7380,18 +7392,6 @@
      "nl": 2,
      "t": 41,
      "g": 13,
-     "pkt": 21
-    },
-    {
-     "pl": 4,
-     "id": 46587,
-     "n": "Olympia Christnach-Waldbillig I",
-     "sp": 9,
-     "s": 7,
-     "u": 0,
-     "nl": 2,
-     "t": 26,
-     "g": 18,
      "pkt": 21
     },
     {
@@ -7422,12 +7422,12 @@
      "pl": 7,
      "id": 45708,
      "n": "Alisontia Steinsel",
-     "sp": 9,
+     "sp": 10,
      "s": 3,
      "u": 2,
-     "nl": 4,
+     "nl": 5,
      "t": 20,
-     "g": 18,
+     "g": 19,
      "pkt": 11
     },
     {
@@ -8574,9 +8574,9 @@
       "id": 46587,
       "n": "Olympia Christnach-Waldbillig I"
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 0,
+     "as": 1,
+     "gespielt": true,
      "forfait": false,
      "ort": "Stade Henri Bausch (Steinsel, synth.)"
     },
@@ -27645,13 +27645,13 @@
  "wetter": {
   "6320052": {
    "c": 3,
-   "t": 2,
+   "t": 1,
    "r": 0,
    "w": 10
   },
   "6345052": {
-   "c": 3,
-   "t": 3,
+   "c": 1,
+   "t": 4,
    "r": 0,
    "w": 10
   }
