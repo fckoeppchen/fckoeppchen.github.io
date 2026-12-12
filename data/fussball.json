@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-12T11:59:11.714Z",
+ "stand": "2026-12-12T13:31:58.000Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -25810,8 +25810,8 @@
   "8000000009": {
    "url": "https://www.meinturnierplan.de/showit.php?id=ypqdkyfrrb",
    "t": "Koeppchen Christmas Indoor Cup 2026 - Minimes",
-   "g": 2,
-   "f": true
+   "g": 0,
+   "f": false
   },
   "8000000008": {
    "url": "https://www.meinturnierplan.de/showit.php?id=1tba1my2ms",
