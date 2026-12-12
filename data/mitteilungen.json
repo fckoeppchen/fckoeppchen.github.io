@@ -111,6 +111,35 @@
    "text": "Spieltag 5 komplett: SC Bettembourg II 4:5 Koeppchen · alle Ergebnisse in der App",
    "ab": 1797103036777,
    "bis": 1797189436777
+  },
+  {
+   "reiter": [
+    "MIN 1",
+    "Minimes U13"
+   ],
+   "id": "spieltag:19961:5",
+   "art": "spieltag",
+   "titel": "MIN 1 · Spieltag",
+   "text": "Spieltag 5 komplett: Koeppchen 3:7 CS Grevenmacher I · alle Ergebnisse in der App",
+   "ab": 1797106653067,
+   "bis": 1797193053067
+  },
+  {
+   "reiter": [
+    "SCO",
+    "Scolaires U15"
+   ],
+   "id": "tabelle:19905:45399:5:3:5:2026-12-12",
+   "art": "tabelle",
+   "titel": "SCO · Tabelle",
+   "text": "Koeppchen jetzt 5. Platz (vorher 6.) · 3 Punkte aus 5 Spielen",
+   "basis": {
+    "pl": 6,
+    "pkt": 0,
+    "sp": 4
+   },
+   "ab": 1797106653067,
+   "bis": 1797193053067
   }
  ],
  "live": []

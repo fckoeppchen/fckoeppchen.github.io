@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-12T19:16:55.072Z",
+ "stand": "2026-12-12T20:17:09.869Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -18428,16 +18428,28 @@
      "pl": 2,
      "id": 45958,
      "n": "Swift Hesperange I",
-     "sp": 4,
+     "sp": 5,
      "s": 3,
      "u": 0,
-     "nl": 1,
-     "t": 11,
-     "g": 4,
+     "nl": 2,
+     "t": 12,
+     "g": 6,
      "pkt": 9
     },
     {
      "pl": 3,
+     "id": 45928,
+     "n": "ENT Munsbach/Mensdorf/Canach I",
+     "sp": 5,
+     "s": 3,
+     "u": 0,
+     "nl": 2,
+     "t": 11,
+     "g": 15,
+     "pkt": 9
+    },
+    {
+     "pl": 4,
      "id": 45746,
      "n": "Tricolore Gasperich",
      "sp": 5,
@@ -18449,40 +18461,28 @@
      "pkt": 6
     },
     {
-     "pl": 4,
-     "id": 45928,
-     "n": "ENT Munsbach/Mensdorf/Canach I",
-     "sp": 4,
-     "s": 2,
-     "u": 0,
-     "nl": 2,
-     "t": 9,
-     "g": 14,
-     "pkt": 6
-    },
-    {
      "pl": 5,
-     "id": 46329,
-     "n": "SC Bettembourg II",
-     "sp": 4,
+     "id": 45399,
+     "n": "FC Koeppchen Wormeldange",
+     "sp": 5,
      "s": 1,
      "u": 0,
-     "nl": 3,
-     "t": 7,
+     "nl": 4,
+     "t": 9,
      "g": 15,
      "pkt": 3
     },
     {
      "pl": 6,
-     "id": 45399,
-     "n": "FC Koeppchen Wormeldange",
-     "sp": 4,
-     "s": 0,
+     "id": 46329,
+     "n": "SC Bettembourg II",
+     "sp": 5,
+     "s": 1,
      "u": 0,
      "nl": 4,
-     "t": 4,
-     "g": 11,
-     "pkt": 0
+     "t": 11,
+     "g": 20,
+     "pkt": 3
     }
    ],
    "spiele": [
@@ -19103,9 +19103,9 @@
       "id": 46192,
       "n": "CS Grevenmacher I"
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 3,
+     "as": 7,
+     "gespielt": true,
      "forfait": false,
      "ort": "Am Ga (Wormeldange, synth.)"
     }
