@@ -28,7 +28,7 @@ const src = fs.readFileSync(path.join(hier, "..", "index.html"), "utf8");
 const i = src.indexOf("==== Logik"), j = src.indexOf("==== Oberfläche");
 if (i < 0 || j < 0) throw new Error("Abschnittsmarken Logik/Oberfläche nicht gefunden");
 const M = new Function(src.slice(src.lastIndexOf("//", i), src.lastIndexOf("//", j)) + `
-  return { natiLiveSpiel, extraReiter, reiterBreiten, bglSicht, bglTabelle, natiSicht, spieltagHeute, minutenBisAnpfiff, liveSpiel, liveBasis, kartenArt, ereignisListe, torArt, mitWorker, liveAnzeige, liveZeit, imLiveFenster, REGELN, klasseVon, zonen, ausgang, aufteilen, anzeige, sicht, nachSpieltag, roem, wocheTage, wocheSpiele, wocheBilanz, istKinder, spieltagMorgen, nachDemSpiel, tagNach, istVorbei, artText, coachZusatz, coachName, wocheSpiele, eventsWoche, eventsSpaeter, eventBis, saisonStats, vorjahrPunkte, duelle, aktuellerSpieltag, naechstesSpiel, tabellenZonen };`)();
+  return { natiLiveSpiel, extraReiter, reiterBreiten, bglSicht, bglTabelle, natiSicht, spieltagHeute, minutenBisAnpfiff, liveSpiel, liveBasis, kartenArt, ereignisListe, torArt, mitWorker, liveAnzeige, liveZeit, imLiveFenster, REGELN, klasseVon, zonen, ausgang, aufteilen, anzeige, sicht, nachSpieltag, roem, wocheTage, wocheSpiele, wocheBilanz, istKinder, spieltagMorgen, nachDemSpiel, tagNach, istVorbei, artText, coachZusatz, coachName, wocheSpiele, eventsWoche, eventsSpaeter, eventBis, saisonStats, vorjahrPunkte, duelle, aktuellerSpieltag, naechstesSpiel, tabellenZonen, kastenListe, kastenStart };`)();
 
 let fehler = 0, n = 0;
 function ok(bed, text) { n++; if (!bed) { fehler++; console.log("✗ " + text); } }
@@ -88,6 +88,43 @@ function gleich(a, b, text) { ok(JSON.stringify(a) === JSON.stringify(b), text +
   ok(n("2026-11-17T12:00:00+01:00", [naechst], [])?.tage === 5, "Countdown: ohne gespieltes Spiel (Saisonbeginn) gleich");
   ok(n("2026-11-17T12:00:00+01:00", [naechst], [sp(7, "2026-12-05T16:00:00+01:00", { gespielt: true, hs: 3, as: 0 }), so])?.tage === 5, "Countdown: im Voraus gewertetes Forfait zählt nicht als letztes Spiel");
   ok(n("2026-11-17T12:00:00+01:00", [], [so]) === null, "Countdown: ohne nächstes Spiel nichts");
+}
+// Blätterer oben (vom Nutzer, 12.12.2026): jedes Spiel eigener Kasten, mehrere gleichzeitig nur bei Spielen direkt hintereinander.
+{
+  const sp = (id, d, extra = {}) => ({ id, d, h: { id: 1, n: "FC Koeppchen Wormeldange I" }, a: { id: 9, n: "Gegner" }, gespielt: false, ...extra });
+  const t = s => Date.parse(s);
+  const kl = (reiter, spiele, now) => { const n = t(now), v = { team: { reiter, kat: reiter.startsWith("Seniors") ? "Seniors" : "U9" },
+    gespielt: spiele.filter(s => t(s.d) + 3 * 3600e3 < n).reverse(), kommend: spiele.filter(s => t(s.d) + 3 * 3600e3 >= n) };
+    return M.kastenListe(v, n).map(k => k.art[0] + k.sp.id).join(" "); };
+  // Sa-Turnier + So-LALUX, danach nichts
+  const sa = sp(1, "2026-12-12T09:00:00+01:00"), so = sp(2, "2026-12-13T14:00:00+01:00"), paar = [sa, so];
+  ok(kl("PUP 1", paar, "2026-12-11T18:00:00+01:00") === "m1", "Blättern: Fr nur Morgen-Turnier");
+  ok(kl("PUP 1", paar, "2026-12-12T10:00:00+01:00") === "h1 m2", "Blättern: Sa während Turnier Heute + Morgen");
+  ok(kl("PUP 1", paar, "2026-12-12T16:00:00+01:00") === "l1 m2", "Blättern: Sa nachmittags Letztes + Morgen");
+  ok(kl("PUP 1", paar, "2026-12-13T15:00:00+01:00") === "l1 h2", "Blättern: So während LALUX Letztes + Heute");
+  ok(kl("PUP 1", paar, "2026-12-15T18:00:00+01:00") === "l1 l2", "Blättern: Di beide Letztes");
+  ok(kl("PUP 1", paar, "2026-12-19T12:00:00+01:00") === "l2", "Blättern: Sa danach Turnier nach 7 Tagen raus");
+  ok(kl("PUP 1", paar, "2026-12-20T15:00:00+01:00") === "", "Blättern: So danach nichts mehr");
+  // mit normalem Spiel am Sa danach: am Vortag fallen beide alten raus
+  const mit = [...paar, sp(3, "2026-12-19T10:00:00+01:00")];
+  ok(kl("PUP 1", mit, "2026-12-17T18:00:00+01:00") === "l1 l2" && kl("PUP 1", mit, "2026-12-18T18:00:00+01:00") === "m3", "Blättern: Vortag des nächsten Spiels nimmt beide alten raus");
+  ok(kl("PUP 1", mit, "2026-12-19T16:00:00+01:00") === "l3", "Blättern: nach dem neuen Spiel nur dieses");
+  // Normalfall Wochenrhythmus: nie mehr als ein Kasten
+  const woche = [sp(4, "2026-11-07T10:00:00+01:00"), sp(5, "2026-11-14T10:00:00+01:00"), sp(6, "2026-11-21T10:00:00+01:00")];
+  let max = 0; for (let h = 0; h < 24 * 16; h += 1) max = Math.max(max, kl("PUP 1", woche, new Date(t("2026-11-06T00:00:00+01:00") + h * 3600e3).toISOString()).split(" ").filter(Boolean).length);
+  ok(max === 1, "Blättern: Wochenrhythmus nie mehr als ein Kasten");
+  // Sa + Mi (Pause dazwischen): nie zwei
+  const engl = [sp(7, "2026-11-07T10:00:00+01:00"), sp(8, "2026-11-11T18:00:00+01:00")];
+  max = 0; for (let h = 0; h < 24 * 10; h += 1) max = Math.max(max, kl("PUP 1", engl, new Date(t("2026-11-06T00:00:00+01:00") + h * 3600e3).toISOString()).split(" ").filter(Boolean).length);
+  ok(max === 1, "Blättern: Sa + Mi nie zwei Kästen");
+  // zwei Spiele am selben Tag
+  const tag = [sp(9, "2026-12-13T09:00:00+01:00"), sp(10, "2026-12-13T14:00:00+01:00")];
+  ok(kl("PUP 1", tag, "2026-12-12T20:00:00+01:00") === "m9 m10", "Blättern: selber Tag, Vorabend zwei Morgen");
+  ok(kl("PUP 1", tag, "2026-12-13T13:00:00+01:00") === "l9 h10", "Blättern: selber Tag, nach dem ersten Letztes + Heute");
+  // Start: Heute vor Morgen vor zuletzt gespieltem
+  ok(M.kastenStart([{ art: "letztes" }, { art: "morgen" }]) === 1 && M.kastenStart([{ art: "heute" }, { art: "morgen" }]) === 0 && M.kastenStart([{ art: "letztes" }, { art: "letztes" }]) === 1, "Blättern: geht beim Spiel auf, das dran ist");
+  ok(kl("Seniors 1", paar, "2026-12-12T16:00:00+01:00") === "", "Blättern: nicht bei den Seniors");
+  ok(kl("PUP 1", [sa, sp(2, so.d, { abgesagt: true })], "2026-12-12T16:00:00+01:00") === "l1", "Blättern: abgesagtes Spiel zählt nicht (nur ein Kasten)");
 }
 // Koeppi (22.10.2026): nur Kinder; Vortag-Kasten; Streifen nach dem Spiel (Sieg bzw. U9/U11 immer).
 {

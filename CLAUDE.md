@@ -600,6 +600,14 @@ eigenen Newschannel verteilen, die alte Adresse war zu lang. Neu: GitHub-**Organ
   **App:** Zeile mit Plan nur „1. Runde · Gruppe K“ (ohne „mit …“, vom Nutzer), darunter Knopf „⚽ Unsere 5 Spiele ›“ (`laluxKnopf`, in Nächste Spiele,
   Nächstes Spiel, Morgen, Heute) → Kasten mit unseren Spielen (Uhrzeit, Gegner, „je 12 Min.“) und darin „Ganzer Spielplan der Gruppe ▾“ (unsere fett).
   Offen gemerkt je Stelle und Spiel (`LX_OFFEN`, `LX_GANZ`), übersteht die Takte. Tests (559) mit Gegenprobe; Browser mit echten PDFs (POU, PUP, MIN ohne Plan).
+- **Zwei Spiele direkt hintereinander: Kästen oben mit Pfeilen** (vom Nutzer, 12.12.2026, Fassung 12.12. neu b; Bilderreihen vorher gezeigt; **nur Jugend**,
+  Seniors nicht): jedes Spiel hat seinen eigenen Kasten (`kastenListe`): Vortag „Morgen“, Spieltag „Heute“ bis 3 h nach Anpfiff, danach „Letztes Spiel“
+  (höchstens 7 Tage; weg am Vortag eines späteren Spiels — **außer** das kommt am selben oder nächsten Tag). Gelten zwei oder mehr gleichzeitig, steht oben
+  **ein** Kasten mit „Spiel 1 von 2 ‹ ›“ (`.pager`, `KB_IDX` je Mannschaft und Lage), er öffnet beim Spiel, das dran ist (`kastenStart`: Heute, sonst Morgen,
+  sonst das zuletzt gespielte); „Super gemacht“/Spruch je Spiel (`nachDemSpiel(…, festSp)`, `letztesHtml(…, festSp)`). Countdown „Nächstes Spiel“ bleibt
+  darüber, wenn nur Letztes-Kästen blättern (vom Nutzer: zwei Kästen übereinander wie bisher). Normalfall (ein Spiel, Sa + Mi) unverändert — der Test
+  prüft Wochenrhythmus und Sa/Mi Stunde für Stunde (nie mehr als ein Kasten), Sa+So, selber Tag, abgesagt, Seniors; Gegenproben. Browser mit gestellter
+  Uhr (Sa-Turnier + So-LALUX, danach Spiel am Sa) und echten Daten vom 12.12. (MIN 1 Sa Liga + So Turnier, POU/PUP So zwei Turniere), keine Fehler.
 - **Turnierplan-Knopf (meinturnierplan.de)** (vom Nutzer, 11.12.2026, Fassung 11.12. neu a; Muster A/B/C gezeigt, gewählt A — B, die eingebettete Ansicht, „blöd in der Ansicht“, auch als eigener Bildschirm verworfen):
   der Verein plant eigene Turniere (Koeppchen Christmas Indoor Cup) auf meinturnierplan.de. `tools/turnierplan.mjs`: bei jedem Abruf die öffentliche Suche
   `/suche/koeppchen` (`turniereAus`: Titel, Tag(e), Altersklasse aus dem Wort im Titel Bambini/Pupille/Poussin/Minime/Scolaire), `turnierplanZu` ordnet

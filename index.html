@@ -377,6 +377,11 @@
   .vz .e{font-family:'Bebas Neue',sans-serif;font-size:20px;letter-spacing:1px;padding:1px 8px;border-radius:6px;color:#fff;flex:none}
   /* gleiche Farben wie die Ergebnisse in den Spiellisten (vom Nutzer, 20.11.2026): grün, grau, schwarz */
   .vz .e.s{background:var(--accent)}.vz .e.u{background:#e4e7e5;color:#111}.vz .e.n{background:#111}
+/* Blätterer oben, wenn zwei Spiele direkt hintereinander je einen Kasten haben (12.12.2026) */
+.pager{display:flex;align-items:center;justify-content:center;gap:14px;padding:2px 0 8px}
+.pager button{width:38px;height:38px;border-radius:50%;border:2px solid var(--accentT);background:#fff;color:var(--accentT);font-size:20px;font-weight:800;line-height:1;padding:0;cursor:pointer}
+.pager button[disabled]{opacity:.3;cursor:default}
+.pager .pz{font-weight:700;font-size:15px;text-align:center;letter-spacing:normal}.pager .pz small{display:block;font-weight:500;font-size:12px;color:var(--muted,#666)}
 </style>
 </head>
 <body>
@@ -658,9 +663,9 @@ function naechstesSpiel(v, now) {
 // Streifen über den Ergebnissen nach jedem Spiel, egal wie es ausging (vom Verein, 22.10.2026: keine
 // Ergebnisse hervorheben, gelobt wird das Spielen, nicht der Sieg). Höchstens 7 Tage, und nicht mehr,
 // sobald das nächste Spiel ansteht (Vortag/Spieltag zeigen ihre eigenen Kästen).
-function nachDemSpiel(v, now) {
-  if (!istKinder(v) || spieltagHeute(v, now) || spieltagMorgen(v, now)) return null;
-  const sp = v.gespielt.find(s => Date.parse(s.d) <= now && !s.abgesagt);
+function nachDemSpiel(v, now, festSp) {
+  if (!istKinder(v) || (!festSp && (spieltagHeute(v, now) || spieltagMorgen(v, now)))) return null;
+  const sp = festSp || v.gespielt.find(s => Date.parse(s.d) <= now && !s.abgesagt);
   if (!sp || now - Date.parse(sp.d) > 7 * 864e5) return null;
   // Reihum (vom Nutzer): jede Woche der nächste Spruch, und jeder Reiter fängt woanders an.
   // Fest je Spiel, damit er nicht bei jedem Neuaufbau wechselt.
@@ -673,6 +678,27 @@ function nachDemSpiel(v, now) {
   const versatz = fest >= 0 ? fest : [...v.team.reiter].reduce((x, c) => x + c.charCodeAt(0), 0);
   return { sp, spruch: SPRUECHE[(nr + versatz) % SPRUECHE.length] };
 }
+// Zwei Spiele direkt hintereinander (Jugend, vom Nutzer 12.12.2026): jedes Spiel hat seinen eigenen Kasten — am Vortag „Morgen“,
+// am Spieltag „Heute“ bis 3 h nach Anpfiff, danach „Letztes Spiel“ (höchstens 7 Tage; weg am Vortag eines späteren Spiels,
+// außer das kommt am selben oder nächsten Tag). Gelten zwei oder mehr gleichzeitig, blättert man oben mit Pfeilen. Im Normalfall
+// (ein Spiel, oder Pause dazwischen) gibt es höchstens einen Eintrag — dann bleibt alles wie vorher (Heute/Morgen/Letztes einzeln).
+function kastenListe(v, now) {
+  if (!v || !istKinder(v)) return [];
+  const heute = tagLux(now), morgen = tagNach(heute), ids = new Set();
+  const alle = [...v.gespielt, ...v.kommend].filter(s => !s.abgesagt && !ids.has(s.id) && ids.add(s.id)).sort((a, b) => a.d.localeCompare(b.d));
+  const out = [];
+  alle.forEach((s, i) => {
+    const tag = tagLux(Date.parse(s.d)), vorbei = (s.gespielt && s.hs != null) || istVorbei(s, now);
+    if (tag === morgen) return out.push({ art: "morgen", sp: s });
+    if (tag === heute && !vorbei) return out.push({ art: "heute", sp: s, begonnen: !zeitOffen(s) && now >= Date.parse(s.d) });
+    if (!vorbei || tag > heute || now - Date.parse(s.d) > 7 * 864e5) return;
+    if (alle.slice(i + 1).some(t => { const tt = tagLux(Date.parse(t.d)); return tageZwischen(tag, tt) > 1 && heute >= tagPlus(tt, -1); })) return;
+    out.push({ art: "letztes", sp: s });
+  });
+  return out;
+}
+// Womit der Blätterer aufgeht: ein Spiel von heute, sonst das von morgen, sonst das zuletzt gespielte.
+const kastenStart = kb => { const h = kb.findIndex(k => k.art === "heute"), m = kb.findIndex(k => k.art === "morgen"); return h >= 0 ? h : m >= 0 ? m : kb.length - 1; };
 // „Letztes Spiel“ oben (vom Nutzer, 30.10.2026, Fassung 30.10. neu r): bis zum Vortag des nächsten Spiels (Seniors: bis zum Spieltag, neu u), höchstens 7 Tage.
 // Seniors 1–3: Ergebnis groß, dazu Klasse und Platz (kein „Sieg/Niederlage“, sieht man am Ergebnis). Jugend: Koeppi und Spruch
 // vorne, Ergebnis klein wie in der Liste (Vereinswunsch), U7/U9/U11 „gespielt“, Bambinis ohne Gegner-Zeile. Das Spiel steht
@@ -685,9 +711,9 @@ function pokalHinweis(sp) {
   if (pokalOffen(sp)) return `<div class="zusatz"><b>Stand nach 90 Minuten.</b> Das Spiel ging in die Verlängerung. Der Endstand wird nachgereicht, sobald die FLF ihn einträgt.</div>`;
   return pokalArt(sp) ? `<div class="zusatz">${pokalArt(sp)}</div>` : "";
 }
-function letztesHtml(v, now, ohneNaechstes = false) {
+function letztesHtml(v, now, ohneNaechstes = false, festSp = null) {
   // Am Vortag weg, dort steht „Morgen Spieltag!“ (seit 8.11.2026 auch bei den Seniors).
-  if (spieltagHeute(v, now) || spieltagMorgen(v, now)) return "";
+  if (!festSp && (spieltagHeute(v, now) || spieltagMorgen(v, now))) return "";
   const datum = sp => esc(wann(sp.d, false).split(" · ")[0]);
   if (v.team.kat === "Seniors") {
     // Das zuletzt gespielte Spiel, auch wenn die FLF noch kein Ergebnis hat (vom Nutzer, 31.10.2026: sonst stand nach dem
@@ -710,7 +736,7 @@ function letztesHtml(v, now, ohneNaechstes = false) {
       <div class="gross">${erg ? `${sp.hs}:${sp.as}` : "–:–"}</div><div class="t${v.ids.has(sp.a.id) ? " wir" : ""}">${beideLogos(sp) ? logoImg(sp.a.id, "lgg") : ""}${umbruch(anzeige(sp.a.n))}</div></div>
       ${erg ? pokalHinweis(sp) : `<div class="zusatz">Ergebnis kommt, sobald die FLF es einträgt.</div>`}${unten ? `<div class="zusatz">${unten}</div>` : ""}${rtlKnopf(sp, "▶ Ganzes Spiel ansehen · RTL")}${MOTTO}</div></section>`;
   }
-  const nach = nachDemSpiel(v, now);
+  const nach = nachDemSpiel(v, now, festSp);
   if (!nach) return "";
   const sp = nach.sp, naechst = v.kommend[0];
   const spiel = sp.bam ? `<div class="zusatz">Mini-Spieltag mit ${esc(sp.bam.mit.map(anzeige).join(", "))}${sp.ort ? `<br>📍 ${esc(sp.ort)}` : ""}</div>`
@@ -1031,7 +1057,7 @@ function aktuellerSpieltag(k, now = Date.now()) {
 
 // Bei jeder Änderung hochzählen: steht unten in der App. Am iPhone läuft nach einem Push oft noch
 // die alte Datei aus dem Zwischenspeicher (wie beim Vokabeltrainer) — erst Fassung prüfen lassen.
-const FASSUNG = "12.12.2026 neu a";
+const FASSUNG = "12.12.2026 neu b";
 const KEY = "fussball_v1";
 // ---- Neue Ansicht: Auswahl oben, Leiste unten (vom Nutzer, 19.11.2026; Bauplan in IDEEN.md) ----
 // Bis zum Start bei allen nur für Geräte mit eigenem Code („pro“) oder Tester-Code („test“); „Alte Ansicht“ unter „Mehr“ schaltet zurück.
@@ -1479,23 +1505,36 @@ function renderInnen() {
   const lv = FUPA_API ? liveAnzeige(mitWorker(liveBasis(L, LIVE_SP), wFrisch(LIVE_SP)), v, now) : null;
   LIVE_POLL = FUPA_API && (!!lv?.laeuft || imLiveFenster(v, now));   // nach Abpfiff (bis zum FLF-Ergebnis) nicht mehr jede Minute
   // Spieltag-Kasten, solange (noch) kein LIVE-Kasten da ist.
-  const heute = !lv && spieltagHeute(v, now);
+  // Mehrere Kästen gleichzeitig (Jugend, zwei Spiele direkt hintereinander): ein Kasten mit Pfeilen statt Heute/Morgen/Letztes.
+  const KB = lv ? [] : kastenListe(v, now), blaettern = KB.length > 1;
+  const heute = !lv && !blaettern && spieltagHeute(v, now);
   const kinder = istKinder(v);
   // Ohne FuPa-Schnittstelle: am Spieltag das FuPa-Widget unter dem Kasten (Seniors 1–3, nicht bei Trainer-Spielen).
   const fw = !FUPA_API && heute && !heute.sp.coach && FUPA_WIDGET[v.team.reiter];
-  if (heute) h += heuteHtml(heute, v.ids, { live: FUPA_API && !heute.sp.coach && (v.team.reiter === LIVE_REITER || !!(D.fupa || {})[heute.sp.id]), widget: !!fw, pill: pillArt,
+  const heuteOpt = (heute, fw) => ({ live: FUPA_API && !heute.sp.coach && (v.team.reiter === LIVE_REITER || !!(D.fupa || {})[heute.sp.id]), widget: !!fw, pill: pillArt,
     ohneLive: "Das Ergebnis erscheint, sobald es eingetragen ist.", koeppi: kinder, motto: true, form: v.team.kat === "Seniors" && !heute.sp.coach && heute.sp.typ !== "FM",
     fupaUrl: (D.fupa || {})[heute.sp.id] ? "https://www.fupa.net/match/" + D.fupa[heute.sp.id]
       : L && L.flfId === heute.sp.id && L.url ? L.url : "https://www.fupa.net/club/fc-koeppchen" });
+  if (heute) h += heuteHtml(heute, v.ids, heuteOpt(heute, fw));
   if (fw) h += fupaWidgetHtml(fw, v.team.reiter, heute.sp.d);
   // Morgen-Kasten für alle Mannschaften (Seniors seit 8.11.2026, vom Nutzer), Koeppi nur bei den Kindern.
-  const morgen = !heute && !lv && spieltagMorgen(v, now);
+  const morgen = !heute && !lv && !blaettern && spieltagMorgen(v, now);
   if (morgen) h += morgenHtml(morgen, v.ids, pillArt, kinder,
     v.team.kat === "Seniors" && !morgen.sp.coach && morgen.sp.typ !== "FM");   // Form auch am Vortag (vom Nutzer, 8.11.2026)
   // „Nächstes Spiel“ mit Countdown über dem „Letzten Spiel“ (vom Nutzer, 20.11.2026, nur neue Ansicht).
-  const nx = NEU && !heute && !lv && !morgen && naechstesSpiel(v, now);
+  const nx = NEU && !heute && !lv && !morgen && !KB.some(k => k.art !== "letztes") && naechstesSpiel(v, now);
   if (nx) h += naechstesHtml(nx, v.ids, pillArt);
-  h += letztesHtml(v, now, !!nx);
+  if (!blaettern) h += letztesHtml(v, now, !!nx);
+  else {
+    // Ein Kasten sichtbar, Pfeile oben drin. Gemerkt je Mannschaft und Lage (welche Spiele in welchem Kasten) — ändert sich die Lage
+    // (Spiel vorbei, neuer Tag), geht er wieder beim Spiel auf, das gerade dran ist.
+    const key = v.team.id + ":" + KB.map(k => k.art + k.sp.id).join(",");
+    const i = Math.min(KB_IDX[key] ?? kastenStart(KB), KB.length - 1), k = KB[i];
+    const box = k.art === "heute" ? heuteHtml(k, v.ids, heuteOpt(k, false))
+      : k.art === "morgen" ? morgenHtml(k, v.ids, pillArt, kinder, false) : letztesHtml(v, now, !!nx, k.sp);
+    const pfeil = (n, z) => `<button data-kb="${esc(key)}" data-kbi="${n}" aria-label="${n < i ? "voriges" : "nächstes"} Spiel"${n < 0 || n >= KB.length ? " disabled" : ""}>${z}</button>`;
+    h += box.replace('<div class="cbody">', `<div class="cbody"><div class="pager">${pfeil(i - 1, "‹")}<span class="pz">Spiel ${i + 1} von ${KB.length}<small>${esc(artText(k.sp) || (k.sp.typ === "CUP" ? "Pokal" : "Meisterschaft"))}</small></span>${pfeil(i + 1, "›")}</div>`);
+  }
   if (lv) h += liveHtml(lv, n => anzeige(n).startsWith("Koeppchen"), "offiziell zählt die FLF");
 
   h += `<section class="card"><div class="chead"><h2>Nächste Spiele</h2></div><div class="cbody">`;
@@ -1913,6 +1952,7 @@ const turnierKlein = sp => { const tp = sp && !sp.abgesagt && D?.turnierplan?.[s
 // LALUX-Spielplan (tools/lalux.mjs, sp.lalux.plan): Knopf „⚽ Unsere 5 Spiele“ klappt unsere Spiele auf, darin „Ganzer
 // Spielplan der Gruppe“ (vom Nutzer, 12.12.2026). Offen gemerkt je Stelle (Liste/Kasten) und Spiel — übersteht die Takte.
 const LX_OFFEN = new Set(), LX_GANZ = new Set();
+const KB_IDX = {};   // Blätterer oben (zwei Spiele direkt hintereinander): gewählter Kasten je Mannschaft und Lage
 const istWir = n => /^FC Koeppchen Wormeldange\b/.test(n);
 function laluxKnopf(sp, wo) {
   const pl = sp && !sp.abgesagt && sp.lalux?.plan;
@@ -2004,6 +2044,7 @@ window.addEventListener("resize", () => { if (!TP) return; clearTimeout(TP_DREH)
 document.addEventListener("visibilitychange", () => { if (TP && !document.hidden) tpLaden(); });
 document.addEventListener("click", e => {
   const k = e.target.closest("[data-tplan]"); if (k) { tpOeffnen(k.dataset.tplan); return; }
+  const kb = e.target.closest("[data-kb]"); if (kb) { KB_IDX[kb.dataset.kb] = +kb.dataset.kbi; render(); return; }
   const lx = e.target.closest("[data-lx],[data-lxp]");
   if (lx) { const id = lx.dataset.lx || lx.dataset.lxp, m = lx.dataset.lx ? LX_OFFEN : LX_GANZ; m.has(id) ? m.delete(id) : m.add(id); render(); return; }
   const b = e.target.closest("#tplanv [data-tp]"); if (!b || !TP) return;
