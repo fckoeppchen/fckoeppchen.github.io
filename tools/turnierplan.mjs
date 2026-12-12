@@ -50,7 +50,16 @@ export function turnierplanBehalten(plan, alt, D, now = Date.now()) {
 }
 
 // Turnierseite → {g: Zahl der Gruppen (0 = keine Gruppen), f: Finalrunde ja/nein}.
+// Seit 12.12.2026 baut meinturnierplan die Seite neu (Adresse /c/<…>/<name>/, nach und nach je Turnier): die Daten stehen dann als
+// JSON in `window.preloadedState` (groups, finalMatches) statt als data-group im HTML. Beide Fassungen werden gelesen.
 export function aufbauAus(html) {
+  const m = String(html).match(/window\.preloadedState\s*=\s*(\{.*\})\s*;?\s*$/m);
+  if (m) {
+    try {
+      const t = Object.values(JSON.parse(m[1]).tournaments || {})[0]?.data;
+      if (t) return { g: t.showGroups === false ? 0 : (t.groups || []).length, f: (t.finalMatches || []).length > 0 };
+    } catch { /* weiter mit der alten Fassung */ }
+  }
   const g = new Set([...String(html).matchAll(/data-group="(\d+)"/g)].map(m => m[1])).size;
   return { g, f: /data-cp-final-match-row/.test(html) };
 }
@@ -67,7 +76,10 @@ export async function aufbauHolen(plan, alt = {}) {
     }
   }
   for (const [k, v] of Object.entries(plan)) {
-    const a = fertig[idAus(v.url)] || (alt[k] && alt[k].url === v.url && "g" in alt[k] ? { g: alt[k].g, f: alt[k].f } : null);
+    const war = alt[k] && alt[k].url === v.url && "g" in alt[k] ? { g: alt[k].g, f: alt[k].f } : null;
+    let a = fertig[idAus(v.url)] || war;
+    // Gruppen verschwinden bei einem Turnier nicht: liest der Abruf plötzlich 0, hat sich eher die Seite geändert → alter Stand.
+    if (a && war && a.g === 0 && war.g >= 2) a = war;
     if (a) Object.assign(v, a);
   }
   return plan;

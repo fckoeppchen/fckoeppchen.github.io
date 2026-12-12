@@ -636,6 +636,10 @@ eigenen Newschannel verteilen, die alte Adresse war zu lang. Neu: GitHub-**Organ
   **Auch im Kasten „Letztes Spiel“** (vom Nutzer, 12.12.2026, Fassung 12.12. neu d): „🏆 Spielplan & Ergebnisse ›“ (ohne „live“) unter dem Spiel. Der
   Abruf behält den Link 8 Tage nach dem Turnier, auch wenn die Suche es nicht mehr findet (`turnierplanBehalten`: altes Trainer-Spiel noch da, nicht
   abgesagt). Test mit Gegenprobe; Browser mit echten Daten (PUP 1 nach dem Blättern, MIN 1, BAM 1).
+  **Neue Turnierseite** (12.12.2026, vom Nutzer gemeldet: „bei Koeppchen Cup fehlt manchmal eine Gruppe“): meinturnierplan stellt die Seiten
+  nach und nach um (`showit.php` leitet auf `/c/<…>/<name>/` um, Daten als JSON in `window.preloadedState`, kein `data-group` mehr) → der
+  Abruf las 0 Gruppen, der Bildschirm zeigte nur eine Seite. `aufbauAus` liest jetzt beide Fassungen (`groups`, `finalMatches`); liest er
+  plötzlich 0, wo vorher ≥ 2 standen, bleibt der alte Stand. Widgets (`display…php?gr=`) unverändert. Test mit Gegenprobe.
   **Nicht gebaut** (vom Nutzer: „lass mal, ist ja nur 1× im Jahr“): Turnier ohne Trainer-Eintrag automatisch als Spiel anlegen. Die Suche auf
   meinturnierplan findet nur Name/Ort, **nicht teilnehmende Mannschaften** (am 11.12. geprüft) — fremde Turniere gingen nur über einen Link im Coach-Formular.
 - **Leiste der Spieltage in „Unsere Woche“** (vom Nutzer, 22.11.2026, Fassung 22.11. neu a; Muster A/B/C gezeigt, gewählt B + Knopf „Woche“ links):

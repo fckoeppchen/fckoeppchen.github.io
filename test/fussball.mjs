@@ -1856,6 +1856,19 @@ gleich(adressenAus([{ id: 1, name: "P", sportComplex: { id: 2 } }, { id: 4, name
   ok(a2.g === 0 && a2.f === false, "Turnierplan: ohne Gruppen/Finale — ist " + JSON.stringify(a2));
   ok(TP.idAus("https://www.meinturnierplan.de/showit.php?id=ab12cd") === "ab12cd", "Turnierplan: Id aus der Adresse");
   {
+    const neuSeite = st => `<script>\n    window.preloadedState = ${JSON.stringify({ lang: "de", tournaments: { 7: { id: "7", data: st } } })};\n</script>`;
+    const n1 = TP.aufbauAus(neuSeite({ showGroups: true, groups: [{ displayId: "A" }, { displayId: "B" }, { displayId: "C" }], finalMatches: [{ gameId: "13" }] }));
+    ok(n1.g === 3 && n1.f === true, "Turnierplan: neue Seite (preloadedState) drei Gruppen + Finale — ist " + JSON.stringify(n1));
+    const n2 = TP.aufbauAus(neuSeite({ showGroups: false, groups: [], finalMatches: [] }));
+    ok(n2.g === 0 && n2.f === false, "Turnierplan: neue Seite ohne Gruppen — ist " + JSON.stringify(n2));
+    const echt = globalThis.fetch;
+    globalThis.fetch = async () => ({ ok: true, text: async () => "<div>ganz neue Seite</div>" });
+    const u = "https://www.meinturnierplan.de/showit.php?id=zz9";
+    const h = await TP.aufbauHolen({ 1: { url: u, t: "x" } }, { 1: { url: u, t: "x", g: 2, f: true } });
+    globalThis.fetch = echt;
+    ok(h[1].g === 2 && h[1].f === true, "Turnierplan: plötzlich 0 Gruppen gelesen → alter Stand bleibt — ist " + JSON.stringify(h[1]));
+  }
+  {
     const sp = (id, d, extra = {}) => ({ id, d, coach: { art: "Hallenturnier" }, ...extra });
     const DD = { klassen: { c: { spiele: [sp(1, "2026-12-12T09:00:00+01:00"), sp(2, "2026-12-01T09:00:00+01:00"), sp(3, "2026-12-12T09:00:00+01:00", { abgesagt: true }), { id: 4, d: "2026-12-12T09:00:00+01:00" }] } } };
     const alt = { 1: { url: "a" }, 2: { url: "b" }, 3: { url: "c" }, 4: { url: "d" }, 5: { url: "e" } };
