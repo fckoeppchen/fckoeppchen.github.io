@@ -667,7 +667,7 @@ async function main() {
   catch (e) { console.error("BAM:", e.message); bam = bamAus(alt); }
   bamDazu(neu, bam);
   // LALUX Indoor Cup aus den FLF-PDFs (tools/lalux.mjs), vom Nutzer 23.11.2026. Fehler → alte Liste.
-  try { const l = await (await import("./lalux.mjs")).laluxHolen(); neu.lalux = l.liste; console.log("LALUX:", l.quellen.join(", "), "–", l.liste.length, "Turniere mit Koeppchen"); }
+  try { const l = await (await import("./lalux.mjs")).laluxHolen(alt.lalux); neu.lalux = l.liste; console.log("LALUX:", l.quellen.join(", "), "–", l.liste.length, "Turniere mit Koeppchen"); }
   catch (e) { console.error("LALUX:", e.message); neu.lalux = alt.lalux || []; }
   (await import("./lalux.mjs")).laluxDazu(neu, neu.lalux);
   // Coach-Spiele vom Worker. Fehler → die vom letzten Mal (stehen ohne Namen in der Datei, `coach`).

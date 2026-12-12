@@ -143,6 +143,18 @@
   .tplanz{text-align:center;margin:10px 0 2px}
   button.tplan{border:0;cursor:pointer;font-family:inherit}
   .tplank{margin-top:6px;padding:4px 11px;border-radius:999px;border:0;background:var(--accentT);color:#fff;font-weight:700;font-size:12.5px;font-family:inherit;cursor:pointer}
+  /* LALUX: unsere Spiele und der ganze Spielplan der Gruppe, aufklappbar (vom Nutzer, 12.12.2026) */
+  .lxz{text-align:center}
+  .lxbox{margin:8px 0 6px;border:1.5px solid var(--accentT);border-radius:10px;overflow:hidden;text-align:left}
+  .lxbox .lxkopf{background:#e6f6f2;padding:7px 10px;font-weight:700;font-size:13.5px;display:flex;justify-content:space-between;gap:8px}
+  .lxbox .lxkopf span:last-child{font-weight:600;color:#555;white-space:nowrap}
+  .lxbox table{width:100%;border-collapse:collapse;font-size:14px}
+  .lxbox td{padding:6px 10px;border-top:1px solid #e3e3e3;vertical-align:top;text-align:left;letter-spacing:normal}
+  .lxbox td.z{width:44px;font-weight:700;color:var(--accentT);white-space:nowrap}
+  .lxbox .lxganz td{font-size:13px;padding:4px 10px}
+  .lxbox tr.wir td{font-weight:700;background:#f3fbf9}
+  .lxbox button.lxp{display:block;width:100%;text-align:left;border:0;border-top:1px solid #e3e3e3;background:#fff;padding:8px 10px;font:inherit;font-size:13.5px;font-weight:700;color:var(--accentT);cursor:pointer}
+  .lxbox .info{padding:6px 10px;font-size:12px;color:#666;border-top:1px solid #e3e3e3}
   /* Turnier-Bildschirm (meinturnierplan-Widgets), über allem, bei Takten nicht neu gebaut */
   #tplanv{position:fixed;inset:0;z-index:80;background:var(--bg);overflow-y:auto;-webkit-overflow-scrolling:touch;padding-bottom:30px}
   body.tpoffen{overflow:hidden}
@@ -939,7 +951,8 @@ function coachName(r) {
 // Schild in Heute-/Morgen-/Countdown-Kasten: Art des Trainer-Spiels, LALUX, Pokal.
 const pillArt = sp => sp.coach ? sp.coach.art : sp.lalux ? "LALUX Indoor" : sp.typ === "CUP" ? "Pokal" : "";
 // LALUX Indoor Cup (tools/lalux.mjs): Runde und die anderen Mannschaften der Gruppe — steht dort, wo beim Trainer-Spiel der Zusatz steht.
-const coachZusatz = sp => sp.lalux ? `${sp.lalux.runde} · mit ${sp.lalux.mit.map(anzeige).join(", ")}` : sp.coach ? [sp.coach.ende ? "bis ca. " + sp.coach.ende : "", sp.coach.bem || ""].filter(Boolean).join(" · ") : "";
+// Mit Spielplan nur „1. Runde · Gruppe K“ — die Gegner stehen dann im Knopf „Unsere Spiele“ (vom Nutzer, 12.12.2026).
+const coachZusatz = sp => sp.lalux ? (sp.lalux.plan ? `${sp.lalux.runde} · Gruppe ${sp.lalux.gruppe}` : `${sp.lalux.runde} · mit ${sp.lalux.mit.map(anzeige).join(", ")}`) : sp.coach ? [sp.coach.ende ? "bis ca. " + sp.coach.ende : "", sp.coach.bem || ""].filter(Boolean).join(" · ") : "";
 // Kleines grünes „COACH“ an jedem Trainer-Spiel (vom Nutzer, 27.10.2026): man sieht sofort, dass es kein FLF-Spiel ist.
 const coachZeichen = sp => sp.coach ? `<span class="coachz">COACH</span>` : "";
 const zeitOffen = sp => new Date(sp.d).toLocaleTimeString("de-DE", { timeZone: "Europe/Luxembourg", hour: "2-digit", minute: "2-digit" }) === "00:00";
@@ -1018,7 +1031,7 @@ function aktuellerSpieltag(k, now = Date.now()) {
 
 // Bei jeder Änderung hochzählen: steht unten in der App. Am iPhone läuft nach einem Push oft noch
 // die alte Datei aus dem Zwischenspeicher (wie beim Vokabeltrainer) — erst Fassung prüfen lassen.
-const FASSUNG = "11.12.2026 neu c";
+const FASSUNG = "12.12.2026 neu a";
 const KEY = "fussball_v1";
 // ---- Neue Ansicht: Auswahl oben, Leiste unten (vom Nutzer, 19.11.2026; Bauplan in IDEEN.md) ----
 // Bis zum Start bei allen nur für Geräte mit eigenem Code („pro“) oder Tester-Code („test“); „Alte Ansicht“ unter „Mehr“ schaltet zurück.
@@ -1493,8 +1506,8 @@ function renderInnen() {
     const pokal = art(sp) ? `<span class="pill">${art(sp)}</span>` : "";
     if (i === 0) {
       h += `<div class="next"><div class="when">${coachZeichen(sp)}${esc(wann(sp))} <span class="muted" style="font-family:Barlow;font-size:14px;letter-spacing:0">${bisDahin(sp.d, now)}</span></div>
-        ${spielZeile(sp, ids, `${sp.ort ? "📍 " + esc(sp.ort) : ""}${pokal}<br>${esc(coachZusatz(sp) || sp.klasse)}${turnierKlein(sp)}`)}</div>`;
-    } else h += spielZeile(sp, ids, `${coachZeichen(sp)}${esc(wann(sp))}${sp.ort ? " · 📍 " + esc(sp.ort) : ""}${pokal}${coachZusatz(sp) ? "<br>" + esc(coachZusatz(sp)) : ""}${turnierKlein(sp)}`);
+        ${spielZeile(sp, ids, `${sp.ort ? "📍 " + esc(sp.ort) : ""}${pokal}<br>${esc(coachZusatz(sp) || sp.klasse)}${turnierKlein(sp)}`)}${laluxKnopf(sp, "l")}</div>`;
+    } else h += spielZeile(sp, ids, `${coachZeichen(sp)}${esc(wann(sp))}${sp.ort ? " · 📍 " + esc(sp.ort) : ""}${pokal}${coachZusatz(sp) ? "<br>" + esc(coachZusatz(sp)) : ""}${turnierKlein(sp)}`) + laluxKnopf(sp, "l");
   });
   if (v.kommend.length > ZEIG)
     h += `<div class="muted" style="text-align:center;font-size:12.5px;margin-top:8px">+ ${v.kommend.length - ZEIG} weitere unter „Alle Spiele der Klasse“</div>`;
@@ -1882,7 +1895,7 @@ function heuteHtml(heute, ids, { live, widget, link, pill, ohneLive, koeppi, mot
     <div class="sc offen">–</div><div class="t${ids.has(sp.a.id) ? " wir" : ""}">${logos && beideLogos(sp) ? logoImg(sp.a.id, "lgg") : ""}${umbruch(anzeige(sp.a.n))}</div></div>
     ${sp.ort ? `<div class="wo">📍 ${esc(sp.ort)}${adresseZeile(sp, ids)}</div>` : ""}${coachZusatz(sp) ? `<div class="wo">${esc(coachZusatz(sp))}</div>` : ""}
     ${form ? formHtml(sp, ids) + (neuAn() ? vergleichHtml(sp, ids) : "") : ""}
-    ${unten ? `<div class="zusatz">${fupaLink(esc(unten), (live || link) && fupaUrl)}</div>` : ""}${rtlKnopf(sp, heute.begonnen ? "🔴 Live-Video · RTL" : "📺 Live-Video ab Anpfiff · RTL")}${turnierKnopf(sp)}${kz}${motto && !koeppi ? MOTTO : ""}
+    ${unten ? `<div class="zusatz">${fupaLink(esc(unten), (live || link) && fupaUrl)}</div>` : ""}${rtlKnopf(sp, heute.begonnen ? "🔴 Live-Video · RTL" : "📺 Live-Video ab Anpfiff · RTL")}${turnierKnopf(sp)}${laluxKnopf(sp, "h")}${kz}${motto && !koeppi ? MOTTO : ""}
     </div></section>`;
 }
 // RTL Live Arena (vom Nutzer, 31.10.2026): Seniors 1 werden bei RTL live gezeigt und bleiben als ganzes Spiel abrufbar. Nur ein Link auf die
@@ -1897,6 +1910,24 @@ const tpId = tp => tp && /^https:\/\/www\.meinturnierplan\.de\//.test(tp.url) &&
 // der große Knopf kommt erst im Morgen-Kasten) — öffnet denselben Turnier-Bildschirm.
 const turnierKlein = sp => { const tp = sp && !sp.abgesagt && D?.turnierplan?.[sp.id];
   return tpId(tp) ? `<br><button class="tplank" data-tplan="${esc(sp.id)}">🏆 Spielplan &amp; Ergebnisse ›</button>` : ""; };
+// LALUX-Spielplan (tools/lalux.mjs, sp.lalux.plan): Knopf „⚽ Unsere 5 Spiele“ klappt unsere Spiele auf, darin „Ganzer
+// Spielplan der Gruppe“ (vom Nutzer, 12.12.2026). Offen gemerkt je Stelle (Liste/Kasten) und Spiel — übersteht die Takte.
+const LX_OFFEN = new Set(), LX_GANZ = new Set();
+const istWir = n => /^FC Koeppchen Wormeldange\b/.test(n);
+function laluxKnopf(sp, wo) {
+  const pl = sp && !sp.abgesagt && sp.lalux?.plan;
+  if (!pl?.spiele?.length) return "";
+  const k = wo + ":" + sp.id, unsere = pl.spiele.filter(([, a, b]) => istWir(a) || istWir(b)), auf = LX_OFFEN.has(k);
+  let h = `<div class="lxz"><button class="tplank" data-lx="${esc(k)}">⚽ Unsere ${unsere.length} Spiele ${auf ? "▴" : "›"}</button></div>`;
+  if (!auf) return h;
+  const ganz = LX_GANZ.has(k);
+  h += `<div class="lxbox"><div class="lxkopf"><span>Unsere Spiele · Gruppe ${esc(sp.lalux.gruppe)}</span>${pl.dauer ? `<span>je ${pl.dauer} Min.</span>` : ""}</div>
+    <table>${unsere.map(([z, a, b]) => `<tr><td class="z">${esc(z)}</td><td>gegen ${esc(anzeige(istWir(a) ? b : a))}</td></tr>`).join("")}</table>
+    <button class="lxp" data-lxp="${esc(k)}">Ganzer Spielplan der Gruppe ${ganz ? "▴" : "▾"}</button>
+    ${ganz ? `<table class="lxganz">${pl.spiele.map(([z, a, b]) => `<tr${istWir(a) || istWir(b) ? ' class="wir"' : ""}><td class="z">${esc(z)}</td><td>${esc(anzeige(a))} – ${esc(anzeige(b))}</td></tr>`).join("")}</table>` : ""}
+    <div class="info">Ergebnisse gibt die FLF erst nach dem Turnier bekannt. Spielplan: FLF.</div></div>`;
+  return h;
+}
 const turnierKnopf = sp => { const tp = sp && !sp.abgesagt && D?.turnierplan?.[sp.id];
   return tpId(tp) ? `<div class="tplanz"><button class="tplan" data-tplan="${esc(sp.id)}">🏆 Spielplan &amp; Ergebnisse live ›</button><div class="tplanq">von meinturnierplan.de</div></div>` : ""; };
 
@@ -1973,6 +2004,8 @@ window.addEventListener("resize", () => { if (!TP) return; clearTimeout(TP_DREH)
 document.addEventListener("visibilitychange", () => { if (TP && !document.hidden) tpLaden(); });
 document.addEventListener("click", e => {
   const k = e.target.closest("[data-tplan]"); if (k) { tpOeffnen(k.dataset.tplan); return; }
+  const lx = e.target.closest("[data-lx],[data-lxp]");
+  if (lx) { const id = lx.dataset.lx || lx.dataset.lxp, m = lx.dataset.lx ? LX_OFFEN : LX_GANZ; m.has(id) ? m.delete(id) : m.add(id); render(); return; }
   const b = e.target.closest("#tplanv [data-tp]"); if (!b || !TP) return;
   const w = b.dataset.tp;
   if (w === "zu") return tpSchliessen();
@@ -2022,7 +2055,7 @@ function naechstesHtml(n, ids, pill) {
     <div class="cd">${n.zaehler ? `<div class="cdz">noch ${n.tage} Tage</div>` : ""}<div class="cdd">${wannText}</div></div>
     <div class="m" style="border:0"><div class="t h${ids.has(sp.h.id) ? " wir" : ""}">${beideLogos(sp) ? logoImg(sp.h.id, "lgg") : ""}${umbruch(anzeige(sp.h.n))}</div>
     <div class="sc offen">–</div><div class="t${ids.has(sp.a.id) ? " wir" : ""}">${beideLogos(sp) ? logoImg(sp.a.id, "lgg") : ""}${umbruch(anzeige(sp.a.n))}</div></div>
-    ${sp.ort ? `<div class="wo">📍 ${esc(sp.ort)}${adresseZeile(sp, ids)}</div>` : ""}${coachZusatz(sp) ? `<div class="wo">${esc(coachZusatz(sp))}</div>` : ""}${turnierKnopf(sp)}
+    ${sp.ort ? `<div class="wo">📍 ${esc(sp.ort)}${adresseZeile(sp, ids)}</div>` : ""}${coachZusatz(sp) ? `<div class="wo">${esc(coachZusatz(sp))}</div>` : ""}${turnierKnopf(sp)}${laluxKnopf(sp, "n")}
     </div></section>`;
 }
 function morgenHtml(m, ids, pill, koeppi = true, form = false, motto = true, logos = true) {
@@ -2035,7 +2068,7 @@ function morgenHtml(m, ids, pill, koeppi = true, form = false, motto = true, log
     <div class="sc offen">–</div><div class="t${ids.has(sp.a.id) ? " wir" : ""}">${logos && beideLogos(sp) ? logoImg(sp.a.id, "lgg") : ""}${umbruch(anzeige(sp.a.n))}</div></div>
     ${sp.ort ? `<div class="wo">📍 ${esc(sp.ort)}${adresseZeile(sp, ids)}</div>` : ""}${coachZusatz(sp) ? `<div class="wo">${esc(coachZusatz(sp))}</div>` : ""}
     ${form ? formHtml(sp, ids) + (neuAn() ? vergleichHtml(sp, ids) : "") : ""}
-    ${turnierKnopf(sp)}${koeppi ? koeppiZeile("trinkflasche", "Trinkflasche nicht vergessen! 😉", "", true) : motto ? MOTTO : ""}
+    ${turnierKnopf(sp)}${laluxKnopf(sp, "m")}${koeppi ? koeppiZeile("trinkflasche", "Trinkflasche nicht vergessen! 😉", "", true) : motto ? MOTTO : ""}
     </div></section>`;
 }
 

@@ -17,7 +17,7 @@ const FUPA_STAND = FUPA.api;
 FUPA.api = true;
 import { turniere, bamDaten, pdfListe, isoLux, zeitAusOrt } from "../tools/bambini.mjs";
 import { bamAus, bamDazu, coachDazu, COACH_ID, gegnerPasst, strasse, adressenAus, gegnerForm, ortName, icsEvents, historieAus } from "../tools/fussball.mjs";
-import { gruppen as laluxGruppen, halleTermin, laluxDazu } from "../tools/lalux.mjs";
+import { gruppen as laluxGruppen, halleTermin, laluxDazu, programmAus, mitPlan } from "../tools/lalux.mjs";
 import { unsereRtlSpiele, rtlZuordnen, rtlFaellig, rtlHolen } from "../tools/rtl.mjs";
 import { ortAus, wetterSpiele, wetterZu, wetterHolen } from "../tools/wetter.mjs";
 import { vereineAus, logosHolen } from "../tools/logos.mjs";
@@ -1340,6 +1340,41 @@ gleich(M.nachSpieltag(D.klassen[19189].spiele).map(([t, s]) => [t, s.length]), [
   coachDazu(D1, [{ id: 5, reiter: "MIN 1+MIN 2", art: "Hallenturnier", datum: "2026-12-13", zeit: "09:00", gegner: "Koeppchen Christmas Youth Cup", heim: true, ort: "Am Ga (Wormeldange, synth.)", abgesagt: false }]);
   ok(!D1.coachDoppelt.includes(5) && eigeneSpiele(D1, D1.teams[0]).some(s => s.coach) && eigeneSpiele(D1, D1.teams[0]).some(s => s.lalux),
      "LALUX: Trainer-Turnier am selben Tag bleibt neben dem LALUX-Turnier stehen");
+  // Spielplan je Gruppe (vom Nutzer, 12.12.2026): eigenes PDF „Poussins - 1er Tour“, Text aus pdftotext -layout.
+  const blatt = (kat, gr, datum, halle, zeilen) => `
+                                     Catégorie                        ${kat}
+                                     Saison                           2026-2027
+                                     Tour                             1er
+                                     Groupe                           ${gr}
+                                     Date                             ${datum} (Dimanche)
+                                     Début du tournoi                 09.00
+                                     Hall                             ${halle}
+                                     Durée des matchs                 12 min.
+                         Programme des matchs
+  Heures                   Team A                                 Team B                  Résultat                 Arbitre
+${zeilen.map(([z, a, b]) => `   ${z}           ${a}                ${b}`).join("\n")}
+            Classement final
+   1.
+FEDERATION LUXEMBOURGEOISE DE FOOTBALL`;
+  const sechs = ["Victoria Rosport", "Union Sportive Hostert", "FC Kopstal ‘33", "Entente Biwer/Berbourg", "Swift Hesperange", "FC Koeppchen Wormeldange"];
+  const plan = [["09.00", sechs[0], sechs[1]], ["09.15", sechs[2], sechs[3]], ["09.30", sechs[4], sechs[5]], ["09.45", sechs[0], sechs[2]], ["10.15", sechs[3], sechs[5]]];
+  const txt = "Kopf\n" + blatt("POUSSINS", "J", "13/12/2026", "Mondorf", plan.map(([z, a, b]) => [z, a.replace(/.*Koeppchen.*/, "Avenir Beggen"), b.replace(/.*Koeppchen.*/, "Avenir Beggen")]))
+    + blatt("POUSSINS", "K", "13/12/2026", "Rosport", plan) + blatt("POUSSINES", "M", "13/12/2026", "Rosport", plan) + blatt("PUPILLES", "L", "13/12/2026", "Consdorf", plan.slice(0, 2));
+  const pr = programmAus(txt);
+  ok(pr.liste.length === 1 && pr.liste[0].kat === "U11" && pr.liste[0].gruppe === "K" && pr.liste[0].runde === 1 && pr.liste[0].datum === "2026-12-13"
+     && pr.liste[0].zeit === "09:00" && pr.liste[0].halle === "Rosport" && pr.liste[0].plan.dauer === 12 && pr.liste[0].teams.length === 6,
+     "LALUX-Spielplan: nur unser Blatt, Kopf richtig gelesen (fremde Gruppe, Mädchen und Blatt ohne uns übergangen)");
+  gleich(pr.liste[0].plan.spiele[2], ["09:30", "Swift Hesperange", "FC Koeppchen Wormeldange"], "LALUX-Spielplan: Spielzeile mit Uhrzeit und beiden Mannschaften");
+  const pr2 = programmAus(blatt("PUPILLES", "L", "13/12/2026", "Consdorf", [["14.15", "Tricolore Gasperich", "FC Koeppchen Wormeldange"], ["14.30", "A", "B"]]));
+  ok(pr2.liste.length === 0 && pr2.fehler.length === 1, "LALUX-Spielplan: zu wenig Spiele → Blatt fällt weg, gemeldet");
+  const ue = [{ kat: "U11", runde: 1, gruppe: "K", datum: "2026-12-13", zeit: "09:00", halle: "Rosport", teams: sechs }, { kat: "U13", runde: 1, gruppe: "K", datum: "2027-01-03", zeit: "14:00", halle: "Rosport", teams: sechs }];
+  const neuRunde = { ...pr.liste[0], runde: 2, gruppe: "C", datum: "2027-01-24" };
+  const mp = mitPlan(ue, [pr.liste[0], neuRunde]);
+  ok(mp.length === 3 && mp[0].plan?.spiele.length === 5 && !mp[1].plan && mp[2].gruppe === "C" && !ue[0].plan,
+     "LALUX-Spielplan: zur Gruppe gelegt, andere ohne; neue Runde nur im Spielplan kommt dazu; Überblick nicht verändert");
+  const D3 = { teams: [{ id: 45395, n: "FC Koeppchen Wormeldange I", kat: "U11", reiter: "POU 1", kurz: "POU", klassen: [] }], klassen: {} };
+  laluxDazu(D3, mp.slice(0, 1));
+  gleich(D3.klassen["lalux-45395"].spiele[0].lalux.plan?.spiele.length, 5, "LALUX-Spielplan: steht am Spiel (sp.lalux.plan)");
 }
 // Coach, Stufe 1 (vom Nutzer, 27.10.2026): Trainer-Spiele vom Worker → Klassen wie BAM.
 {
