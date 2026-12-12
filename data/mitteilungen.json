@@ -2,30 +2,6 @@
  "ereignisse": [
   {
    "reiter": [
-    "POU 1",
-    "POU 2",
-    "Poussins U11"
-   ],
-   "art": "trainer",
-   "spiel": 8,
-   "basis": {
-    "reiter": "POU 1+POU 2",
-    "art": "Hallenturnier",
-    "datum": "2026-12-12",
-    "zeit": "14:00",
-    "gegner": "Koeppchen Christmas Youth Cup",
-    "heim": true,
-    "ort": "Am Ga (Wormeldange, synth.)",
-    "abgesagt": false
-   },
-   "ab": 1796973756360,
-   "bis": 1797080400000,
-   "id": "trainer:8:2026-12-11T07:12:36.360Z",
-   "titel": "POU 1+2 · Geändert",
-   "text": "Jetzt Sa., 12.12. um 14:00 · Hallenturnier: Koeppchen Christmas Youth Cup · 📍 Hall sportif Billek, Dreiborn (vorher 📍 Am Ga (Wormeldange, synth.))"
-  },
-  {
-   "reiter": [
     "PUP 1",
     "PUP 2",
     "Pupilles U9"
@@ -95,19 +71,6 @@
    "text": "15:00 gegen CS Grevenmacher I · 📍 Am Ga (Wormeldange, synth.)",
    "ab": 1797012000000,
    "bis": 1797084000000
-  },
-  {
-   "reiter": [
-    "POU 1",
-    "POU 2",
-    "Poussins U11"
-   ],
-   "id": "heute:8000000008",
-   "art": "heute",
-   "titel": "POU 1+2 · Morgen Spiel",
-   "text": "14:00 · Hallenturnier: Koeppchen Christmas Youth Cup · 📍 Hall sportif Billek, Dreiborn",
-   "ab": 1797012000000,
-   "bis": 1797080400000
   },
   {
    "reiter": [
