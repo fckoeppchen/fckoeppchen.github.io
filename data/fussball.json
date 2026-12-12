@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-12T08:46:53.223Z",
+ "stand": "2026-12-12T08:59:32.477Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -19572,7 +19572,87 @@
        "Entente Biwer/Berbourg",
        "Swift Hesperange"
       ],
-      "mannschaften": "POU"
+      "mannschaften": "POU",
+      "plan": {
+       "dauer": 12,
+       "spiele": [
+        [
+         "09:00",
+         "Victoria Rosport",
+         "Union Sportive Hostert"
+        ],
+        [
+         "09:15",
+         "FC Kopstal ‘33",
+         "Entente Biwer/Berbourg"
+        ],
+        [
+         "09:30",
+         "Swift Hesperange",
+         "FC Koeppchen Wormeldange"
+        ],
+        [
+         "09:45",
+         "Victoria Rosport",
+         "FC Kopstal ‘33"
+        ],
+        [
+         "10:00",
+         "Union Sportive Hostert",
+         "Swift Hesperange"
+        ],
+        [
+         "10:15",
+         "Entente Biwer/Berbourg",
+         "FC Koeppchen Wormeldange"
+        ],
+        [
+         "10:30",
+         "Swift Hesperange",
+         "Victoria Rosport"
+        ],
+        [
+         "10:45",
+         "Union Sportive Hostert",
+         "Entente Biwer/Berbourg"
+        ],
+        [
+         "11:00",
+         "FC Koeppchen Wormeldange",
+         "FC Kopstal ‘33"
+        ],
+        [
+         "11:15",
+         "Entente Biwer/Berbourg",
+         "Victoria Rosport"
+        ],
+        [
+         "11:30",
+         "FC Koeppchen Wormeldange",
+         "Union Sportive Hostert"
+        ],
+        [
+         "11:45",
+         "FC Kopstal ‘33",
+         "Swift Hesperange"
+        ],
+        [
+         "12:00",
+         "Victoria Rosport",
+         "FC Koeppchen Wormeldange"
+        ],
+        [
+         "12:15",
+         "Union Sportive Hostert",
+         "FC Kopstal ‘33"
+        ],
+        [
+         "12:30",
+         "Entente Biwer/Berbourg",
+         "Swift Hesperange"
+        ]
+       ]
+      }
      }
     }
    ],
@@ -19612,7 +19692,87 @@
        "Entente Biwer/Berbourg",
        "Swift Hesperange"
       ],
-      "mannschaften": "POU"
+      "mannschaften": "POU",
+      "plan": {
+       "dauer": 12,
+       "spiele": [
+        [
+         "09:00",
+         "Victoria Rosport",
+         "Union Sportive Hostert"
+        ],
+        [
+         "09:15",
+         "FC Kopstal ‘33",
+         "Entente Biwer/Berbourg"
+        ],
+        [
+         "09:30",
+         "Swift Hesperange",
+         "FC Koeppchen Wormeldange"
+        ],
+        [
+         "09:45",
+         "Victoria Rosport",
+         "FC Kopstal ‘33"
+        ],
+        [
+         "10:00",
+         "Union Sportive Hostert",
+         "Swift Hesperange"
+        ],
+        [
+         "10:15",
+         "Entente Biwer/Berbourg",
+         "FC Koeppchen Wormeldange"
+        ],
+        [
+         "10:30",
+         "Swift Hesperange",
+         "Victoria Rosport"
+        ],
+        [
+         "10:45",
+         "Union Sportive Hostert",
+         "Entente Biwer/Berbourg"
+        ],
+        [
+         "11:00",
+         "FC Koeppchen Wormeldange",
+         "FC Kopstal ‘33"
+        ],
+        [
+         "11:15",
+         "Entente Biwer/Berbourg",
+         "Victoria Rosport"
+        ],
+        [
+         "11:30",
+         "FC Koeppchen Wormeldange",
+         "Union Sportive Hostert"
+        ],
+        [
+         "11:45",
+         "FC Kopstal ‘33",
+         "Swift Hesperange"
+        ],
+        [
+         "12:00",
+         "Victoria Rosport",
+         "FC Koeppchen Wormeldange"
+        ],
+        [
+         "12:15",
+         "Union Sportive Hostert",
+         "FC Kopstal ‘33"
+        ],
+        [
+         "12:30",
+         "Entente Biwer/Berbourg",
+         "Swift Hesperange"
+        ]
+       ]
+      }
      }
     }
    ],
@@ -19652,7 +19812,87 @@
        "Red Star Merl-Belair",
        "Jeunesse Junglinster"
       ],
-      "mannschaften": "PUP"
+      "mannschaften": "PUP",
+      "plan": {
+       "dauer": 12,
+       "spiele": [
+        [
+         "14:00",
+         "US Berdorf-Consdorf 01",
+         "Avenir Beggen"
+        ],
+        [
+         "14:15",
+         "Tricolore Gasperich",
+         "FC Koeppchen Wormeldange"
+        ],
+        [
+         "14:30",
+         "Red Star Merl-Belair",
+         "Jeunesse Junglinster"
+        ],
+        [
+         "14:45",
+         "US Berdorf-Consdorf 01",
+         "Tricolore Gasperich"
+        ],
+        [
+         "15:00",
+         "Avenir Beggen",
+         "Red Star Merl-Belair"
+        ],
+        [
+         "15:15",
+         "FC Koeppchen Wormeldange",
+         "Jeunesse Junglinster"
+        ],
+        [
+         "15:30",
+         "Red Star Merl-Belair",
+         "US Berdorf-Consdorf 01"
+        ],
+        [
+         "15:45",
+         "Avenir Beggen",
+         "FC Koeppchen Wormeldange"
+        ],
+        [
+         "16:00",
+         "Jeunesse Junglinster",
+         "Tricolore Gasperich"
+        ],
+        [
+         "16:15",
+         "FC Koeppchen Wormeldange",
+         "US Berdorf-Consdorf 01"
+        ],
+        [
+         "16:30",
+         "Jeunesse Junglinster",
+         "Avenir Beggen"
+        ],
+        [
+         "16:45",
+         "Tricolore Gasperich",
+         "Red Star Merl-Belair"
+        ],
+        [
+         "17:00",
+         "US Berdorf-Consdorf 01",
+         "Jeunesse Junglinster"
+        ],
+        [
+         "17:15",
+         "Avenir Beggen",
+         "Tricolore Gasperich"
+        ],
+        [
+         "17:30",
+         "FC Koeppchen Wormeldange",
+         "Red Star Merl-Belair"
+        ]
+       ]
+      }
      }
     }
    ],
@@ -19692,7 +19932,87 @@
        "Red Star Merl-Belair",
        "Jeunesse Junglinster"
       ],
-      "mannschaften": "PUP"
+      "mannschaften": "PUP",
+      "plan": {
+       "dauer": 12,
+       "spiele": [
+        [
+         "14:00",
+         "US Berdorf-Consdorf 01",
+         "Avenir Beggen"
+        ],
+        [
+         "14:15",
+         "Tricolore Gasperich",
+         "FC Koeppchen Wormeldange"
+        ],
+        [
+         "14:30",
+         "Red Star Merl-Belair",
+         "Jeunesse Junglinster"
+        ],
+        [
+         "14:45",
+         "US Berdorf-Consdorf 01",
+         "Tricolore Gasperich"
+        ],
+        [
+         "15:00",
+         "Avenir Beggen",
+         "Red Star Merl-Belair"
+        ],
+        [
+         "15:15",
+         "FC Koeppchen Wormeldange",
+         "Jeunesse Junglinster"
+        ],
+        [
+         "15:30",
+         "Red Star Merl-Belair",
+         "US Berdorf-Consdorf 01"
+        ],
+        [
+         "15:45",
+         "Avenir Beggen",
+         "FC Koeppchen Wormeldange"
+        ],
+        [
+         "16:00",
+         "Jeunesse Junglinster",
+         "Tricolore Gasperich"
+        ],
+        [
+         "16:15",
+         "FC Koeppchen Wormeldange",
+         "US Berdorf-Consdorf 01"
+        ],
+        [
+         "16:30",
+         "Jeunesse Junglinster",
+         "Avenir Beggen"
+        ],
+        [
+         "16:45",
+         "Tricolore Gasperich",
+         "Red Star Merl-Belair"
+        ],
+        [
+         "17:00",
+         "US Berdorf-Consdorf 01",
+         "Jeunesse Junglinster"
+        ],
+        [
+         "17:15",
+         "Avenir Beggen",
+         "Tricolore Gasperich"
+        ],
+        [
+         "17:30",
+         "FC Koeppchen Wormeldange",
+         "Red Star Merl-Belair"
+        ]
+       ]
+      }
      }
     }
    ],
@@ -25162,7 +25482,87 @@
     "Entente Biwer/Berbourg",
     "Swift Hesperange",
     "FC Koeppchen Wormeldange"
-   ]
+   ],
+   "plan": {
+    "dauer": 12,
+    "spiele": [
+     [
+      "09:00",
+      "Victoria Rosport",
+      "Union Sportive Hostert"
+     ],
+     [
+      "09:15",
+      "FC Kopstal ‘33",
+      "Entente Biwer/Berbourg"
+     ],
+     [
+      "09:30",
+      "Swift Hesperange",
+      "FC Koeppchen Wormeldange"
+     ],
+     [
+      "09:45",
+      "Victoria Rosport",
+      "FC Kopstal ‘33"
+     ],
+     [
+      "10:00",
+      "Union Sportive Hostert",
+      "Swift Hesperange"
+     ],
+     [
+      "10:15",
+      "Entente Biwer/Berbourg",
+      "FC Koeppchen Wormeldange"
+     ],
+     [
+      "10:30",
+      "Swift Hesperange",
+      "Victoria Rosport"
+     ],
+     [
+      "10:45",
+      "Union Sportive Hostert",
+      "Entente Biwer/Berbourg"
+     ],
+     [
+      "11:00",
+      "FC Koeppchen Wormeldange",
+      "FC Kopstal ‘33"
+     ],
+     [
+      "11:15",
+      "Entente Biwer/Berbourg",
+      "Victoria Rosport"
+     ],
+     [
+      "11:30",
+      "FC Koeppchen Wormeldange",
+      "Union Sportive Hostert"
+     ],
+     [
+      "11:45",
+      "FC Kopstal ‘33",
+      "Swift Hesperange"
+     ],
+     [
+      "12:00",
+      "Victoria Rosport",
+      "FC Koeppchen Wormeldange"
+     ],
+     [
+      "12:15",
+      "Union Sportive Hostert",
+      "FC Kopstal ‘33"
+     ],
+     [
+      "12:30",
+      "Entente Biwer/Berbourg",
+      "Swift Hesperange"
+     ]
+    ]
+   }
   },
   {
    "kat": "U9",
@@ -25178,7 +25578,87 @@
     "FC Koeppchen Wormeldange",
     "Red Star Merl-Belair",
     "Jeunesse Junglinster"
-   ]
+   ],
+   "plan": {
+    "dauer": 12,
+    "spiele": [
+     [
+      "14:00",
+      "US Berdorf-Consdorf 01",
+      "Avenir Beggen"
+     ],
+     [
+      "14:15",
+      "Tricolore Gasperich",
+      "FC Koeppchen Wormeldange"
+     ],
+     [
+      "14:30",
+      "Red Star Merl-Belair",
+      "Jeunesse Junglinster"
+     ],
+     [
+      "14:45",
+      "US Berdorf-Consdorf 01",
+      "Tricolore Gasperich"
+     ],
+     [
+      "15:00",
+      "Avenir Beggen",
+      "Red Star Merl-Belair"
+     ],
+     [
+      "15:15",
+      "FC Koeppchen Wormeldange",
+      "Jeunesse Junglinster"
+     ],
+     [
+      "15:30",
+      "Red Star Merl-Belair",
+      "US Berdorf-Consdorf 01"
+     ],
+     [
+      "15:45",
+      "Avenir Beggen",
+      "FC Koeppchen Wormeldange"
+     ],
+     [
+      "16:00",
+      "Jeunesse Junglinster",
+      "Tricolore Gasperich"
+     ],
+     [
+      "16:15",
+      "FC Koeppchen Wormeldange",
+      "US Berdorf-Consdorf 01"
+     ],
+     [
+      "16:30",
+      "Jeunesse Junglinster",
+      "Avenir Beggen"
+     ],
+     [
+      "16:45",
+      "Tricolore Gasperich",
+      "Red Star Merl-Belair"
+     ],
+     [
+      "17:00",
+      "US Berdorf-Consdorf 01",
+      "Jeunesse Junglinster"
+     ],
+     [
+      "17:15",
+      "Avenir Beggen",
+      "Tricolore Gasperich"
+     ],
+     [
+      "17:30",
+      "FC Koeppchen Wormeldange",
+      "Red Star Merl-Belair"
+     ]
+    ]
+   }
   }
  ],
  "coach": [
