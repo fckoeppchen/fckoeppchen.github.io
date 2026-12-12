@@ -99,6 +99,18 @@
    "text": "09:00 · Hallenturnier: Koeppchen Christmas Youth Cup · 📍 Hall sportif Billek, Dreiborn",
    "ab": 1797098400000,
    "bis": 1797148800000
+  },
+  {
+   "reiter": [
+    "SCO",
+    "Scolaires U15"
+   ],
+   "id": "spieltag:19905:5",
+   "art": "spieltag",
+   "titel": "SCO · Spieltag",
+   "text": "Spieltag 5 komplett: SC Bettembourg II 4:5 Koeppchen · alle Ergebnisse in der App",
+   "ab": 1797103036777,
+   "bis": 1797189436777
   }
  ],
  "live": []
