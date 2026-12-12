@@ -633,6 +633,9 @@ eigenen Newschannel verteilen, die alte Adresse war zu lang. Neu: GitHub-**Organ
   1280 px, ‹ und Zurück-Taste, keine Fehler).
   **Kleiner Knopf in „Nächste Spiele“** (vom Nutzer, Fassung 11.12. neu c, `turnierKlein`, `.tplank`): „🏆 Spielplan & Ergebnisse ›“ unter der Zeile jedes kommenden
   Turniers mit Plan — MIN hatte vor dem Turnier noch ein Ligaspiel, der große Knopf kam erst im Morgen-Kasten. Öffnet denselben Bildschirm.
+  **Auch im Kasten „Letztes Spiel“** (vom Nutzer, 12.12.2026, Fassung 12.12. neu d): „🏆 Spielplan & Ergebnisse ›“ (ohne „live“) unter dem Spiel. Der
+  Abruf behält den Link 8 Tage nach dem Turnier, auch wenn die Suche es nicht mehr findet (`turnierplanBehalten`: altes Trainer-Spiel noch da, nicht
+  abgesagt). Test mit Gegenprobe; Browser mit echten Daten (PUP 1 nach dem Blättern, MIN 1, BAM 1).
   **Nicht gebaut** (vom Nutzer: „lass mal, ist ja nur 1× im Jahr“): Turnier ohne Trainer-Eintrag automatisch als Spiel anlegen. Die Suche auf
   meinturnierplan findet nur Name/Ort, **nicht teilnehmende Mannschaften** (am 11.12. geprüft) — fremde Turniere gingen nur über einen Link im Coach-Formular.
 - **Leiste der Spieltage in „Unsere Woche“** (vom Nutzer, 22.11.2026, Fassung 22.11. neu a; Muster A/B/C gezeigt, gewählt B + Knopf „Woche“ links):

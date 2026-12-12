@@ -1855,6 +1855,14 @@ gleich(adressenAus([{ id: 1, name: "P", sportComplex: { id: 2 } }, { id: 4, name
   const a2 = TP.aufbauAus("<div>ohne Gruppen</div>");
   ok(a2.g === 0 && a2.f === false, "Turnierplan: ohne Gruppen/Finale — ist " + JSON.stringify(a2));
   ok(TP.idAus("https://www.meinturnierplan.de/showit.php?id=ab12cd") === "ab12cd", "Turnierplan: Id aus der Adresse");
+  {
+    const sp = (id, d, extra = {}) => ({ id, d, coach: { art: "Hallenturnier" }, ...extra });
+    const DD = { klassen: { c: { spiele: [sp(1, "2026-12-12T09:00:00+01:00"), sp(2, "2026-12-01T09:00:00+01:00"), sp(3, "2026-12-12T09:00:00+01:00", { abgesagt: true }), { id: 4, d: "2026-12-12T09:00:00+01:00" }] } } };
+    const alt = { 1: { url: "a" }, 2: { url: "b" }, 3: { url: "c" }, 4: { url: "d" }, 5: { url: "e" } };
+    const b = TP.turnierplanBehalten({ 9: { url: "neu" } }, alt, DD, Date.parse("2026-12-13T18:00:00+01:00"));
+    ok(Object.keys(b).sort().join() === "1,9", "Turnierplan: nach dem Turnier bleibt der Link 8 Tage (nicht alt, abgesagt, gelöscht, FLF)");
+    ok(TP.turnierplanBehalten({ 1: { url: "x" } }, alt, DD, Date.parse("2026-12-13T18:00:00+01:00"))[1].url === "x", "Turnierplan: neuer Eintrag geht vor");
+  }
 }
 console.log(fehler ? `${fehler} von ${n} Prüfungen fehlgeschlagen` : `alle ${n} Prüfungen grün`);
 process.exit(fehler ? 1 : 0);

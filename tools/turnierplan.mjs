@@ -35,6 +35,20 @@ export function turnierplanZu(D, turniere, eigeneSpiele) {
   return aus;
 }
 
+// Nach dem Turnier bleibt der Link für den Kasten „Letztes Spiel“ (vom Nutzer, 12.12.2026), auch wenn die Suche das Turnier nicht
+// mehr findet: alte Einträge, deren Trainer-Spiel noch steht (nicht abgesagt) und höchstens 8 Tage her ist, werden übernommen.
+export function turnierplanBehalten(plan, alt, D, now = Date.now()) {
+  const aus = { ...plan }, spiele = new Map();
+  for (const k of Object.values(D.klassen || {})) for (const sp of k.spiele || []) spiele.set(String(sp.id), sp);
+  for (const [id, x] of Object.entries(alt || {})) {
+    const sp = spiele.get(String(id));
+    if (aus[id] || !sp || !sp.coach || sp.abgesagt) continue;
+    const her = now - Date.parse(sp.d);
+    if (her >= 0 && her <= 8 * 864e5) aus[id] = x;
+  }
+  return aus;
+}
+
 // Turnierseite → {g: Zahl der Gruppen (0 = keine Gruppen), f: Finalrunde ja/nein}.
 export function aufbauAus(html) {
   const g = new Set([...String(html).matchAll(/data-group="(\d+)"/g)].map(m => m[1])).size;
