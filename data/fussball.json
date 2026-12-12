@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-12T07:46:47.272Z",
+ "stand": "2026-12-12T08:01:54.804Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -25342,8 +25342,8 @@
   "8000000010": {
    "url": "https://www.meinturnierplan.de/showit.php?id=7dj2jxmt68",
    "t": "Koeppchen Christmas Indoor Cup 2026 - Pupilles",
-   "g": 2,
-   "f": true
+   "g": 0,
+   "f": false
   },
   "8000000007": {
    "url": "https://www.meinturnierplan.de/showit.php?id=labdmc5u89",

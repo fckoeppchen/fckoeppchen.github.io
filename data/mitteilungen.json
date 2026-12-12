@@ -2,30 +2,6 @@
  "ereignisse": [
   {
    "reiter": [
-    "BAM 1",
-    "BAM 2",
-    "Bambinis U7"
-   ],
-   "art": "trainer",
-   "spiel": 7,
-   "basis": {
-    "reiter": "BAM 1+BAM 2",
-    "art": "Hallenturnier",
-    "datum": "2026-12-12",
-    "zeit": "09:00",
-    "gegner": "Koeppchen Christmas Youth Cup",
-    "heim": true,
-    "ort": "Am Ga (Wormeldange, synth.)",
-    "abgesagt": false
-   },
-   "ab": 1796973745586,
-   "bis": 1797062400000,
-   "id": "trainer:7:2026-12-11T07:12:25.586Z",
-   "titel": "BAM 1+2 · Geändert",
-   "text": "Jetzt Sa., 12.12. um 09:00 · Hallenturnier: Koeppchen Christmas Youth Cup · 📍 Hall sportif Billek, Dreiborn (vorher 📍 Am Ga (Wormeldange, synth.))"
-  },
-  {
-   "reiter": [
     "POU 1",
     "POU 2",
     "Poussins U11"
@@ -119,19 +95,6 @@
    "text": "15:00 gegen CS Grevenmacher I · 📍 Am Ga (Wormeldange, synth.)",
    "ab": 1797012000000,
    "bis": 1797084000000
-  },
-  {
-   "reiter": [
-    "BAM 1",
-    "BAM 2",
-    "Bambinis U7"
-   ],
-   "id": "heute:8000000007",
-   "art": "heute",
-   "titel": "BAM 1+2 · Morgen Spiel",
-   "text": "09:00 · Hallenturnier: Koeppchen Christmas Youth Cup · 📍 Hall sportif Billek, Dreiborn",
-   "ab": 1797012000000,
-   "bis": 1797062400000
   },
   {
    "reiter": [
