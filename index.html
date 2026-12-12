@@ -1057,7 +1057,7 @@ function aktuellerSpieltag(k, now = Date.now()) {
 
 // Bei jeder Änderung hochzählen: steht unten in der App. Am iPhone läuft nach einem Push oft noch
 // die alte Datei aus dem Zwischenspeicher (wie beim Vokabeltrainer) — erst Fassung prüfen lassen.
-const FASSUNG = "12.12.2026 neu b";
+const FASSUNG = "12.12.2026 neu c";
 const KEY = "fussball_v1";
 // ---- Neue Ansicht: Auswahl oben, Leiste unten (vom Nutzer, 19.11.2026; Bauplan in IDEEN.md) ----
 // Bis zum Start bei allen nur für Geräte mit eigenem Code („pro“) oder Tester-Code („test“); „Alte Ansicht“ unter „Mehr“ schaltet zurück.
@@ -1655,7 +1655,7 @@ document.addEventListener("click", e => {
   if (k) {
     const kn = k.dataset.knopf;
     if (kn === "mehr") { SHEET = "mehr"; render(); return; }
-    MITT_OFFEN = false; COACH_OFFEN = false; DS_OFFEN = false;
+    MITT_OFFEN = false; COACH_OFFEN = false; DS_OFFEN = false; lxZu();
     const vorher = ST.team;
     if (kn === "woche") { ST.team = "woche"; WOCHE_TAG = null; }
     else { ST.knopf = kn; if (typeof ST.team !== "number") ST.team = ST.mann ?? aufteilen(D).tabs[0]?.id; }
@@ -1717,6 +1717,9 @@ function fupaZuklappen() {
 // Dieselben 5 Minuten setzen in „Unsere Woche“ die Leiste zurück auf „Woche“ (vom Nutzer, 22.11.2026).
 function nachRuhe() {
   fupaZuklappen();
+  // LALUX-Kästen zu, Pfeile oben wieder auf das Spiel, das dran ist (vom Nutzer, 12.12.2026).
+  const kbWar = Object.keys(KB_IDX).length > 0; for (const k in KB_IDX) delete KB_IDX[k];
+  if ((lxZu() || kbWar) && !WOCHE_TAG && typeof ST.team === "number") render();
   const st = document.querySelector(".kstrip"), links = st && st.scrollLeft > 0;
   if (st) st.scrollLeft = 0;   // Leiste wieder ganz links, „Woche“ sichtbar (vom Nutzer, 22.11.2026)
   if (WOCHE_TAG) { WOCHE_TAG = null; if (ST.team === "woche") { render(); window.scrollTo(0, 0); } }
@@ -1953,6 +1956,9 @@ const turnierKlein = sp => { const tp = sp && !sp.abgesagt && D?.turnierplan?.[s
 // Spielplan der Gruppe“ (vom Nutzer, 12.12.2026). Offen gemerkt je Stelle (Liste/Kasten) und Spiel — übersteht die Takte.
 const LX_OFFEN = new Set(), LX_GANZ = new Set();
 const KB_IDX = {};   // Blätterer oben (zwei Spiele direkt hintereinander): gewählter Kasten je Mannschaft und Lage
+// LALUX-Kästen zu wie alles andere (vom Nutzer, 12.12.2026): beim Wechsel von Mannschaft/Knopf und nach 5 min Ruhe (nachRuhe).
+// Gibt zurück, ob etwas offen war.
+function lxZu() { const war = LX_OFFEN.size + LX_GANZ.size > 0; LX_OFFEN.clear(); LX_GANZ.clear(); return war; }
 const istWir = n => /^FC Koeppchen Wormeldange\b/.test(n);
 function laluxKnopf(sp, wo) {
   const pl = sp && !sp.abgesagt && sp.lalux?.plan;
@@ -2370,7 +2376,7 @@ async function aktualisieren() {
 
 document.addEventListener("click", e => {
   const z = e.target.closest("[data-gehe]");
-  if (z) { MITT_OFFEN = false; COACH_OFFEN = false; DS_OFFEN = false; ST.team = +z.dataset.gehe; ST.knopf = "spiele"; persist(); render(); window.scrollTo(0, 0); angesehen(); return; }
+  if (z) { MITT_OFFEN = false; COACH_OFFEN = false; DS_OFFEN = false; lxZu(); ST.team = +z.dataset.gehe; ST.knopf = "spiele"; persist(); render(); window.scrollTo(0, 0); angesehen(); return; }
   const b = e.target.closest("button");
   if (!b) return;
   if (b.dataset.fupa) {
@@ -2379,7 +2385,7 @@ document.addEventListener("click", e => {
     return;
   }
   if (b.dataset.t) {
-    MITT_OFFEN = false; COACH_OFFEN = false; DS_OFFEN = false; ST.team = /^\d+$/.test(b.dataset.t) ? +b.dataset.t : b.dataset.t; persist(); render(); window.scrollTo(0, 0); angesehen();
+    MITT_OFFEN = false; COACH_OFFEN = false; DS_OFFEN = false; lxZu(); ST.team = /^\d+$/.test(b.dataset.t) ? +b.dataset.t : b.dataset.t; persist(); render(); window.scrollTo(0, 0); angesehen();
     // Live-Reiter gewählt: Worker sofort fragen, nicht erst beim nächsten 20-s-Takt.
     if (LIVE_SP) holenWorker().then(w => { if (w) { W = w; render(); } });
   }

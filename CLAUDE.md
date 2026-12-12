@@ -608,6 +608,9 @@ eigenen Newschannel verteilen, die alte Adresse war zu lang. Neu: GitHub-**Organ
   darüber, wenn nur Letztes-Kästen blättern (vom Nutzer: zwei Kästen übereinander wie bisher). Normalfall (ein Spiel, Sa + Mi) unverändert — der Test
   prüft Wochenrhythmus und Sa/Mi Stunde für Stunde (nie mehr als ein Kasten), Sa+So, selber Tag, abgesagt, Seniors; Gegenproben. Browser mit gestellter
   Uhr (Sa-Turnier + So-LALUX, danach Spiel am Sa) und echten Daten vom 12.12. (MIN 1 Sa Liga + So Turnier, POU/PUP So zwei Turniere), keine Fehler.
+  **Neu c** (vom Nutzer): LALUX-Kästen („Unsere 5 Spiele“, „Ganzer Spielplan“) gehen zu wie alles andere — beim Wechsel von Mannschaft oder Knopf
+  unten (`lxZu`) und nach 5 min Ruhe/Hintergrund (`nachRuhe`); dort springen auch die Pfeile oben wieder aufs Spiel, das dran ist (`KB_IDX` leer).
+  Browser mit laufender Uhr: nach 1 min noch offen, Liga → Spiele zu, nach 5 min 20 s zu und Pfeile zurück.
 - **Turnierplan-Knopf (meinturnierplan.de)** (vom Nutzer, 11.12.2026, Fassung 11.12. neu a; Muster A/B/C gezeigt, gewählt A — B, die eingebettete Ansicht, „blöd in der Ansicht“, auch als eigener Bildschirm verworfen):
   der Verein plant eigene Turniere (Koeppchen Christmas Indoor Cup) auf meinturnierplan.de. `tools/turnierplan.mjs`: bei jedem Abruf die öffentliche Suche
   `/suche/koeppchen` (`turniereAus`: Titel, Tag(e), Altersklasse aus dem Wort im Titel Bambini/Pupille/Poussin/Minime/Scolaire), `turnierplanZu` ordnet
