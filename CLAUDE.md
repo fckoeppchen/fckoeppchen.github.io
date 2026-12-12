@@ -589,6 +589,8 @@ eigenen Newschannel verteilen, die alte Adresse war zu lang. Neu: GitHub-**Organ
   darunter „1. Runde · mit …“ (`coachZusatz`). Kalender (Gruppen-Kalender einmal) „⚽ Koeppchen MIN · LALUX Indoor in Rosport“, 3 Stunden,
   Gruppe und Gegner in der Beschreibung. Mitteilung „MIN · Morgen Spiel“ („14:00 · LALUX Indoor Cup in Rosport (1. Runde, Gruppe K)“),
   kein „Neues Spiel“. Trainer-Turnier am selben Tag bleibt neben dem LALUX-Turnier stehen (vom Nutzer, 1.12.2026: der Verein teilt
+  die Mannschaft auf; vorher „nur das der FLF“, und `gegnerPasst` hielt „Christmas Youth Cup“/„LALUX Indoor Cup“ wegen „Cup“ für gleich) — LALUX ist aus `coachDoppelt` ganz raus. Koeppi, Morgen-/Heute-Kasten,
+  Woche, „Letztes Spiel“ ohne Sonderweg. Tests (548) mit Gegenproben; Browser mit gestellter Uhr (MIN 1, POU Vortag, PUP Spieltag, Woche, danach).
   **Spielplan je Gruppe** (vom Nutzer, 12.12.2026, Fassung 12.12. neu a): die FLF stellt je Runde eigene PDFs auf dieselbe Seite („Poussins - 1er Tour.pdf“,
   „Pupilles - 1er Tour.pdf“; je Gruppe ein Blatt mit Catégorie/Tour/Groupe/Date/Début/Hall/Durée und „Programme des matchs“). Der Abruf liest **alle**
   übrigen PDFs der Seite (außer Kalender, Anmeldungen, Reglement), erkannt am Inhalt (`programmAus`, `pdftotext -layout`, Spalten mit ≥ 2 Leerzeichen),
@@ -598,8 +600,6 @@ eigenen Newschannel verteilen, die alte Adresse war zu lang. Neu: GitHub-**Organ
   **App:** Zeile mit Plan nur „1. Runde · Gruppe K“ (ohne „mit …“, vom Nutzer), darunter Knopf „⚽ Unsere 5 Spiele ›“ (`laluxKnopf`, in Nächste Spiele,
   Nächstes Spiel, Morgen, Heute) → Kasten mit unseren Spielen (Uhrzeit, Gegner, „je 12 Min.“) und darin „Ganzer Spielplan der Gruppe ▾“ (unsere fett).
   Offen gemerkt je Stelle und Spiel (`LX_OFFEN`, `LX_GANZ`), übersteht die Takte. Tests (559) mit Gegenprobe; Browser mit echten PDFs (POU, PUP, MIN ohne Plan).
-  die Mannschaft auf; vorher „nur das der FLF“, und `gegnerPasst` hielt „Christmas Youth Cup“/„LALUX Indoor Cup“ wegen „Cup“ für gleich) — LALUX ist aus `coachDoppelt` ganz raus. Koeppi, Morgen-/Heute-Kasten,
-  Woche, „Letztes Spiel“ ohne Sonderweg. Tests (548) mit Gegenproben; Browser mit gestellter Uhr (MIN 1, POU Vortag, PUP Spieltag, Woche, danach).
 - **Turnierplan-Knopf (meinturnierplan.de)** (vom Nutzer, 11.12.2026, Fassung 11.12. neu a; Muster A/B/C gezeigt, gewählt A — B, die eingebettete Ansicht, „blöd in der Ansicht“, auch als eigener Bildschirm verworfen):
   der Verein plant eigene Turniere (Koeppchen Christmas Indoor Cup) auf meinturnierplan.de. `tools/turnierplan.mjs`: bei jedem Abruf die öffentliche Suche
   `/suche/koeppchen` (`turniereAus`: Titel, Tag(e), Altersklasse aus dem Wort im Titel Bambini/Pupille/Poussin/Minime/Scolaire), `turnierplanZu` ordnet
