@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-12T20:17:09.869Z",
+ "stand": "2026-12-12T22:15:46.745Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -18815,27 +18815,27 @@
     },
     {
      "pl": 5,
-     "id": 45396,
-     "n": "FC Koeppchen Wormeldange",
-     "sp": 4,
-     "s": 0,
-     "u": 2,
-     "nl": 2,
-     "t": 7,
-     "g": 9,
-     "pkt": 2
+     "id": 46192,
+     "n": "CS Grevenmacher I",
+     "sp": 5,
+     "s": 1,
+     "u": 0,
+     "nl": 4,
+     "t": 9,
+     "g": 24,
+     "pkt": 3
     },
     {
      "pl": 6,
-     "id": 46192,
-     "n": "CS Grevenmacher I",
-     "sp": 4,
+     "id": 45396,
+     "n": "FC Koeppchen Wormeldange",
+     "sp": 5,
      "s": 0,
-     "u": 0,
-     "nl": 4,
-     "t": 2,
-     "g": 21,
-     "pkt": 0
+     "u": 2,
+     "nl": 3,
+     "t": 10,
+     "g": 16,
+     "pkt": 2
     }
    ],
    "spiele": [
