@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-12T22:15:46.745Z",
+ "stand": "2026-12-13T06:01:57.638Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -28122,20 +28122,7 @@
   "Terrain 2 (Lintgen, synth.)": "Rue de la Gare, L-7448 Lintgen",
   "Terrain Op Birkelt (Larochette, synth.)": "Plateau Birkelt, L-7620 Larochette"
  },
- "wetter": {
-  "6320052": {
-   "c": 3,
-   "t": 2,
-   "r": 0,
-   "w": 10
-  },
-  "6345052": {
-   "c": 3,
-   "t": 3,
-   "r": 0,
-   "w": 10
-  }
- },
+ "wetter": {},
  "wetterOrte": {
   "LU-5499 Dreiborn": [
    49.617,
