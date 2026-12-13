@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-13T12:32:18.023Z",
+ "stand": "2026-12-13T16:31:53.417Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -25778,13 +25778,6 @@
  "coachDoppelt": [],
  "turniere": [
   {
-   "id": "ypqdkyfrrb",
-   "t": "Koeppchen Christmas Indoor Cup 2026 - Minimes",
-   "von": "2026-12-13",
-   "bis": "2026-12-13",
-   "kat": "U13"
-  },
-  {
    "id": "labdmc5u89",
    "t": "Koeppchen Christmas Indoor Cup 2026 - Bambinis",
    "von": "2026-12-12",
@@ -25804,6 +25797,13 @@
    "von": "2026-12-13",
    "bis": "2026-12-13",
    "kat": "U9"
+  },
+  {
+   "id": "ypqdkyfrrb",
+   "t": "Koeppchen Christmas Indoor Cup 2026 - Minimes",
+   "von": "2026-12-13",
+   "bis": "2026-12-13",
+   "kat": "U13"
   }
  ],
  "turnierplan": {
