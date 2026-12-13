@@ -6,54 +6,6 @@
     "PUP 2",
     "Pupilles U9"
    ],
-   "art": "trainer",
-   "spiel": 10,
-   "basis": {
-    "reiter": "PUP 1+PUP 2",
-    "art": "Hallenturnier",
-    "datum": "2026-12-13",
-    "zeit": "09:00",
-    "gegner": "Koeppchen Christmas Youth Cup",
-    "heim": true,
-    "ort": "Am Ga (Wormeldange, synth.)",
-    "abgesagt": false
-   },
-   "ab": 1796973762850,
-   "bis": 1797146562850,
-   "id": "trainer:10:2026-12-11T07:12:42.850Z",
-   "titel": "PUP 1+2 · Geändert",
-   "text": "Jetzt So., 13.12. um 09:00 · Hallenturnier: Koeppchen Christmas Youth Cup · 📍 Hall sportif Billek, Dreiborn (vorher 📍 Am Ga (Wormeldange, synth.))"
-  },
-  {
-   "reiter": [
-    "MIN 1",
-    "MIN 2",
-    "Minimes U13"
-   ],
-   "art": "trainer",
-   "spiel": 9,
-   "basis": {
-    "reiter": "MIN 1+MIN 2",
-    "art": "Hallenturnier",
-    "datum": "2026-12-13",
-    "zeit": "14:30",
-    "gegner": "Koeppchen Christmas Youth Cup",
-    "heim": true,
-    "ort": "Am Ga (Wormeldange, synth.)",
-    "abgesagt": false
-   },
-   "ab": 1796973769675,
-   "bis": 1797146569675,
-   "id": "trainer:9:2026-12-11T07:12:49.675Z",
-   "titel": "MIN 1+2 · Geändert",
-   "text": "Jetzt So., 13.12. um 14:30 · Hallenturnier: Koeppchen Christmas Youth Cup · 📍 Hall sportif Billek, Dreiborn (vorher 📍 Am Ga (Wormeldange, synth.))"
-  },
-  {
-   "reiter": [
-    "PUP 1",
-    "PUP 2",
-    "Pupilles U9"
-   ],
    "id": "heute:72026121309",
    "art": "heute",
    "titel": "PUP · Morgen Spiel",
