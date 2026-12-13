@@ -15,19 +15,6 @@
   },
   {
    "reiter": [
-    "POU 1",
-    "POU 2",
-    "Poussins U11"
-   ],
-   "id": "heute:72026121311",
-   "art": "heute",
-   "titel": "POU · Morgen Spiel",
-   "text": "09:00 · LALUX Indoor Cup in Rosport (1. Runde, Gruppe K)",
-   "ab": 1797098400000,
-   "bis": 1797148800000
-  },
-  {
-   "reiter": [
     "MIN 1",
     "MIN 2",
     "Minimes U13"
@@ -38,19 +25,6 @@
    "text": "14:30 · Hallenturnier: Koeppchen Christmas Youth Cup · 📍 Hall sportif Billek, Dreiborn",
    "ab": 1797098400000,
    "bis": 1797168600000
-  },
-  {
-   "reiter": [
-    "PUP 1",
-    "PUP 2",
-    "Pupilles U9"
-   ],
-   "id": "heute:8000000010",
-   "art": "heute",
-   "titel": "PUP 1+2 · Morgen Spiel",
-   "text": "09:00 · Hallenturnier: Koeppchen Christmas Youth Cup · 📍 Hall sportif Billek, Dreiborn",
-   "ab": 1797098400000,
-   "bis": 1797148800000
   },
   {
    "reiter": [
