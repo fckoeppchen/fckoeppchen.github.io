@@ -2,19 +2,6 @@
  "ereignisse": [
   {
    "reiter": [
-    "MIN 1",
-    "MIN 2",
-    "Minimes U13"
-   ],
-   "id": "heute:8000000009",
-   "art": "heute",
-   "titel": "MIN 1+2 · Morgen Spiel",
-   "text": "14:30 · Hallenturnier: Koeppchen Christmas Youth Cup · 📍 Hall sportif Billek, Dreiborn",
-   "ab": 1797098400000,
-   "bis": 1797168600000
-  },
-  {
-   "reiter": [
     "SCO",
     "Scolaires U15"
    ],
