@@ -2,18 +2,6 @@
  "ereignisse": [
   {
    "reiter": [
-    "SCO",
-    "Scolaires U15"
-   ],
-   "id": "spieltag:19905:5",
-   "art": "spieltag",
-   "titel": "SCO · Spieltag",
-   "text": "Spieltag 5 komplett: SC Bettembourg II 4:5 Koeppchen · alle Ergebnisse in der App",
-   "ab": 1797103036777,
-   "bis": 1797189436777
-  },
-  {
-   "reiter": [
     "MIN 1",
     "Minimes U13"
    ],
