@@ -1,4 +1,21 @@
 {
- "ereignisse": [],
+ "ereignisse": [
+  {
+   "reiter": [
+    "Seniors 2"
+   ],
+   "id": "tabelle:18918:45403:10:11:9:2026-12-15",
+   "art": "tabelle",
+   "titel": "Seniors 2 · Tabelle",
+   "text": "Koeppchen I jetzt 9. Platz (vorher 10.) · 11 Punkte aus 10 Spielen",
+   "basis": {
+    "pl": 10,
+    "pkt": 11,
+    "sp": 10
+   },
+   "ab": 1797314400000,
+   "bis": 1797400800000
+  }
+ ],
  "live": []
 }
