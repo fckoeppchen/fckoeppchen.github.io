@@ -1,22 +1,4 @@
 {
- "ereignisse": [
-  {
-   "reiter": [
-    "MIN 1",
-    "Minimes U13"
-   ],
-   "id": "tabelle:19961:45396:5:2:6:2026-12-13",
-   "art": "tabelle",
-   "titel": "MIN 1 · Tabelle",
-   "text": "Koeppchen jetzt 6. Platz (vorher 5.) · 2 Punkte aus 5 Spielen",
-   "basis": {
-    "pl": 5,
-    "pkt": 2,
-    "sp": 4
-   },
-   "ab": 1797141600000,
-   "bis": 1797228000000
-  }
- ],
+ "ereignisse": [],
  "live": []
 }
