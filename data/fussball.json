@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-15T06:02:21.511Z",
+ "stand": "2026-12-15T14:42:47.753Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -8556,9 +8556,9 @@
       "id": 45404,
       "n": "FC Koeppchen Wormeldange II"
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 3,
+     "as": 2,
+     "gespielt": true,
      "forfait": false,
      "ort": "Terrain 2 (Biwer)"
     },
