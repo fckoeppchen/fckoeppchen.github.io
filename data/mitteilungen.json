@@ -15,6 +15,22 @@
    },
    "ab": 1797314400000,
    "bis": 1797400800000
+  },
+  {
+   "reiter": [
+    "Seniors 3"
+   ],
+   "id": "tabelle:18936:45404:9:13:6:2026-12-15",
+   "art": "tabelle",
+   "titel": "Seniors 3 · Tabelle",
+   "text": "Koeppchen II jetzt 6. Platz · 13 Punkte aus 9 Spielen",
+   "basis": {
+    "pl": 6,
+    "pkt": 13,
+    "sp": 8
+   },
+   "ab": 1797351323863,
+   "bis": 1797437723863
   }
  ],
  "live": []
