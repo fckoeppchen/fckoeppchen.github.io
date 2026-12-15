@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-14T22:32:17.333Z",
+ "stand": "2026-12-15T06:02:21.511Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -6035,9 +6035,9 @@
       "id": 44750,
       "n": "Victoria Rosport"
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 5,
+     "as": 1,
+     "gespielt": true,
      "forfait": false,
      "ort": "Terrain 2 (Lorentzweiler, synth.)"
     },
@@ -25839,7 +25839,6 @@
   ],
   "pokal": 487,
   "spiele": {
-   "1002127": 13940,
    "1002137": 13944,
    "1002146": 13955,
    "1002154": 13964
