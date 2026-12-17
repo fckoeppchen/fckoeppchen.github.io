@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-15T16:15:00.855Z",
+ "stand": "2026-12-17T21:17:22.686Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -5718,42 +5718,6 @@
      "ort": "Stade Aloyse Meyer (Dudelange, synth.)"
     },
     {
-     "id": 1011084,
-     "d": "2026-11-23T00:00:01+01:00",
-     "tag": 8,
-     "h": {
-      "id": 45624,
-      "n": "FC Differdange 03"
-     },
-     "a": {
-      "id": 44588,
-      "n": "F91 Dudelange"
-     },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
-     "forfait": false,
-     "ort": "Stade Thillenberg 1 (Differdange)"
-    },
-    {
-     "id": 1011081,
-     "d": "2026-11-23T00:00:01+01:00",
-     "tag": 8,
-     "h": {
-      "id": 44553,
-      "n": "Union Titus Pétange I"
-     },
-     "a": {
-      "id": 45230,
-      "n": "U.N. Käerjeng 97 I"
-     },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
-     "forfait": false,
-     "ort": "Terrain 2 (Pétange, synth.)"
-    },
-    {
      "id": 1011083,
      "d": "2026-11-23T20:00:00+01:00",
      "tag": 8,
@@ -6040,6 +6004,42 @@
      "gespielt": true,
      "forfait": false,
      "ort": "Terrain 2 (Lorentzweiler, synth.)"
+    },
+    {
+     "id": 1011081,
+     "d": "2027-02-08T20:00:00+01:00",
+     "tag": 8,
+     "h": {
+      "id": 44553,
+      "n": "Union Titus Pétange I"
+     },
+     "a": {
+      "id": 45230,
+      "n": "U.N. Käerjeng 97 I"
+     },
+     "hs": null,
+     "as": null,
+     "gespielt": false,
+     "forfait": false,
+     "ort": "Terrain 2 (Pétange, synth.)"
+    },
+    {
+     "id": 1011084,
+     "d": "2027-02-15T20:00:00+01:00",
+     "tag": 8,
+     "h": {
+      "id": 45624,
+      "n": "FC Differdange 03"
+     },
+     "a": {
+      "id": 44588,
+      "n": "F91 Dudelange"
+     },
+     "hs": null,
+     "as": null,
+     "gespielt": false,
+     "forfait": false,
+     "ort": "Stade Thillenberg 1 (Differdange)"
     },
     {
      "id": 1011112,
