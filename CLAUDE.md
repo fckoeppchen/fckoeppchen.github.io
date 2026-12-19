@@ -648,6 +648,10 @@ eigenen Newschannel verteilen, die alte Adresse war zu lang. Neu: GitHub-**Organ
   Antippen (`data-wtag`, `WOCHE_TAG`) zeigt nur diesen Tag, auch aus späteren Wochen (`wocheHtml(…, leiste)`), ohne „Nächste Events“. Zurück auf „Woche“
   beim Tippen auf „Woche“ (links oder unten) und beim Verlassen von „Unsere Woche“. Wischstand bleibt über die Takte, der gewählte Tag rutscht ins Bild
   (`WOCHE_ZEIGEN`). **Neu b** (vom Nutzer): nach 5 min ohne Tippen/Scrollen oder ≥ 5 min im Hintergrund zurück auf „Woche“ und Leiste ganz nach links (`nachRuhe`, neu c; gleicher Takt wie das Zuklappen der FuPa-Widgets). Nur neue Ansicht. Browser mit gestellter Uhr (Mo 23.11.: Woche, Sa, Takt, zurück, 5.12., Event-Tag 4.12., Spiele → Woche), keine Fehler.
+- **FLF kurz weg → geduldiger** (vom Nutzer, 19.12.2026, nach zwei Mails „Fussball-Daten: All jobs have failed“): seit 20.11. zwölf rote
+  Läufe, alle `ConnectTimeoutError` zu extranet.flf.lu, der nächste Lauf ging jedes Mal. `gq` in `tools/fussball.mjs` versucht es jetzt bis zu
+  5-mal (`GQ_VERSUCHE`) mit 15/30/45/60 s Pause (`GQ_PAUSE`, zusammen ~2½ min, mit Zeile „FLF nicht erreichbar … Versuch n von 5“ im Log),
+  vorher 3-mal mit 5/10 s. Länger weg → Lauf rot, Mail kommt weiter. Geprüft mit nachgebautem Ausfall (2 Fehlversuche, dann weiter).
 - **Push mit Dringlichkeit „high“** (vom Nutzer, 2.11.2026): die nachts aufgehobenen Tabellen-Mitteilungen (So/Mo 7:00) gingen „an 4 von 4“,
   aber „angekommen auf 3“ — beim Nutzer nie angezeigt, auch nicht in der Mitteilungszentrale; alle sofort verschickten kamen an. Vermutung (nicht
   bewiesen): iOS verschiebt „normal“ im Stromsparschlaf und verwirft es bei Web-Apps. `DRINGLICHKEIT = "high"` in `pushSenden` (Apple empfiehlt es
