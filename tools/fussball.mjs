@@ -46,12 +46,13 @@ const Q_RANKING = `query($c: MatchCriteria){ rankings(criteria:$c){
   ranking{ rank teamId totalPlays totalWins totalDraws totalLosses totalOwnGoals totalAgainstGoals totalPoints } team{ id name } } }`;
 
 const pause = ms => new Promise(r => setTimeout(r, ms));
-const GQ_VERSUCHE = 5, GQ_PAUSE = 15000;
+const GQ_VERSUCHE = 3, GQ_PAUSE = 15000;
 
 async function gq(query, variables = {}) {
-  // Die FLF ist ab und zu kurz nicht erreichbar (Verbindung kappt oder antwortet nicht, seit 20.11.2026 zwölfmal).
-  // Darum bis zu 5 Versuche mit wachsender Pause (15, 30, 45, 60 s, zusammen ~2½ min); erst danach schlägt der Lauf fehl
-  // (vom Nutzer, 19.12.2026: kurze Aussetzer ohne Mail, längere Ausfälle weiter mit Mail).
+  // Die FLF ist ab und zu nicht erreichbar (seit 20.11.2026 13-mal, Connect-Timeout). Am 19.12. scheiterten 5 Versuche über
+  // 3 min, während sie von anderswo sofort antwortete — vermutlich lässt sie einzelne GitHub-Rechner nicht durch, der nächste
+  // Lauf geht wieder. Darum nur 3 Versuche (15, 30 s Pause); danach Ende mit Code 3 (`flfWeg`), der Workflow entscheidet, ob
+  // das schon eine Fehler-Mail wert ist (erst, wenn die FLF länger nicht erreichbar war, siehe fussball.yml).
   for (let versuch = 1; ; versuch++) {
     try {
       const r = await fetch(API, {
@@ -64,7 +65,10 @@ async function gq(query, variables = {}) {
       if (j.errors?.length) throw new Error(j.errors.map(e => e.message).join("; "));
       return j.data;
     } catch (e) {
-      if (versuch >= GQ_VERSUCHE) throw e;
+      if (versuch >= GQ_VERSUCHE) {
+        if (e.message === "fetch failed" || /^HTTP 5/.test(e.message)) e.flfWeg = true;
+        throw e;
+      }
       console.log(`FLF nicht erreichbar (${e.cause?.code || e.message}), Versuch ${versuch} von ${GQ_VERSUCHE}, nächster in ${15 * versuch} s`);
       await pause(GQ_PAUSE * versuch);
     }
@@ -811,4 +815,4 @@ function kalender() {
 }
 
 if (import.meta.url === `file://${process.argv[1]}`)
-  main().then(kalender).catch(e => { console.error(e); process.exit(1); });
+  main().then(kalender).catch(e => { console.error(e); process.exit(e.flfWeg ? 3 : 1); });

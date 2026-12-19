@@ -48,8 +48,36 @@ jobs:
       - run: command -v convert || (sudo apt-get update -qq && sudo apt-get install -y -qq imagemagick) || true
       # rsvg-convert verkleinert die Vereinslogos der FLF (tools/logos.mjs). Fehlt es, bleiben neue Vereine ohne Logo.
       - run: command -v rsvg-convert || (sudo apt-get update -qq && sudo apt-get install -y -qq librsvg2-bin) || true
-      - run: node tools/fussball.mjs
+      # Ist die FLF nicht erreichbar (Code 3), endet der Lauf still — der nächste kommt in 15 min, die App behält den alten
+      # Stand. Rot (mit Mail) erst, wenn es schon der zweite Lauf in Folge ist UND die FLF seit über 2 Stunden nicht
+      # geantwortet hat (vom Nutzer, 19.12.2026). Der Stand („zuletzt erreicht“ und Fehlversuche in Folge) liegt im
+      # Actions-Cache, je Lauf ein neuer Eintrag; gelesen wird der jüngste.
+      - uses: actions/cache/restore@v4
+        with:
+          path: .flf-stand
+          key: flf-stand-${{ github.run_id }}
+          restore-keys: flf-stand-
+      - id: abruf
+        run: |
+          read zuletzt fehl < .flf-stand 2>/dev/null || { zuletzt=0; fehl=0; }
+          set +e; node tools/fussball.mjs; rc=$?; set -e
+          jetzt=$(date +%s)
+          if [ $rc -eq 0 ]; then echo "$jetzt 0" > .flf-stand; echo "ok=1" >> "$GITHUB_OUTPUT"; exit 0; fi
+          if [ $rc -ne 3 ]; then exit $rc; fi
+          fehl=$((fehl + 1)); echo "$zuletzt $fehl" > .flf-stand
+          min=$(( (jetzt - zuletzt) / 60 ))
+          if [ $fehl -ge 2 ] && [ $min -gt 120 ]; then
+            echo "::error::FLF seit $min min nicht erreichbar ($fehl Läufe in Folge)"; exit 1
+          fi
+          echo "::warning::FLF nicht erreichbar ($fehl. Lauf in Folge, zuletzt erreicht vor $min min) — nächster Lauf versucht es wieder"
+      - uses: actions/cache/save@v4
+        if: always() && hashFiles('.flf-stand') != ''
+        continue-on-error: true
+        with:
+          path: .flf-stand
+          key: flf-stand-${{ github.run_id }}
       - name: Commit, falls sich etwas geändert hat
+        if: steps.abruf.outputs.ok == '1'
         run: |
           git add -A data/fussball.json data/mitteilungen.json kalender bilder/events bilder/logos
           if git diff --cached --quiet; then echo "keine Änderung"; exit 0; fi
