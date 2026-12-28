@@ -66,6 +66,12 @@ export function gruppen(seiten, saison = null) {
         const zeilenText = g.rows.map(ws => ws.map(w => w.t).join(" ").replace(/\s+/g, " ").trim()).filter(Boolean);
         if (!zeilenText.some(t => WIR.test(t))) continue;
         const ht = halleTermin(zeilenText[0] || "");
+        // Halle und Termin noch nicht eingetragen (nur Mannschaften, kein Datum in der Gruppe; so bei U9 2e tour Gruppe D,
+        // 28.12.2026): Gruppe vorerst überspringen statt die ganze LALUX-Liste zu verwerfen — sie kommt, sobald die FLF sie füllt.
+        if (!ht && runde != null && zeilenText.length >= 3 && zeilenText.length <= 10 && !zeilenText.some(t => /\d{1,2}[\/.]\d{1,2}/.test(t))) {
+          console.log(`LALUX Gruppe ${g.gruppe} (${runde}. Runde): Halle/Termin noch offen, vorerst übersprungen`);
+          continue;
+        }
         const teams = zeilenText.slice(1);
         if (!ht || teams.length < 3 || teams.length > 10 || runde == null)
           throw new Error(`LALUX Gruppe ${g.gruppe}: nicht lesbar (${zeilenText.join(" / ")})`);

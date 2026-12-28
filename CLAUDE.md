@@ -600,6 +600,10 @@ eigenen Newschannel verteilen, die alte Adresse war zu lang. Neu: GitHub-**Organ
   **App:** Zeile mit Plan nur „1. Runde · Gruppe K“ (ohne „mit …“, vom Nutzer), darunter Knopf „⚽ Unsere 5 Spiele ›“ (`laluxKnopf`, in Nächste Spiele,
   Nächstes Spiel, Morgen, Heute) → Kasten mit unseren Spielen (Uhrzeit, Gegner, „je 12 Min.“) und darin „Ganzer Spielplan der Gruppe ▾“ (unsere fett).
   Offen gemerkt je Stelle und Spiel (`LX_OFFEN`, `LX_GANZ`), übersteht die Takte. Tests (559) mit Gegenprobe; Browser mit echten PDFs (POU, PUP, MIN ohne Plan).
+  **Gruppe ohne Halle/Termin** (28.12.2026, vom Nutzer bemerkt: Minimes-Spielplan fehlte): in der U9-Übersicht stand die 2. Runde Gruppe D mit
+  Koeppchen nur mit Mannschaften, ohne Halle/Datum → `gruppen` warf, und der ganze LALUX-Abruf blieb seit ~23.12. beim alten Stand (auch POU 2. Runde
+  fehlte). Jetzt: Gruppe ohne jede Datumsangabe wird übersprungen (Log „Halle/Termin noch offen“), kommt von selbst, sobald die FLF sie füllt; steht
+  irgendeine Zahl wie ein Termin drin, aber unlesbar, bleibt der Abbruch. Test mit Gegenprobe.
 - **Zwei Spiele direkt hintereinander: Kästen oben mit Pfeilen** (vom Nutzer, 12.12.2026, Fassung 12.12. neu b; Bilderreihen vorher gezeigt; **nur Jugend**,
   Seniors nicht): jedes Spiel hat seinen eigenen Kasten (`kastenListe`): Vortag „Morgen“, Spieltag „Heute“ bis 3 h nach Anpfiff, danach „Letztes Spiel“
   (höchstens 7 Tage; weg am Vortag eines späteren Spiels — **außer** das kommt am selben oder nächsten Tag). Gelten zwei oder mehr gleichzeitig, steht oben

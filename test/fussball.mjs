@@ -1351,6 +1351,10 @@ gleich(M.nachSpieltag(D.klassen[19189].spiele).map(([t, s]) => [t, s.length]), [
   // Lieber nichts als etwas Falsches: Halle/Termin unserer Gruppe nicht lesbar → Abbruch.
   let geworfen = false; try { laluxGruppen([seite1, seite2.map(w => w.t === "13.12." ? { ...w, t: "bald" } : w)], 2026); } catch (e) { geworfen = true; }
   ok(geworfen, "LALUX: unklare Gruppe mit Koeppchen → Abbruch (alter Stand bleibt)");
+  // Halle/Termin noch gar nicht eingetragen (nur Mannschaften, so U9 2e tour Gruppe D am 28.12.2026): Gruppe übersprungen, kein Abbruch.
+  const ohneHalle = seite2.filter(w => w.y !== 42 || w.x0 < 200 || w.x0 > 400);
+  const g2 = laluxGruppen([seite1, ohneHalle], 2026);
+  ok(Array.isArray(g2) && g2.length === 0, "LALUX: Gruppe mit Koeppchen ohne Halle/Termin → vorerst übersprungen, Rest läuft weiter");
   // Einhängen: bei jeder Mannschaft der Altersklasse (MIN 1 und MIN 2), aber als ein Spiel (gleiche id).
   const D1 = { saison: { id: 9 }, klassen: {}, teams: [
     { id: 45396, ids: [45396], n: "FC Koeppchen Wormeldange", kat: "U13", reiter: "MIN 1", kurz: "MIN", klassen: [], datei: "u13-1.ics", gruppe: { name: "Minimes U13", datei: "minimes-u13.ics" } },
