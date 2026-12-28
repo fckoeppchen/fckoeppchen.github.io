@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-23T06:01:52.560Z",
+ "stand": "2026-12-28T09:23:49.622Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -19538,246 +19538,6 @@
    ],
    "start": "2026-09-26"
   },
-  "lalux-45395": {
-   "id": "lalux-45395",
-   "n": "LALUX Indoor Cup",
-   "typ": "FM",
-   "ergebnisse": false,
-   "tabelle": null,
-   "spiele": [
-    {
-     "id": 72026121311,
-     "d": "2026-12-13T09:00:00+01:00",
-     "tag": null,
-     "h": {
-      "id": 0,
-      "n": "LALUX Indoor Cup · Gruppe K"
-     },
-     "a": {
-      "id": 45395,
-      "n": "FC Koeppchen Wormeldange POU"
-     },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
-     "forfait": false,
-     "ort": "Rosport",
-     "lalux": {
-      "runde": "1. Runde",
-      "gruppe": "K",
-      "mit": [
-       "Victoria Rosport",
-       "Union Sportive Hostert",
-       "FC Kopstal ‘33",
-       "Entente Biwer/Berbourg",
-       "Swift Hesperange"
-      ],
-      "mannschaften": "POU",
-      "plan": {
-       "dauer": 12,
-       "spiele": [
-        [
-         "09:00",
-         "Victoria Rosport",
-         "Union Sportive Hostert"
-        ],
-        [
-         "09:15",
-         "FC Kopstal ‘33",
-         "Entente Biwer/Berbourg"
-        ],
-        [
-         "09:30",
-         "Swift Hesperange",
-         "FC Koeppchen Wormeldange"
-        ],
-        [
-         "09:45",
-         "Victoria Rosport",
-         "FC Kopstal ‘33"
-        ],
-        [
-         "10:00",
-         "Union Sportive Hostert",
-         "Swift Hesperange"
-        ],
-        [
-         "10:15",
-         "Entente Biwer/Berbourg",
-         "FC Koeppchen Wormeldange"
-        ],
-        [
-         "10:30",
-         "Swift Hesperange",
-         "Victoria Rosport"
-        ],
-        [
-         "10:45",
-         "Union Sportive Hostert",
-         "Entente Biwer/Berbourg"
-        ],
-        [
-         "11:00",
-         "FC Koeppchen Wormeldange",
-         "FC Kopstal ‘33"
-        ],
-        [
-         "11:15",
-         "Entente Biwer/Berbourg",
-         "Victoria Rosport"
-        ],
-        [
-         "11:30",
-         "FC Koeppchen Wormeldange",
-         "Union Sportive Hostert"
-        ],
-        [
-         "11:45",
-         "FC Kopstal ‘33",
-         "Swift Hesperange"
-        ],
-        [
-         "12:00",
-         "Victoria Rosport",
-         "FC Koeppchen Wormeldange"
-        ],
-        [
-         "12:15",
-         "Union Sportive Hostert",
-         "FC Kopstal ‘33"
-        ],
-        [
-         "12:30",
-         "Entente Biwer/Berbourg",
-         "Swift Hesperange"
-        ]
-       ]
-      }
-     }
-    }
-   ],
-   "start": "2026-12-13"
-  },
-  "lalux-45394": {
-   "id": "lalux-45394",
-   "n": "LALUX Indoor Cup",
-   "typ": "FM",
-   "ergebnisse": false,
-   "tabelle": null,
-   "spiele": [
-    {
-     "id": 72026121311,
-     "d": "2026-12-13T09:00:00+01:00",
-     "tag": null,
-     "h": {
-      "id": 0,
-      "n": "LALUX Indoor Cup · Gruppe K"
-     },
-     "a": {
-      "id": 45394,
-      "n": "FC Koeppchen Wormeldange POU"
-     },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
-     "forfait": false,
-     "ort": "Rosport",
-     "lalux": {
-      "runde": "1. Runde",
-      "gruppe": "K",
-      "mit": [
-       "Victoria Rosport",
-       "Union Sportive Hostert",
-       "FC Kopstal ‘33",
-       "Entente Biwer/Berbourg",
-       "Swift Hesperange"
-      ],
-      "mannschaften": "POU",
-      "plan": {
-       "dauer": 12,
-       "spiele": [
-        [
-         "09:00",
-         "Victoria Rosport",
-         "Union Sportive Hostert"
-        ],
-        [
-         "09:15",
-         "FC Kopstal ‘33",
-         "Entente Biwer/Berbourg"
-        ],
-        [
-         "09:30",
-         "Swift Hesperange",
-         "FC Koeppchen Wormeldange"
-        ],
-        [
-         "09:45",
-         "Victoria Rosport",
-         "FC Kopstal ‘33"
-        ],
-        [
-         "10:00",
-         "Union Sportive Hostert",
-         "Swift Hesperange"
-        ],
-        [
-         "10:15",
-         "Entente Biwer/Berbourg",
-         "FC Koeppchen Wormeldange"
-        ],
-        [
-         "10:30",
-         "Swift Hesperange",
-         "Victoria Rosport"
-        ],
-        [
-         "10:45",
-         "Union Sportive Hostert",
-         "Entente Biwer/Berbourg"
-        ],
-        [
-         "11:00",
-         "FC Koeppchen Wormeldange",
-         "FC Kopstal ‘33"
-        ],
-        [
-         "11:15",
-         "Entente Biwer/Berbourg",
-         "Victoria Rosport"
-        ],
-        [
-         "11:30",
-         "FC Koeppchen Wormeldange",
-         "Union Sportive Hostert"
-        ],
-        [
-         "11:45",
-         "FC Kopstal ‘33",
-         "Swift Hesperange"
-        ],
-        [
-         "12:00",
-         "Victoria Rosport",
-         "FC Koeppchen Wormeldange"
-        ],
-        [
-         "12:15",
-         "Union Sportive Hostert",
-         "FC Kopstal ‘33"
-        ],
-        [
-         "12:30",
-         "Entente Biwer/Berbourg",
-         "Swift Hesperange"
-        ]
-       ]
-      }
-     }
-    }
-   ],
-   "start": "2026-12-13"
-  },
   "lalux-45392": {
    "id": "lalux-45392",
    "n": "LALUX Indoor Cup",
@@ -20018,6 +19778,466 @@
    ],
    "start": "2026-12-13"
   },
+  "lalux-45395": {
+   "id": "lalux-45395",
+   "n": "LALUX Indoor Cup",
+   "typ": "FM",
+   "ergebnisse": false,
+   "tabelle": null,
+   "spiele": [
+    {
+     "id": 72026121311,
+     "d": "2026-12-13T09:00:00+01:00",
+     "tag": null,
+     "h": {
+      "id": 0,
+      "n": "LALUX Indoor Cup · Gruppe K"
+     },
+     "a": {
+      "id": 45395,
+      "n": "FC Koeppchen Wormeldange POU"
+     },
+     "hs": null,
+     "as": null,
+     "gespielt": false,
+     "forfait": false,
+     "ort": "Rosport",
+     "lalux": {
+      "runde": "1. Runde",
+      "gruppe": "K",
+      "mit": [
+       "Victoria Rosport",
+       "Union Sportive Hostert",
+       "FC Kopstal ‘33",
+       "Entente Biwer/Berbourg",
+       "Swift Hesperange"
+      ],
+      "mannschaften": "POU",
+      "plan": {
+       "dauer": 12,
+       "spiele": [
+        [
+         "09:00",
+         "Victoria Rosport",
+         "Union Sportive Hostert"
+        ],
+        [
+         "09:15",
+         "FC Kopstal ‘33",
+         "Entente Biwer/Berbourg"
+        ],
+        [
+         "09:30",
+         "Swift Hesperange",
+         "FC Koeppchen Wormeldange"
+        ],
+        [
+         "09:45",
+         "Victoria Rosport",
+         "FC Kopstal ‘33"
+        ],
+        [
+         "10:00",
+         "Union Sportive Hostert",
+         "Swift Hesperange"
+        ],
+        [
+         "10:15",
+         "Entente Biwer/Berbourg",
+         "FC Koeppchen Wormeldange"
+        ],
+        [
+         "10:30",
+         "Swift Hesperange",
+         "Victoria Rosport"
+        ],
+        [
+         "10:45",
+         "Union Sportive Hostert",
+         "Entente Biwer/Berbourg"
+        ],
+        [
+         "11:00",
+         "FC Koeppchen Wormeldange",
+         "FC Kopstal ‘33"
+        ],
+        [
+         "11:15",
+         "Entente Biwer/Berbourg",
+         "Victoria Rosport"
+        ],
+        [
+         "11:30",
+         "FC Koeppchen Wormeldange",
+         "Union Sportive Hostert"
+        ],
+        [
+         "11:45",
+         "FC Kopstal ‘33",
+         "Swift Hesperange"
+        ],
+        [
+         "12:00",
+         "Victoria Rosport",
+         "FC Koeppchen Wormeldange"
+        ],
+        [
+         "12:15",
+         "Union Sportive Hostert",
+         "FC Kopstal ‘33"
+        ],
+        [
+         "12:30",
+         "Entente Biwer/Berbourg",
+         "Swift Hesperange"
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "id": 72027010911,
+     "d": "2027-01-09T09:00:00+01:00",
+     "tag": null,
+     "h": {
+      "id": 0,
+      "n": "LALUX Indoor Cup · Gruppe F"
+     },
+     "a": {
+      "id": 45395,
+      "n": "FC Koeppchen Wormeldange POU"
+     },
+     "hs": null,
+     "as": null,
+     "gespielt": false,
+     "forfait": false,
+     "ort": "Dudelange",
+     "lalux": {
+      "runde": "2. Runde",
+      "gruppe": "F",
+      "mit": [
+       "The Belval Belvaux",
+       "F91 Dudelange",
+       "FC Blo-Wäiss Izeg",
+       "Jeunesse Junglinster",
+       "FC Munsbach"
+      ],
+      "mannschaften": "POU",
+      "plan": {
+       "dauer": 12,
+       "spiele": [
+        [
+         "09:00",
+         "The Belval Belvaux",
+         "F91 Dudelange"
+        ],
+        [
+         "09:15",
+         "FC Blo-Wäiss Izeg",
+         "Jeunesse Junglinster"
+        ],
+        [
+         "09:30",
+         "FC Koeppchen Wormeldange",
+         "FC Munsbach"
+        ],
+        [
+         "09:45",
+         "The Belval Belvaux",
+         "FC Blo-Wäiss Izeg"
+        ],
+        [
+         "10:00",
+         "F91 Dudelange",
+         "FC Koeppchen Wormeldange"
+        ],
+        [
+         "10:15",
+         "Jeunesse Junglinster",
+         "FC Munsbach"
+        ],
+        [
+         "10:30",
+         "FC Koeppchen Wormeldange",
+         "The Belval Belvaux"
+        ],
+        [
+         "10:45",
+         "F91 Dudelange",
+         "Jeunesse Junglinster"
+        ],
+        [
+         "11:00",
+         "FC Munsbach",
+         "FC Blo-Wäiss Izeg"
+        ],
+        [
+         "11:15",
+         "Jeunesse Junglinster",
+         "The Belval Belvaux"
+        ],
+        [
+         "11:30",
+         "FC Munsbach",
+         "F91 Dudelange"
+        ],
+        [
+         "11:45",
+         "FC Blo-Wäiss Izeg",
+         "FC Koeppchen Wormeldange"
+        ],
+        [
+         "12:00",
+         "The Belval Belvaux",
+         "FC Munsbach"
+        ],
+        [
+         "12:15",
+         "F91 Dudelange",
+         "FC Blo-Wäiss Izeg"
+        ],
+        [
+         "12:30",
+         "Jeunesse Junglinster",
+         "FC Koeppchen Wormeldange"
+        ]
+       ]
+      }
+     }
+    }
+   ],
+   "start": "2026-12-13"
+  },
+  "lalux-45394": {
+   "id": "lalux-45394",
+   "n": "LALUX Indoor Cup",
+   "typ": "FM",
+   "ergebnisse": false,
+   "tabelle": null,
+   "spiele": [
+    {
+     "id": 72026121311,
+     "d": "2026-12-13T09:00:00+01:00",
+     "tag": null,
+     "h": {
+      "id": 0,
+      "n": "LALUX Indoor Cup · Gruppe K"
+     },
+     "a": {
+      "id": 45394,
+      "n": "FC Koeppchen Wormeldange POU"
+     },
+     "hs": null,
+     "as": null,
+     "gespielt": false,
+     "forfait": false,
+     "ort": "Rosport",
+     "lalux": {
+      "runde": "1. Runde",
+      "gruppe": "K",
+      "mit": [
+       "Victoria Rosport",
+       "Union Sportive Hostert",
+       "FC Kopstal ‘33",
+       "Entente Biwer/Berbourg",
+       "Swift Hesperange"
+      ],
+      "mannschaften": "POU",
+      "plan": {
+       "dauer": 12,
+       "spiele": [
+        [
+         "09:00",
+         "Victoria Rosport",
+         "Union Sportive Hostert"
+        ],
+        [
+         "09:15",
+         "FC Kopstal ‘33",
+         "Entente Biwer/Berbourg"
+        ],
+        [
+         "09:30",
+         "Swift Hesperange",
+         "FC Koeppchen Wormeldange"
+        ],
+        [
+         "09:45",
+         "Victoria Rosport",
+         "FC Kopstal ‘33"
+        ],
+        [
+         "10:00",
+         "Union Sportive Hostert",
+         "Swift Hesperange"
+        ],
+        [
+         "10:15",
+         "Entente Biwer/Berbourg",
+         "FC Koeppchen Wormeldange"
+        ],
+        [
+         "10:30",
+         "Swift Hesperange",
+         "Victoria Rosport"
+        ],
+        [
+         "10:45",
+         "Union Sportive Hostert",
+         "Entente Biwer/Berbourg"
+        ],
+        [
+         "11:00",
+         "FC Koeppchen Wormeldange",
+         "FC Kopstal ‘33"
+        ],
+        [
+         "11:15",
+         "Entente Biwer/Berbourg",
+         "Victoria Rosport"
+        ],
+        [
+         "11:30",
+         "FC Koeppchen Wormeldange",
+         "Union Sportive Hostert"
+        ],
+        [
+         "11:45",
+         "FC Kopstal ‘33",
+         "Swift Hesperange"
+        ],
+        [
+         "12:00",
+         "Victoria Rosport",
+         "FC Koeppchen Wormeldange"
+        ],
+        [
+         "12:15",
+         "Union Sportive Hostert",
+         "FC Kopstal ‘33"
+        ],
+        [
+         "12:30",
+         "Entente Biwer/Berbourg",
+         "Swift Hesperange"
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "id": 72027010911,
+     "d": "2027-01-09T09:00:00+01:00",
+     "tag": null,
+     "h": {
+      "id": 0,
+      "n": "LALUX Indoor Cup · Gruppe F"
+     },
+     "a": {
+      "id": 45394,
+      "n": "FC Koeppchen Wormeldange POU"
+     },
+     "hs": null,
+     "as": null,
+     "gespielt": false,
+     "forfait": false,
+     "ort": "Dudelange",
+     "lalux": {
+      "runde": "2. Runde",
+      "gruppe": "F",
+      "mit": [
+       "The Belval Belvaux",
+       "F91 Dudelange",
+       "FC Blo-Wäiss Izeg",
+       "Jeunesse Junglinster",
+       "FC Munsbach"
+      ],
+      "mannschaften": "POU",
+      "plan": {
+       "dauer": 12,
+       "spiele": [
+        [
+         "09:00",
+         "The Belval Belvaux",
+         "F91 Dudelange"
+        ],
+        [
+         "09:15",
+         "FC Blo-Wäiss Izeg",
+         "Jeunesse Junglinster"
+        ],
+        [
+         "09:30",
+         "FC Koeppchen Wormeldange",
+         "FC Munsbach"
+        ],
+        [
+         "09:45",
+         "The Belval Belvaux",
+         "FC Blo-Wäiss Izeg"
+        ],
+        [
+         "10:00",
+         "F91 Dudelange",
+         "FC Koeppchen Wormeldange"
+        ],
+        [
+         "10:15",
+         "Jeunesse Junglinster",
+         "FC Munsbach"
+        ],
+        [
+         "10:30",
+         "FC Koeppchen Wormeldange",
+         "The Belval Belvaux"
+        ],
+        [
+         "10:45",
+         "F91 Dudelange",
+         "Jeunesse Junglinster"
+        ],
+        [
+         "11:00",
+         "FC Munsbach",
+         "FC Blo-Wäiss Izeg"
+        ],
+        [
+         "11:15",
+         "Jeunesse Junglinster",
+         "The Belval Belvaux"
+        ],
+        [
+         "11:30",
+         "FC Munsbach",
+         "F91 Dudelange"
+        ],
+        [
+         "11:45",
+         "FC Blo-Wäiss Izeg",
+         "FC Koeppchen Wormeldange"
+        ],
+        [
+         "12:00",
+         "The Belval Belvaux",
+         "FC Munsbach"
+        ],
+        [
+         "12:15",
+         "F91 Dudelange",
+         "FC Blo-Wäiss Izeg"
+        ],
+        [
+         "12:30",
+         "Jeunesse Junglinster",
+         "FC Koeppchen Wormeldange"
+        ]
+       ]
+      }
+     }
+    }
+   ],
+   "start": "2026-12-13"
+  },
   "lalux-45396": {
    "id": "lalux-45396",
    "n": "LALUX Indoor Cup",
@@ -20052,7 +20272,87 @@
        "FC Les Aiglons Dalheim",
        "Avenir Beggen"
       ],
-      "mannschaften": "MIN"
+      "mannschaften": "MIN",
+      "plan": {
+       "dauer": 12,
+       "spiele": [
+        [
+         "14:00",
+         "Victoria Rosport",
+         "FC Koeppchen Wormeldange"
+        ],
+        [
+         "14:15",
+         "US Sandweiler",
+         "Swift Hesperange"
+        ],
+        [
+         "14:30",
+         "FC Les Aiglons Dalheim",
+         "Avenir Beggen"
+        ],
+        [
+         "14:45",
+         "Victoria Rosport",
+         "US Sandweiler"
+        ],
+        [
+         "15:00",
+         "FC Koeppchen Wormeldange",
+         "FC Les Aiglons Dalheim"
+        ],
+        [
+         "15:15",
+         "Swift Hesperange",
+         "Avenir Beggen"
+        ],
+        [
+         "15:30",
+         "FC Les Aiglons Dalheim",
+         "Victoria Rosport"
+        ],
+        [
+         "15:45",
+         "FC Koeppchen Wormeldange",
+         "Swift Hesperange"
+        ],
+        [
+         "16:00",
+         "Avenir Beggen",
+         "US Sandweiler"
+        ],
+        [
+         "16:15",
+         "Swift Hesperange",
+         "Victoria Rosport"
+        ],
+        [
+         "16:30",
+         "Avenir Beggen",
+         "FC Koeppchen Wormeldange"
+        ],
+        [
+         "16:45",
+         "US Sandweiler",
+         "FC Les Aiglons Dalheim"
+        ],
+        [
+         "17:00",
+         "Victoria Rosport",
+         "Avenir Beggen"
+        ],
+        [
+         "17:15",
+         "FC Koeppchen Wormeldange",
+         "US Sandweiler"
+        ],
+        [
+         "17:30",
+         "Swift Hesperange",
+         "FC Les Aiglons Dalheim"
+        ]
+       ]
+      }
      }
     }
    ],
@@ -20092,7 +20392,87 @@
        "FC Les Aiglons Dalheim",
        "Avenir Beggen"
       ],
-      "mannschaften": "MIN"
+      "mannschaften": "MIN",
+      "plan": {
+       "dauer": 12,
+       "spiele": [
+        [
+         "14:00",
+         "Victoria Rosport",
+         "FC Koeppchen Wormeldange"
+        ],
+        [
+         "14:15",
+         "US Sandweiler",
+         "Swift Hesperange"
+        ],
+        [
+         "14:30",
+         "FC Les Aiglons Dalheim",
+         "Avenir Beggen"
+        ],
+        [
+         "14:45",
+         "Victoria Rosport",
+         "US Sandweiler"
+        ],
+        [
+         "15:00",
+         "FC Koeppchen Wormeldange",
+         "FC Les Aiglons Dalheim"
+        ],
+        [
+         "15:15",
+         "Swift Hesperange",
+         "Avenir Beggen"
+        ],
+        [
+         "15:30",
+         "FC Les Aiglons Dalheim",
+         "Victoria Rosport"
+        ],
+        [
+         "15:45",
+         "FC Koeppchen Wormeldange",
+         "Swift Hesperange"
+        ],
+        [
+         "16:00",
+         "Avenir Beggen",
+         "US Sandweiler"
+        ],
+        [
+         "16:15",
+         "Swift Hesperange",
+         "Victoria Rosport"
+        ],
+        [
+         "16:30",
+         "Avenir Beggen",
+         "FC Koeppchen Wormeldange"
+        ],
+        [
+         "16:45",
+         "US Sandweiler",
+         "FC Les Aiglons Dalheim"
+        ],
+        [
+         "17:00",
+         "Victoria Rosport",
+         "Avenir Beggen"
+        ],
+        [
+         "17:15",
+         "FC Koeppchen Wormeldange",
+         "US Sandweiler"
+        ],
+        [
+         "17:30",
+         "Swift Hesperange",
+         "FC Les Aiglons Dalheim"
+        ]
+       ]
+      }
      }
     }
    ],
@@ -25453,20 +25833,100 @@
  "fupa": {},
  "lalux": [
   {
-   "kat": "U13",
+   "kat": "U9",
    "runde": 1,
-   "gruppe": "K",
-   "datum": "2027-01-03",
+   "gruppe": "L",
+   "datum": "2026-12-13",
    "zeit": "14:00",
-   "halle": "Rosport",
+   "halle": "Consdorf",
    "teams": [
-    "Victoria Rosport",
-    "US Sandweiler",
+    "US Berdorf-Consdorf 01",
+    "Avenir Beggen",
+    "Tricolore Gasperich",
     "FC Koeppchen Wormeldange",
-    "Swift Hesperange",
-    "FC Les Aiglons Dalheim",
-    "Avenir Beggen"
-   ]
+    "Red Star Merl-Belair",
+    "Jeunesse Junglinster"
+   ],
+   "plan": {
+    "dauer": 12,
+    "spiele": [
+     [
+      "14:00",
+      "US Berdorf-Consdorf 01",
+      "Avenir Beggen"
+     ],
+     [
+      "14:15",
+      "Tricolore Gasperich",
+      "FC Koeppchen Wormeldange"
+     ],
+     [
+      "14:30",
+      "Red Star Merl-Belair",
+      "Jeunesse Junglinster"
+     ],
+     [
+      "14:45",
+      "US Berdorf-Consdorf 01",
+      "Tricolore Gasperich"
+     ],
+     [
+      "15:00",
+      "Avenir Beggen",
+      "Red Star Merl-Belair"
+     ],
+     [
+      "15:15",
+      "FC Koeppchen Wormeldange",
+      "Jeunesse Junglinster"
+     ],
+     [
+      "15:30",
+      "Red Star Merl-Belair",
+      "US Berdorf-Consdorf 01"
+     ],
+     [
+      "15:45",
+      "Avenir Beggen",
+      "FC Koeppchen Wormeldange"
+     ],
+     [
+      "16:00",
+      "Jeunesse Junglinster",
+      "Tricolore Gasperich"
+     ],
+     [
+      "16:15",
+      "FC Koeppchen Wormeldange",
+      "US Berdorf-Consdorf 01"
+     ],
+     [
+      "16:30",
+      "Jeunesse Junglinster",
+      "Avenir Beggen"
+     ],
+     [
+      "16:45",
+      "Tricolore Gasperich",
+      "Red Star Merl-Belair"
+     ],
+     [
+      "17:00",
+      "US Berdorf-Consdorf 01",
+      "Jeunesse Junglinster"
+     ],
+     [
+      "17:15",
+      "Avenir Beggen",
+      "Tricolore Gasperich"
+     ],
+     [
+      "17:30",
+      "FC Koeppchen Wormeldange",
+      "Red Star Merl-Belair"
+     ]
+    ]
+   }
   },
   {
    "kat": "U11",
@@ -25565,97 +26025,193 @@
    }
   },
   {
-   "kat": "U9",
-   "runde": 1,
-   "gruppe": "L",
-   "datum": "2026-12-13",
-   "zeit": "14:00",
-   "halle": "Consdorf",
+   "kat": "U11",
+   "runde": 2,
+   "gruppe": "F",
+   "datum": "2027-01-09",
+   "zeit": "09:00",
+   "halle": "Dudelange",
    "teams": [
-    "US Berdorf-Consdorf 01",
-    "Avenir Beggen",
-    "Tricolore Gasperich",
+    "The Belval Belvaux",
+    "F91 Dudelange",
+    "FC Blo-Wäiss Izeg",
+    "Jeunesse Junglinster",
     "FC Koeppchen Wormeldange",
-    "Red Star Merl-Belair",
-    "Jeunesse Junglinster"
+    "FC Munsbach"
+   ],
+   "plan": {
+    "dauer": 12,
+    "spiele": [
+     [
+      "09:00",
+      "The Belval Belvaux",
+      "F91 Dudelange"
+     ],
+     [
+      "09:15",
+      "FC Blo-Wäiss Izeg",
+      "Jeunesse Junglinster"
+     ],
+     [
+      "09:30",
+      "FC Koeppchen Wormeldange",
+      "FC Munsbach"
+     ],
+     [
+      "09:45",
+      "The Belval Belvaux",
+      "FC Blo-Wäiss Izeg"
+     ],
+     [
+      "10:00",
+      "F91 Dudelange",
+      "FC Koeppchen Wormeldange"
+     ],
+     [
+      "10:15",
+      "Jeunesse Junglinster",
+      "FC Munsbach"
+     ],
+     [
+      "10:30",
+      "FC Koeppchen Wormeldange",
+      "The Belval Belvaux"
+     ],
+     [
+      "10:45",
+      "F91 Dudelange",
+      "Jeunesse Junglinster"
+     ],
+     [
+      "11:00",
+      "FC Munsbach",
+      "FC Blo-Wäiss Izeg"
+     ],
+     [
+      "11:15",
+      "Jeunesse Junglinster",
+      "The Belval Belvaux"
+     ],
+     [
+      "11:30",
+      "FC Munsbach",
+      "F91 Dudelange"
+     ],
+     [
+      "11:45",
+      "FC Blo-Wäiss Izeg",
+      "FC Koeppchen Wormeldange"
+     ],
+     [
+      "12:00",
+      "The Belval Belvaux",
+      "FC Munsbach"
+     ],
+     [
+      "12:15",
+      "F91 Dudelange",
+      "FC Blo-Wäiss Izeg"
+     ],
+     [
+      "12:30",
+      "Jeunesse Junglinster",
+      "FC Koeppchen Wormeldange"
+     ]
+    ]
+   }
+  },
+  {
+   "kat": "U13",
+   "runde": 1,
+   "gruppe": "K",
+   "datum": "2027-01-03",
+   "zeit": "14:00",
+   "halle": "Rosport",
+   "teams": [
+    "Victoria Rosport",
+    "US Sandweiler",
+    "FC Koeppchen Wormeldange",
+    "Swift Hesperange",
+    "FC Les Aiglons Dalheim",
+    "Avenir Beggen"
    ],
    "plan": {
     "dauer": 12,
     "spiele": [
      [
       "14:00",
-      "US Berdorf-Consdorf 01",
-      "Avenir Beggen"
+      "Victoria Rosport",
+      "FC Koeppchen Wormeldange"
      ],
      [
       "14:15",
-      "Tricolore Gasperich",
-      "FC Koeppchen Wormeldange"
+      "US Sandweiler",
+      "Swift Hesperange"
      ],
      [
       "14:30",
-      "Red Star Merl-Belair",
-      "Jeunesse Junglinster"
+      "FC Les Aiglons Dalheim",
+      "Avenir Beggen"
      ],
      [
       "14:45",
-      "US Berdorf-Consdorf 01",
-      "Tricolore Gasperich"
+      "Victoria Rosport",
+      "US Sandweiler"
      ],
      [
       "15:00",
-      "Avenir Beggen",
-      "Red Star Merl-Belair"
+      "FC Koeppchen Wormeldange",
+      "FC Les Aiglons Dalheim"
      ],
      [
       "15:15",
-      "FC Koeppchen Wormeldange",
-      "Jeunesse Junglinster"
+      "Swift Hesperange",
+      "Avenir Beggen"
      ],
      [
       "15:30",
-      "Red Star Merl-Belair",
-      "US Berdorf-Consdorf 01"
+      "FC Les Aiglons Dalheim",
+      "Victoria Rosport"
      ],
      [
       "15:45",
+      "FC Koeppchen Wormeldange",
+      "Swift Hesperange"
+     ],
+     [
+      "16:00",
+      "Avenir Beggen",
+      "US Sandweiler"
+     ],
+     [
+      "16:15",
+      "Swift Hesperange",
+      "Victoria Rosport"
+     ],
+     [
+      "16:30",
       "Avenir Beggen",
       "FC Koeppchen Wormeldange"
      ],
      [
-      "16:00",
-      "Jeunesse Junglinster",
-      "Tricolore Gasperich"
-     ],
-     [
-      "16:15",
-      "FC Koeppchen Wormeldange",
-      "US Berdorf-Consdorf 01"
-     ],
-     [
-      "16:30",
-      "Jeunesse Junglinster",
-      "Avenir Beggen"
-     ],
-     [
       "16:45",
-      "Tricolore Gasperich",
-      "Red Star Merl-Belair"
+      "US Sandweiler",
+      "FC Les Aiglons Dalheim"
      ],
      [
       "17:00",
-      "US Berdorf-Consdorf 01",
-      "Jeunesse Junglinster"
+      "Victoria Rosport",
+      "Avenir Beggen"
      ],
      [
       "17:15",
-      "Avenir Beggen",
-      "Tricolore Gasperich"
+      "FC Koeppchen Wormeldange",
+      "US Sandweiler"
      ],
      [
       "17:30",
-      "FC Koeppchen Wormeldange",
-      "Red Star Merl-Belair"
+      "Swift Hesperange",
+      "FC Les Aiglons Dalheim"
      ]
     ]
    }
