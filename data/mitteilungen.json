@@ -1,16 +1,4 @@
 {
- "ereignisse": [
-  {
-   "reiter": [
-    "Woche"
-   ],
-   "id": "woche:2026-12-28",
-   "art": "woche",
-   "titel": "Unsere Woche",
-   "text": "Diese Woche 1 Spiel, davon 0 zu Hause",
-   "ab": 1798448400000,
-   "bis": 1798491600000
-  }
- ],
+ "ereignisse": [],
  "live": []
 }
