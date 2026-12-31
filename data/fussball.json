@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-30T06:01:58.022Z",
+ "stand": "2026-12-31T00:30:26.666Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -20478,63 +20478,6 @@
    ],
    "start": "2027-01-03"
   },
-  "coach-45392": {
-   "id": "coach-45392",
-   "n": "Vom Trainer eingetragen",
-   "typ": "FM",
-   "ergebnisse": false,
-   "tabelle": null,
-   "spiele": [
-    {
-     "id": 8000000004,
-     "d": "2026-10-31T11:00:00+01:00",
-     "tag": null,
-     "h": {
-      "id": 45392,
-      "n": "FC Koeppchen Wormeldange I"
-     },
-     "a": {
-      "id": 0,
-      "n": "UMW"
-     },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
-     "forfait": false,
-     "ort": "Am Ga (Wormeldange, synth.)",
-     "coach": {
-      "art": "Nachholspiel",
-      "gegner": "UMW"
-     }
-    },
-    {
-     "id": 8000000010,
-     "d": "2026-12-13T09:00:00+01:00",
-     "tag": null,
-     "h": {
-      "id": 45392,
-      "n": "FC Koeppchen Wormeldange PUP 1+2"
-     },
-     "a": {
-      "id": 0,
-      "n": "Hallenturnier: Koeppchen Christmas Youth Cup"
-     },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
-     "forfait": false,
-     "ort": "Hall sportif Billek, Dreiborn",
-     "coach": {
-      "art": "Hallenturnier",
-      "gegner": "Koeppchen Christmas Youth Cup",
-      "ende": "14:00",
-      "bem": "Koeppchen Christmas Youth Cup",
-      "mannschaften": "PUP 1+2"
-     }
-    }
-   ],
-   "start": "2026-10-31"
-  },
   "coach-45395": {
    "id": "coach-45395",
    "n": "Vom Trainer eingetragen",
@@ -20778,6 +20721,41 @@
     }
    ],
    "start": "2026-12-12"
+  },
+  "coach-45392": {
+   "id": "coach-45392",
+   "n": "Vom Trainer eingetragen",
+   "typ": "FM",
+   "ergebnisse": false,
+   "tabelle": null,
+   "spiele": [
+    {
+     "id": 8000000010,
+     "d": "2026-12-13T09:00:00+01:00",
+     "tag": null,
+     "h": {
+      "id": 45392,
+      "n": "FC Koeppchen Wormeldange PUP 1+2"
+     },
+     "a": {
+      "id": 0,
+      "n": "Hallenturnier: Koeppchen Christmas Youth Cup"
+     },
+     "hs": null,
+     "as": null,
+     "gespielt": false,
+     "forfait": false,
+     "ort": "Hall sportif Billek, Dreiborn",
+     "coach": {
+      "art": "Hallenturnier",
+      "gegner": "Koeppchen Christmas Youth Cup",
+      "ende": "14:00",
+      "bem": "Koeppchen Christmas Youth Cup",
+      "mannschaften": "PUP 1+2"
+     }
+    }
+   ],
+   "start": "2026-12-13"
   },
   "coach-45393": {
    "id": "coach-45393",
@@ -26218,20 +26196,6 @@
   }
  ],
  "coach": [
-  {
-   "id": 4,
-   "reiter": "PUP 1",
-   "art": "Nachholspiel",
-   "datum": "2026-10-31",
-   "zeit": "11:00",
-   "ende": null,
-   "gegner": "UMW",
-   "heim": true,
-   "ort": "Am Ga (Wormeldange, synth.)",
-   "bem": null,
-   "abgesagt": false,
-   "geaendert": "2026-10-28T07:24:13.424Z"
-  },
   {
    "id": 5,
    "reiter": "POU 1",
