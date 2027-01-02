@@ -1,4 +1,18 @@
 {
- "ereignisse": [],
+ "ereignisse": [
+  {
+   "reiter": [
+    "MIN 1",
+    "MIN 2",
+    "Minimes U13"
+   ],
+   "id": "heute:72027010313",
+   "art": "heute",
+   "titel": "MIN · Morgen Spiel",
+   "text": "14:00 · LALUX Indoor Cup in Rosport (1. Runde, Gruppe K)",
+   "ab": 1798912800000,
+   "bis": 1798981200000
+  }
+ ],
  "live": []
 }
